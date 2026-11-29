@@ -1,6 +1,16 @@
 {
- "updatedAt": 1795954438950,
+ "updatedAt": 1795984431003,
  "news": [
+  {
+   "id": 41001,
+   "title": "Lanzamiento de carga científica de la NASA a bordo del CRS-25 de Northrop Grumman",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+   "site": "NASA",
+   "summary": "La NASA está enviando más investigaciones científicas, demostraciones tecnológicas y suministros para la tripulación a la Estación Espacial Internacional tras el exitoso lanzamiento de la misión «Northrop Grumman Commercial Resupply Services 25» (CRS-25) de la agencia. La nave espacial Cygnus XL de la empresa, que transporta aproximadamente 11 000 libras de carga al laboratorio orbital, despegó a las 10:47 h EST del domingo […]",
+   "publishedAt": "2026-11-29T20:17:39Z",
+   "eu": false
+  },
   {
    "id": 40998,
    "title": "El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25",
@@ -200,16 +210,6 @@
    "summary": "Los instrumentos científicos para el «Dragonfly» de la NASA están empezando a llegar al Laboratorio de Física Aplicada (APL) de la Universidad Johns Hopkins, en Laurel (Maryland), donde se está montando este helicóptero del tamaño de un coche para su misión de exploración de Titán, la luna más grande de Saturno. La primera en llegar ha sido la DragonCam, que consta de siete cámaras diseñadas para caracterizar la superficie de Titán a múltiples escalas durante […]",
    "publishedAt": "2026-11-24T15:44:38Z",
    "eu": true
-  },
-  {
-   "id": 40950,
-   "title": "Northrop reserva un sexto Falcon 9 para el Cygnus mientras el Antares 330 sigue a la espera",
-   "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-23-23-17-33-712.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Northrop Grumman ha contratado un sexto lanzamiento del Falcon 9 para su nave de reabastecimiento Cygnus, ampliando…\nLa entrada «Northrop contrata un sexto Falcon 9 para el Cygnus mientras el Antares 330 sigue a la espera» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-23T23:28:00Z",
-   "eu": false
   }
  ]
 }
