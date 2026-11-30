@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796004637432,
+ "updatedAt": 1796038299781,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -90,8 +90,8 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 650,
-    "ok": 649,
+    "total": 651,
+    "ok": 650,
     "fail": 1
    },
    "lat": 34.632,
