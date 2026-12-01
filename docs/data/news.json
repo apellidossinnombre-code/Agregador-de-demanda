@@ -1,6 +1,26 @@
 {
- "updatedAt": 1796084312591,
+ "updatedAt": 1796141802015,
  "news": [
+  {
+   "id": 41015,
+   "title": "Isar Aerospace, con sede en Alemania, anuncia sus planes para un cohete reutilizable de gran capacidad de carga",
+   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
+   "site": "Spaceflight Now",
+   "summary": "El lanzador previsto se presentó junto con una serie de inversiones en infraestructuras destinadas a respaldar el aumento de la producción de los cohetes Spectrum de pequeña capacidad de la empresa. ",
+   "publishedAt": "2026-12-01T15:47:48Z",
+   "eu": true
+  },
+  {
+   "id": 41014,
+   "title": "Los plazos de fabricación y pruebas de la Starship V3 apuntan a un ritmo acelerado",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
+   "site": "NASASpaceflight",
+   "summary": "Tras completar ya cuatro vuelos del Starship Versión 3 (V3), la línea de producción de SpaceX en Starbase es…\nLa entrada «Los plazos de construcción y pruebas del Starship V3 apuntan a un ritmo acelerado» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-01T15:44:49Z",
+   "eu": false
+  },
   {
    "id": 41009,
    "title": "Avance del lanzamiento: el Falcon 9 y los cohetes chinos tienen previsto despegar durante una semana tranquila",
@@ -190,46 +210,6 @@
    "summary": "China ha enviado esta tarde, hora del Este de EE. UU., una nueva tripulación a la estación espacial Tiangong. Junto a dos taikonautas chinos se encuentra el primer astronauta de Pakistán, Muhammad Zeeshan Ali. Es la primera vez que China […]",
    "publishedAt": "2026-11-25T00:58:29Z",
    "eu": false
-  },
-  {
-   "id": 40965,
-   "title": "Los equipos definen la arquitectura de la misión del SR-1 Freedom de la NASA",
-   "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
-   "site": "NASA",
-   "summary": "La NASA ha completado una revisión exhaustiva del «Space Reactor-1 (SR-1) Freedom» y ha definido los elementos clave de la nave espacial, cuyo lanzamiento está previsto para 2028 y que demostrará por primera vez la propulsión eléctrica nuclear en el espacio profundo.   Expertos de toda la agencia, del Departamento de Energía de EE. UU. (DOE) y del sector se reunieron en el Centro de Investigación Glenn de la NASA […]",
-   "publishedAt": "2026-11-24T21:04:32Z",
-   "eu": false
-  },
-  {
-   "id": 40963,
-   "title": "Arianespace completa el décimo vuelo del Ariane 6; el próximo está previsto para el 17 de diciembre",
-   "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Arianespace-Completes-10th-Ariane-6-Flight-With-Next-Expected-on-17-December.webp",
-   "site": "European Spaceflight",
-   "summary": "Arianespace ha completado con éxito el décimo vuelo de su cohete Ariane 6, poniendo en órbita otros 36 satélites Amazon Leo. Actualmente se prevé que el sexto y probablemente último vuelo del cohete en 2026 tenga lugar el 17 de diciembre. El cohete Ariane 6 despegó del Centro Espacial de Guayana a las 11:14 UTC del 24 de noviembre. […]\nLa entrada «Arianespace completa el décimo vuelo del Ariane 6; el próximo está previsto para el 17 de diciembre» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-24T19:55:08Z",
-   "eu": true
-  },
-  {
-   "id": 40960,
-   "title": "Resumen de la misión CRS-25 de Northrop Grumman de la NASA",
-   "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ntv-ng-crs-25-falcon9-cygnus-overview-2160-dark.png",
-   "site": "NASA",
-   "summary": "La misión «Northrop Grumman Commercial Resupply Services 25» de la NASA, también conocida como Northrop Grumman CRS-25, transportará unas 11 000 libras de material científico y suministros a la Estación Espacial Internacional. La misión será el tercer vuelo del Cygnus XL de la empresa, la versión más grande y con mayor capacidad de carga de su nave espacial alimentada con energía solar. El Cygnus XL se lanzará a bordo de un […]",
-   "publishedAt": "2026-11-24T19:09:16Z",
-   "eu": false
-  },
-  {
-   "id": 40962,
-   "title": "Programa de AGU Hyperwall",
-   "url": "https://science.nasa.gov/earth/agu-hyperwall-schedule/",
-   "image": "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
-   "site": "NASA",
-   "summary": "Unión Geofísica Americana (AGU) 2026. Acércate a la NASA en la sala de exposiciones (stand n.º 525) para asistir a las sesiones de «Hyperwall Storytelling» a cargo de expertos de la NASA. A continuación se incluye el programa completo de Hyperwall. MARTES, 17 DE NOVIEMBRE 10:30 h Simulaciones hidrológicas de alta resolución e interfaces de superinteligencia agénica para cartografiar la disponibilidad de agua y los fenómenos extremos Sujay Kumar 11:00 h Métodos CFD con resolución a escala para predecir el «límite de la envolvente de vuelo» de las aeronaves Jared […]",
-   "publishedAt": "2026-11-24T18:55:42Z",
-   "eu": true
   }
  ]
 }
