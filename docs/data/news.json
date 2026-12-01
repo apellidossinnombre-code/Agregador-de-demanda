@@ -1,6 +1,36 @@
 {
- "updatedAt": 1796038300238,
+ "updatedAt": 1796084312591,
  "news": [
+  {
+   "id": 41009,
+   "title": "Avance del lanzamiento: el Falcon 9 y los cohetes chinos tienen previsto despegar durante una semana tranquila",
+   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Ahora que el año 2026 se acerca a su último mes, esta semana presenta una agenda relativamente ligera de…\nLa entrada «Avance de lanzamientos: el Falcon 9 y los cohetes chinos tienen previsto volar durante una semana tranquila» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-11-30T21:17:30Z",
+   "eu": false
+  },
+  {
+   "id": 41006,
+   "title": "Isar Aerospace presenta el «Spectrum Super Heavy», un cohete reutilizable de 50 toneladas",
+   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791.jpg",
+   "site": "NASASpaceflight",
+   "summary": "Isar Aerospace ha presentado el Spectrum Super Heavy, un vehículo de lanzamiento de 101 metros diseñado para transportar 50…\nLa entrada «Isar Aerospace presenta el Spectrum Super Heavy, un vehículo reutilizable de 50 toneladas» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-11-30T13:04:28Z",
+   "eu": true
+  },
+  {
+   "id": 41005,
+   "title": "Isar Aerospace da a conocer sus planes para un cohete superpesado reutilizable",
+   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Isar-Aerospace-Unveils-Plans-for-Reusable-Super-Heavy-Rocket.webp",
+   "site": "European Spaceflight",
+   "summary": "El fabricante alemán de cohetes Isar Aerospace ha dado a conocer sus planes para desarrollar un vehículo de lanzamiento de gran capacidad y parcialmente reutilizable, capaz de transportar cargas útiles de hasta 50 toneladas a la órbita terrestre baja. La empresa tiene previsto lanzar el cohete por primera vez en 2031. El anuncio se realizó el 30 de noviembre durante la inauguración de la nueva sede de la empresa […]\nLa entrada «Isar Aerospace desvela sus planes para un cohete superpesado reutilizable» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-11-30T11:54:30Z",
+   "eu": true
+  },
   {
    "id": 41002,
    "title": "El primer astronauta de Pakistán regresa a la Tierra a bordo del Shenzhou-23",
@@ -199,26 +229,6 @@
    "site": "NASA",
    "summary": "Unión Geofísica Americana (AGU) 2026. Acércate a la NASA en la sala de exposiciones (stand n.º 525) para asistir a las sesiones de «Hyperwall Storytelling» a cargo de expertos de la NASA. A continuación se incluye el programa completo de Hyperwall. MARTES, 17 DE NOVIEMBRE 10:30 h Simulaciones hidrológicas de alta resolución e interfaces de superinteligencia agénica para cartografiar la disponibilidad de agua y los fenómenos extremos Sujay Kumar 11:00 h Métodos CFD con resolución a escala para predecir el «límite de la envolvente de vuelo» de las aeronaves Jared […]",
    "publishedAt": "2026-11-24T18:55:42Z",
-   "eu": true
-  },
-  {
-   "id": 40957,
-   "title": "La estación espacial Tiangong recibirá a su primer visitante internacional",
-   "url": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Chang-Zheng-2FG-Y24-carrying-Shenzhou-24-spacecraft-arrives-at-the-launch-site-on-November-17-CMSA.webp",
-   "site": "NASASpaceflight",
-   "summary": "China se está preparando para lanzar la nave espacial tripulada Shenzhou-24 hacia la estación espacial Tiangong («palacio celestial»)…\nLa entrada «La estación espacial Tiangong dará la bienvenida a su primer visitante internacional» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-24T16:26:52Z",
-   "eu": false
-  },
-  {
-   "id": 40958,
-   "title": "El helicóptero «Dragonfly» de la NASA, destinado a Titán, ya tiene «ojos»",
-   "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DragonCamInstall.jpg",
-   "site": "NASA",
-   "summary": "Los instrumentos científicos para el «Dragonfly» de la NASA están empezando a llegar al Laboratorio de Física Aplicada (APL) de la Universidad Johns Hopkins, en Laurel (Maryland), donde se está montando este helicóptero del tamaño de un coche para su misión de exploración de Titán, la luna más grande de Saturno. La primera en llegar ha sido la DragonCam, que consta de siete cámaras diseñadas para caracterizar la superficie de Titán a múltiples escalas durante […]",
-   "publishedAt": "2026-11-24T15:44:38Z",
    "eu": true
   }
  ]

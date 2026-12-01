@@ -295,5 +295,14 @@
    "https://es.wikipedia.org/wiki/Historia_de_Microsoft_Flight_Simulator"
   ],
   "at": 1795765059631
+ },
+ "846775f9-6a84-4a63-9077-660feffa4dab": {
+  "key": "a70449fc9b40",
+  "text": "Vega-C, de Avio S.p.A, lleva CSG-4 a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana. El CSG-4 es un satélite de observación de la Tierra de la Agencia Espacial Italiana, que forma parte de una constelación de reconocimiento que utiliza radares de apertura sintética que operan en la banda X.",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega"
+  ],
+  "at": 1796084311409
  }
 }
