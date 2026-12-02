@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796141802015,
+ "updatedAt": 1796219905234,
  "news": [
+  {
+   "id": 41019,
+   "title": "La NASA pone en marcha un modelo básico para apoyar la investigación médica",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
+   "site": "NASA",
+   "summary": "Científicos de la NASA han creado BridgeRNA, un modelo de aprendizaje automático de código abierto entrenado con datos biológicos, lo que abre la puerta a estudios que podrían mejorar los resultados sanitarios tanto en el espacio como en la Tierra.",
+   "publishedAt": "2026-12-01T20:00:48Z",
+   "eu": false
+  },
   {
    "id": 41015,
    "title": "Isar Aerospace, con sede en Alemania, anuncia sus planes para un cohete reutilizable de gran capacidad de carga",
@@ -27,7 +37,7 @@
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
    "site": "NASASpaceflight",
-   "summary": "Ahora que el año 2026 se acerca a su último mes, esta semana presenta una agenda relativamente ligera de…\nLa entrada «Avance de lanzamientos: el Falcon 9 y los cohetes chinos tienen previsto volar durante una semana tranquila» se publicó por primera vez en NASASpaceFlight.com.",
+   "summary": "Ahora que el año 2026 se acerca a su último mes, esta semana presenta una agenda relativamente ligera de…\nLa entrada «Avance de lanzamientos: el Falcon 9 y los cohetes chinos tienen previsto despegar durante una semana tranquila» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-11-30T21:17:30Z",
    "eu": false
   },
@@ -77,7 +87,7 @@
    "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
    "site": "NASASpaceflight",
-   "summary": "El 29 de noviembre, un cohete Falcon 9 de SpaceX pondrá en órbita la nave de carga Cygnus XL de Northrop Grumman…\nLa entrada «El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25» apareció primero en NASASpaceFlight.com.",
+   "summary": "El 29 de noviembre, un cohete Falcon 9 de SpaceX pondrá en órbita la nave de carga Cygnus XL de Northrop Grumman…\nLa entrada «El Falcon 9 se prepara para lanzar el Cygnus XL a la ISS en la misión CRS NG-25» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-11-28T21:44:33Z",
    "eu": false
   },
@@ -87,7 +97,7 @@
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
    "site": "Spaceflight Now",
-   "summary": "La misión NG-25 es el vigésimo quinto vuelo de una nave espacial Cygnus a la estación espacial, en el marco del contrato de Servicios Comerciales de Reabastecimiento de la NASA. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto para el domingo 29 de noviembre a las 10:47 a. m. EST (15:47 UTC). ",
+   "summary": "La misión NG-25 es el vigésimo quinto vuelo de una nave espacial Cygnus a la estación espacial, en el marco del contrato de Servicios Comerciales de Reabastecimiento de la NASA. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto para el domingo 29 de noviembre a las 10:47 a. m. EST (15:47 UTC).",
    "publishedAt": "2026-11-28T19:17:04Z",
    "eu": false
   },
@@ -97,7 +107,7 @@
    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
    "site": "Spaceflight Now",
-   "summary": "La misión USSF-380 será el séptimo vuelo destinado a esta constelación de satélites de la Fuerza Espacial de EE. UU. El despegue del cohete Falcon 9 desde la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 20:39 h PST / 23:39 h EST del 28 de noviembre (04:39 UTC del 29 de noviembre). ",
+   "summary": "La misión USSF-380 será el séptimo vuelo destinado a esta constelación de satélites de la Fuerza Espacial de EE. UU. El despegue del cohete Falcon 9 desde la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 20:39 h PST / 23:39 h EST del 28 de noviembre (04:39 UTC del 29 de noviembre).",
    "publishedAt": "2026-11-28T14:05:09Z",
    "eu": false
   },
@@ -107,7 +117,7 @@
    "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
    "site": "Spaceflight Now",
-   "summary": "La misión «Night Owls Never Sleep» puso en órbita un satélite con radar de apertura sintética para la empresa japonesa de imágenes terrestres Synspective. El despegue tuvo lugar a las 13:15 h NZDT / 00:15 UTC del 27 de noviembre (19:15 h EST del 26 de noviembre). ",
+   "summary": "La misión «Night Owls Never Sleep» puso en órbita un satélite con radar de apertura sintética para la empresa japonesa de imágenes terrestres Synspective. El despegue tuvo lugar a las 13:15 NZDT / 00:15 UTC del 27 de noviembre (19:15 EST del 26 de noviembre).",
    "publishedAt": "2026-11-28T10:11:47Z",
    "eu": false
   },
@@ -190,26 +200,6 @@
    "summary": "MaiaSpace, filial de ArianeGroup, ha enviado a la Guayana Francesa modelos mecánicos a escala real de la primera y la segunda etapa de su cohete Maia. Las etapas se utilizarán para una serie de ensayos combinados en el Centro Espacial de Guayana durante el primer semestre de 2027. MaiaSpace anunció el 25 de noviembre que las dos etapas salieron de las instalaciones de la empresa […]\nLa entrada «MaiaSpace envía modelos mecánicos del Maia al lugar de lanzamiento» apareció primero en European Spaceflight.",
    "publishedAt": "2026-11-25T18:51:13Z",
    "eu": true
-  },
-  {
-   "id": 40969,
-   "title": "Avance del lanzamiento: cohetes rusos, chinos y de SpaceX lanzarán misiones a la estación espacial",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Está previsto el lanzamiento de diez cohetes durante la próxima semana, tres de los cuales visitarán dos…\nLa entrada «Avance de lanzamientos: cohetes rusos, chinos y de SpaceX para misiones a la estación espacial» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-25T01:06:02Z",
-   "eu": false
-  },
-  {
-   "id": 40968,
-   "title": "El primer astronauta paquistaní se dirige a Tiangong",
-   "url": "https://spacepolicyonline.com/news/first-pakistani-astronaut-enroute-to-tiangong/",
-   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/shenzhou-24-liftoff-300x135.jpg",
-   "site": "SpacePolicyOnline.com",
-   "summary": "China ha enviado esta tarde, hora del Este de EE. UU., una nueva tripulación a la estación espacial Tiangong. Junto a dos taikonautas chinos se encuentra el primer astronauta de Pakistán, Muhammad Zeeshan Ali. Es la primera vez que China […]",
-   "publishedAt": "2026-11-25T00:58:29Z",
-   "eu": false
   }
  ]
 }
