@@ -1,6 +1,36 @@
 {
- "updatedAt": 1796219905234,
+ "updatedAt": 1796315024068,
  "news": [
+  {
+   "id": 41038,
+   "title": "La capacidad europea para el lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6",
+   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
+   "site": "European Spaceflight",
+   "summary": "El desarrollo de una capacidad europea de transporte de tripulación podría requerir la construcción de una segunda plataforma de lanzamiento del Ariane 6 si en 2031 se selecciona este cohete para llevar a los astronautas del continente a órbita. La Agencia Espacial Europea (ESA) ha estimado provisionalmente que el desarrollo de dicha capacidad podría costar 9.000 millones de euros. La capacidad de transporte de tripulación propuesta […]\nLa entrada «La capacidad europea de lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-03T14:01:21Z",
+   "eu": true
+  },
+  {
+   "id": 41031,
+   "title": "Latitude traslada la segunda etapa del Zephyr desde la fábrica hasta el banco de pruebas",
+   "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
+   "site": "NASASpaceflight",
+   "summary": "La pequeña empresa francesa de lanzamientos Latitude ha trasladado la segunda etapa de su cohete Zephyr desde…\nLa entrada «Latitude traslada la segunda etapa del Zephyr de la fábrica al banco de pruebas» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-02T21:48:23Z",
+   "eu": false
+  },
+  {
+   "id": 41025,
+   "title": "Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María",
+   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
+   "site": "European Spaceflight",
+   "summary": "Portugal sigue adelante con sus planes de construir una base de lanzamiento de 15 millones de euros para la Fuerza Aérea Portuguesa en la isla de Santa María, en las Azores. Los planes han suscitado la oposición de la empresa que está desarrollando un puerto espacial comercial en la isla, la cual ha advertido de que podría verse obligada a abandonar el proyecto si […]\nLa entrada «Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-02T15:39:52Z",
+   "eu": true
+  },
   {
    "id": 41019,
    "title": "La NASA pone en marcha un modelo básico para apoyar la investigación médica",
@@ -150,56 +180,6 @@
    "summary": "El Nova Pathfinder de Stoke Space avanza hacia su lanzamiento inaugural a principios de 2027 tras la llegada…\nLa entrada «El propulsor Nova Pathfinder de Stoke Space llega a la SLC-14 antes de su debut en 2027» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-11-27T14:52:40Z",
    "eu": false
-  },
-  {
-   "id": 40989,
-   "title": "Cientos de trabajadores de ArianeGroup se declaran en huelga en Bremen",
-   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-   "site": "European Spaceflight",
-   "summary": "Cerca de 650 empleados de la planta de ArianeGroup en Bremen (Alemania) participaron en una huelga de 24 horas el 24 de noviembre. La planta se encarga de la producción de las etapas superiores del Ariane 6. En un comunicado publicado el 24 de noviembre, el sindicato alemán IG Metall anunció que cerca de 39 000 empleados de 22 plantas repartidas por el norte de Alemania habían participado en […]\nLa entrada «Cientos de trabajadores de ArianeGroup se declaran en huelga en Bremen» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-27T14:32:07Z",
-   "eu": true
-  },
-  {
-   "id": 40988,
-   "title": "La misión NG-25 de la NASA pondrá en marcha una investigación pionera sobre cultivos espaciales",
-   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-   "site": "NASA",
-   "summary": "Los experimentos de la NASA, entre los que se incluye un sistema de cultivo espacial pionero en su género, viajarán a la Estación Espacial Internacional a bordo de la 25.ª misión de Servicios de Reabastecimiento Comercial de Northrop Grumman para la agencia. Los estudios de la División de Ciencias Biológicas y Físicas de la NASA impulsarán la investigación en beneficio de la vida en la Tierra y de la exploración futura, ampliando el conocimiento sobre los cultivos espaciales y la salud humana. Innovadores […]",
-   "publishedAt": "2026-11-27T14:22:00Z",
-   "eu": false
-  },
-  {
-   "id": 40980,
-   "title": "La FCC da luz verde al plan de SpaceX de lanzar un millón de satélites «Starmind» destinados a centros de datos",
-   "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261125_Starmind_rendering.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La autorización concedida por la Comisión Federal de Comunicaciones exige a SpaceX que ponga en órbita el primero de estos satélites antes del 25 de noviembre de 2033. Se exige que la constelación completa esté operativa a más tardar el 25 de noviembre de 2040. ",
-   "publishedAt": "2026-11-26T01:27:58Z",
-   "eu": false
-  },
-  {
-   "id": 40979,
-   "title": "La FCC aprueba el proyecto de Elon Musk de un millón de centros de datos orbitales",
-   "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/",
-   "image": "https://s.w.org/images/core/emoji/16.0.1/72x72/1f1fa-1f1f8.png",
-   "site": "SpacePolicyOnline.com",
-   "summary": "El presidente de la FCC, Brendan Carr, ha anunciado hoy que la FCC ha aprobado la solicitud de Elon Musk de poner en órbita terrestre baja un millón de satélites que servirán como centros de datos en el espacio. […]",
-   "publishedAt": "2026-11-26T00:42:50Z",
-   "eu": false
-  },
-  {
-   "id": 40977,
-   "title": "MaiaSpace envía los modelos mecánicos de Maia al lugar de lanzamiento",
-   "url": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/MaiaSpace-Ships-Maia-Mechanical-Models-to-Launch-Site.webp",
-   "site": "European Spaceflight",
-   "summary": "MaiaSpace, filial de ArianeGroup, ha enviado a la Guayana Francesa modelos mecánicos a escala real de la primera y la segunda etapa de su cohete Maia. Las etapas se utilizarán para una serie de ensayos combinados en el Centro Espacial de Guayana durante el primer semestre de 2027. MaiaSpace anunció el 25 de noviembre que las dos etapas salieron de las instalaciones de la empresa […]\nLa entrada «MaiaSpace envía modelos mecánicos del Maia al lugar de lanzamiento» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-25T18:51:13Z",
-   "eu": true
   }
  ]
 }
