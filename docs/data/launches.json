@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796374665968,
+ "updatedAt": 1796406518146,
  "launches": [
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -41,11 +41,11 @@
     },
     {
      "t": "-PT35M",
-     "d": "Inicio de la carga de oxígeno líquido en la primera etapa"
+     "d": "Inicio de la carga de combustible propulsor"
     },
     {
      "t": "-PT35M",
-     "d": "Inicio de la carga de combustible propulsor"
+     "d": "Inicio de la carga de oxígeno líquido en la primera etapa"
     },
     {
      "t": "-PT16M",
@@ -93,11 +93,11 @@
     },
     {
      "t": "PT2M29S",
-     "d": "Fin de la maniobra de retorno del propulsor auxiliar"
+     "d": "Inicio de la maniobra de retorno del propulsor auxiliar"
     },
     {
      "t": "PT2M29S",
-     "d": "Inicio de la maniobra de retorno del propulsor auxiliar"
+     "d": "Fin de la maniobra de retorno del propulsor auxiliar"
     },
     {
      "t": "PT2M58S",
@@ -147,7 +147,7 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 651,
+    "total": 652,
     "ok": 650,
     "fail": 1
    },

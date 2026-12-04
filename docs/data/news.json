@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796374667748,
+ "updatedAt": 1796406520043,
  "news": [
+  {
+   "id": 41053,
+   "title": "La NASA e Italia ofrecerán información actualizada sobre los planes para la base lunar",
+   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+   "site": "NASA",
+   "summary": "La NASA participará en el Día del Espacio Italiano, organizado por la Embajada de Italia en Washington el martes 8 de diciembre, para compartir con socios internacionales y comerciales los avances hacia una presencia sostenida en la superficie lunar. La delegación de la agencia, encabezada por el administrador de la NASA, Jared Isaacman, participará en las siguientes actividades a lo largo del día (todas […]",
+   "publishedAt": "2026-12-04T15:22:27Z",
+   "eu": true
+  },
   {
    "id": 41048,
    "title": "El cohete Falcon 9 de SpaceX lanzará satélites canadienses de imágenes por radar desde Cabo Cañaveral",
@@ -120,26 +130,6 @@
    "summary": "El fabricante alemán de cohetes Isar Aerospace ha dado a conocer sus planes para desarrollar un vehículo de lanzamiento de gran capacidad y parcialmente reutilizable, capaz de transportar cargas útiles de hasta 50 toneladas a la órbita terrestre baja. La empresa tiene previsto lanzar el cohete por primera vez en 2031. El anuncio se realizó el 30 de noviembre durante la inauguración de la nueva sede de la empresa […]\nLa entrada «Isar Aerospace desvela sus planes para un cohete superpesado reutilizable» apareció primero en European Spaceflight.",
    "publishedAt": "2026-11-30T11:54:30Z",
    "eu": true
-  },
-  {
-   "id": 41002,
-   "title": "El primer astronauta de Pakistán regresa a la Tierra a bordo del Shenzhou-23",
-   "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
-   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/Shenzhou-23-up-300x218.jpg",
-   "site": "SpacePolicyOnline.com",
-   "summary": "El primer astronauta de Pakistán ha regresado hoy a la Tierra tras pasar cinco días en la estación espacial china Tiangong. Muhammad Zeeshan Ali despegó el martes (hora del Este) a bordo del Shenzhou-24 junto con dos taikonautas chinos y llegó […]",
-   "publishedAt": "2026-11-30T01:49:25Z",
-   "eu": false
-  },
-  {
-   "id": 41001,
-   "title": "Lanzamiento de carga científica de la NASA a bordo del CRS-25 de Northrop Grumman",
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
-   "site": "NASA",
-   "summary": "La NASA está enviando más investigaciones científicas, demostraciones tecnológicas y suministros para la tripulación a la Estación Espacial Internacional tras el exitoso lanzamiento de la misión «Northrop Grumman Commercial Resupply Services 25» (CRS-25) de la agencia. La nave espacial Cygnus XL de la empresa, que transporta aproximadamente 11 000 libras de carga al laboratorio orbital, despegó a las 10:47 h EST del domingo […]",
-   "publishedAt": "2026-11-29T20:17:39Z",
-   "eu": false
   }
  ]
 }
