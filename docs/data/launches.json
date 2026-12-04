@@ -1,11 +1,11 @@
 {
- "updatedAt": 1796315021854,
+ "updatedAt": 1796374665968,
  "launches": [
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "date": "2026-12-06T15:44:00Z",
-   "status": "TBC",
+   "date": "2026-12-06T15:54:00Z",
+   "status": "Go",
    "vehicle": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "providerCountry": "USA",
@@ -18,23 +18,128 @@
    "webcastLive": false,
    "boosters": [
     {
-     "serial": "Unknown F9",
+     "serial": "B1095",
      "type": "Core",
-     "reused": null,
-     "flight": null,
-     "flights": null,
-     "landOk": null,
-     "landTry": null,
-     "first": null,
-     "last": null,
-     "status": "N/A",
-     "turn": null,
+     "reused": true,
+     "flight": 9,
+     "flights": 8,
+     "landOk": 8,
+     "landTry": 8,
+     "first": "2025-05-21T03:19:10Z",
+     "last": "2026-11-07T00:48:42Z",
+     "status": "active",
+     "turn": 29,
      "target": "Landing Zone 4",
      "targetType": "RTLS"
     }
    ],
-   "windowEnd": "2026-12-06T16:48:00Z",
-   "timeline": [],
+   "windowEnd": "2026-12-06T15:54:00Z",
+   "timeline": [
+    {
+     "t": "-PT38M",
+     "d": "El director de lanzamiento verifica que se da luz verde a la carga de propulsante"
+    },
+    {
+     "t": "-PT35M",
+     "d": "Inicio de la carga de oxígeno líquido en la primera etapa"
+    },
+    {
+     "t": "-PT35M",
+     "d": "Inicio de la carga de combustible propulsor"
+    },
+    {
+     "t": "-PT16M",
+     "d": "Inicio de la carga de oxígeno líquido en la segunda etapa"
+    },
+    {
+     "t": "-PT7M",
+     "d": "Inicio de la refrigeración del motor"
+    },
+    {
+     "t": "-PT1M",
+     "d": "Los depósitos de combustible se presurizan hasta los niveles de vuelo"
+    },
+    {
+     "t": "-PT1M",
+     "d": "El ordenador de a bordo se encarga de la cuenta atrás y realiza las últimas comprobaciones"
+    },
+    {
+     "t": "-PT45S",
+     "d": "El director de lanzamiento verifica que todo está listo para el despegue"
+    },
+    {
+     "t": "-PT3S",
+     "d": "Inicio de la secuencia de encendido del motor"
+    },
+    {
+     "t": "P0D",
+     "d": "Primer movimiento ascendente del cohete"
+    },
+    {
+     "t": "PT1M5S",
+     "d": "Presión dinámica máxima"
+    },
+    {
+     "t": "PT2M12S",
+     "d": "Apagado del motor principal"
+    },
+    {
+     "t": "PT2M16S",
+     "d": "Separación de la segunda etapa de la primera"
+    },
+    {
+     "t": "PT2M24S",
+     "d": "Primer arranque del segundo motor"
+    },
+    {
+     "t": "PT2M29S",
+     "d": "Fin de la maniobra de retorno del propulsor auxiliar"
+    },
+    {
+     "t": "PT2M29S",
+     "d": "Inicio de la maniobra de retorno del propulsor auxiliar"
+    },
+    {
+     "t": "PT2M58S",
+     "d": "Separación de la carena de carga útil"
+    },
+    {
+     "t": "PT6M2S",
+     "d": "Inicio de la maniobra de entrada en la atmósfera"
+    },
+    {
+     "t": "PT6M17S",
+     "d": "Fin de la maniobra de entrada en la atmósfera"
+    },
+    {
+     "t": "PT7M9S",
+     "d": "Inicio de la maniobra de aterrizaje de la primera etapa"
+    },
+    {
+     "t": "PT7M42S",
+     "d": "Aterrizaje de la primera etapa"
+    },
+    {
+     "t": "PT8M8S",
+     "d": "Primera parada del segundo motor"
+    },
+    {
+     "t": "PT50M58S",
+     "d": "Segundo arranque del segundo motor"
+    },
+    {
+     "t": "PT51M2S",
+     "d": "Segunda desconexión del segundo motor"
+    },
+    {
+     "t": "PT55M10S",
+     "d": "Inicio de la secuencia de despliegue de la carga útil"
+    },
+    {
+     "t": "PT1H29M",
+     "d": "Fin de la secuencia de despliegue de la carga útil."
+    }
+   ],
    "rocket": {
     "family": "Falcon",
     "length": 70,
@@ -48,8 +153,18 @@
    },
    "lat": 34.632,
    "lon": -120.611,
-   "webcasts": [],
-   "links": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
+     "title": "OneWeb Launch 21 Mission"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.spacex.com/launches/oneweblaunch21",
+     "title": "SpaceX"
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
    "vehEU": false,
    "payEU": true,
