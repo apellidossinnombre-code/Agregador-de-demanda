@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796490222161,
+ "updatedAt": 1796511960703,
  "launches": [
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -57,11 +57,11 @@
     },
     {
      "t": "-PT1M",
-     "d": "Los depósitos de combustible se presurizan hasta los niveles de vuelo"
+     "d": "El ordenador de a bordo se encarga de la cuenta atrás y realiza las últimas comprobaciones"
     },
     {
      "t": "-PT1M",
-     "d": "El ordenador de a bordo se encarga de la cuenta atrás y realiza las últimas comprobaciones"
+     "d": "Los depósitos de combustible se presurizan hasta los niveles de vuelo"
     },
     {
      "t": "-PT45S",
@@ -93,11 +93,11 @@
     },
     {
      "t": "PT2M29S",
-     "d": "Inicio de la maniobra de retorno del propulsor auxiliar"
+     "d": "Fin de la maniobra de retorno del propulsor auxiliar"
     },
     {
      "t": "PT2M29S",
-     "d": "Fin de la maniobra de retorno del propulsor auxiliar"
+     "d": "Inicio de la maniobra de retorno del propulsor auxiliar"
     },
     {
      "t": "PT2M58S",
@@ -147,8 +147,8 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 652,
-    "ok": 651,
+    "total": 653,
+    "ok": 652,
     "fail": 1
    },
    "lat": 34.632,
