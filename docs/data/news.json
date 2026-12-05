@@ -1,6 +1,26 @@
 {
- "updatedAt": 1796406520043,
+ "updatedAt": 1796429698477,
  "news": [
+  {
+   "id": 41056,
+   "title": "SpaceX lanza desde Cabo Cañaveral unos satélites canadienses de imágenes por radar",
+   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "El Falcon 9 despegó con un rugido sobre el Complejo de Lanzamiento Espacial 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral a la hora prevista, a las 7:55 a. m. EST (12:55 UTC), antes de virar hacia una trayectoria noreste y acelerar hasta más de 20 veces la velocidad del sonido, impulsando sus cargas útiles hasta sus órbitas de destino. Además de las dos naves espaciales de imágenes por radar, el cohete transportaba tres satélites más pequeños en un vuelo compartido y desplegó las cinco naves a lo largo de la misión, que duró aproximadamente dos horas. ",
+   "publishedAt": "2026-12-04T21:48:47Z",
+   "eu": false
+  },
+  {
+   "id": 41055,
+   "title": "La nave 43 se prepara para una prueba de encendido estático, mientras que el propulsor 24 se prepara para su traslado al KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
+   "site": "NASASpaceflight",
+   "summary": "Menos de un mes después del vuelo 15, SpaceX tiene previsto realizar una prueba de encendido estático de la nave 43 para…\nLa entrada «La nave 43 lista para una prueba de encendido estático mientras el propulsor 24 se prepara para el KSC» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-04T21:08:03Z",
+   "eu": false
+  },
   {
    "id": 41053,
    "title": "La NASA e Italia ofrecerán información actualizada sobre los planes para la base lunar",
@@ -110,26 +130,6 @@
    "summary": "Ahora que el año 2026 se acerca a su último mes, esta semana presenta una agenda relativamente ligera de…\nLa entrada «Avance de lanzamientos: el Falcon 9 y los cohetes chinos tienen previsto despegar durante una semana tranquila» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-11-30T21:17:30Z",
    "eu": false
-  },
-  {
-   "id": 41006,
-   "title": "Isar Aerospace presenta el «Spectrum Super Heavy», un cohete reutilizable de 50 toneladas",
-   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Isar Aerospace ha presentado el Spectrum Super Heavy, un vehículo de lanzamiento de 101 metros diseñado para transportar 50…\nLa entrada «Isar Aerospace presenta el Spectrum Super Heavy, un vehículo reutilizable de 50 toneladas» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-11-30T13:04:28Z",
-   "eu": true
-  },
-  {
-   "id": 41005,
-   "title": "Isar Aerospace da a conocer sus planes para un cohete superpesado reutilizable",
-   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Isar-Aerospace-Unveils-Plans-for-Reusable-Super-Heavy-Rocket.webp",
-   "site": "European Spaceflight",
-   "summary": "El fabricante alemán de cohetes Isar Aerospace ha dado a conocer sus planes para desarrollar un vehículo de lanzamiento de gran capacidad y parcialmente reutilizable, capaz de transportar cargas útiles de hasta 50 toneladas a la órbita terrestre baja. La empresa tiene previsto lanzar el cohete por primera vez en 2031. El anuncio se realizó el 30 de noviembre durante la inauguración de la nueva sede de la empresa […]\nLa entrada «Isar Aerospace desvela sus planes para un cohete superpesado reutilizable» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-11-30T11:54:30Z",
-   "eu": true
   }
  ]
 }
