@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796529260321,
+ "updatedAt": 1796562191803,
  "news": [
+  {
+   "id": 41064,
+   "title": "El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se aplaza hasta mayo de 2027",
+   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
+   "site": "European Spaceflight",
+   "summary": "Mientras la agencia aeroespacial alemana DLR lleva a cabo una última ronda de pruebas de su «Reusability Flight Experiment» (ReFEx), ha anunciado que tiene previsto lanzar el demostrador en mayo de 2027. Anteriormente se esperaba que el vuelo tuviera lugar antes de finales de 2026. En una actualización del 3 de diciembre, el DLR reveló que el ReFEx es […]\nLa entrada «El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se retrasa hasta mayo de 2027» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-06T06:00:31Z",
+   "eu": true
+  },
   {
    "id": 41062,
    "title": "Cobertura en directo: SpaceX lanzará satélites de recopilación de información para la NRO",
@@ -130,16 +140,6 @@
    "summary": "El lanzador previsto se presentó junto con una serie de inversiones en infraestructuras destinadas a respaldar el aumento de la producción de los cohetes Spectrum de pequeña capacidad de la empresa. ",
    "publishedAt": "2026-12-01T15:47:48Z",
    "eu": true
-  },
-  {
-   "id": 41014,
-   "title": "Los plazos de fabricación y pruebas de la Starship V3 apuntan a un ritmo acelerado",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Tras completar ya cuatro vuelos del Starship Versión 3 (V3), la línea de producción de SpaceX en Starbase es…\nLa entrada «Los plazos de construcción y pruebas del Starship V3 apuntan a un ritmo acelerado» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-01T15:44:49Z",
-   "eu": false
   }
  ]
 }
