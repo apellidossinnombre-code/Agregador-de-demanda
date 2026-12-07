@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796610836387,
+ "updatedAt": 1796644869143,
  "news": [
   {
    "id": 41064,
@@ -130,16 +130,6 @@
    "summary": "Científicos de la NASA han creado BridgeRNA, un modelo de aprendizaje automático de código abierto entrenado con datos biológicos, lo que abre la puerta a estudios que podrían mejorar los resultados sanitarios tanto en el espacio como en la Tierra.",
    "publishedAt": "2026-12-01T20:00:48Z",
    "eu": false
-  },
-  {
-   "id": 41015,
-   "title": "Isar Aerospace, con sede en Alemania, anuncia sus planes para un cohete reutilizable de gran capacidad de carga",
-   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
-   "site": "Spaceflight Now",
-   "summary": "El lanzador previsto se presentó junto con una serie de inversiones en infraestructuras destinadas a respaldar el aumento de la producción de los cohetes Spectrum de pequeña capacidad de la empresa. ",
-   "publishedAt": "2026-12-01T15:47:48Z",
-   "eu": true
   }
  ]
 }

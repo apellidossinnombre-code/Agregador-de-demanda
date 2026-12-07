@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796610836008,
+ "updatedAt": 1796644868819,
  "launches": [
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -154,6 +154,14 @@
    "lat": 34.632,
    "lon": -120.611,
    "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8",
+     "title": "GO! - SpaceX - Falcon 9 - OneWeb 21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AR5Vge3Cf48",
+     "title": "Watch live: SpaceX Falcon 9 rocket launches from California with 32 satellites for OneWeb"
+    },
     {
      "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
      "title": "OneWeb Launch 21 Mission"
@@ -335,54 +343,6 @@
    "resumenAuto": true,
    "resumenFuentes": [
     "https://thespacedevs.com/llapi"
-   ]
-  },
-  {
-   "id": "ed2bf159-ee2d-4b60-bb8e-e964c005c8d9",
-   "name": "Zéphyr | Maiden Flight",
-   "date": "2026-12-31T00:00:00Z",
-   "status": "TBD",
-   "vehicle": "Zéphyr",
-   "provider": "Latitude",
-   "providerCountry": "FRA",
-   "payload": "Maiden Flight",
-   "missionType": "Test Flight",
-   "orbit": "Low Earth Orbit",
-   "description": "Vuelo inaugural del pequeño vehículo de lanzamiento Zéphyr.",
-   "pad": "Launch Complex 3",
-   "location": "Etlaq Spaceport",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "timeline": [],
-   "rocket": {
-    "family": "",
-    "length": 19,
-    "diameter": 1.5,
-    "reusable": false,
-    "leo": 100,
-    "stages": "2",
-    "total": 0,
-    "ok": 0,
-    "fail": 0
-   },
-   "lat": 18.7862,
-   "lon": 56.822,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/z25c325a9phyr_image_20251116181217.jpg",
-   "vehEU": true,
-   "payEU": true,
-   "euReason": [
-    "lanzador: operador Latitude",
-    "carga: Latitude"
-   ],
-   "resumen": "Zéphyr, de Latitude, lleva Maiden Flight a Low Earth Orbit desde Etlaq Spaceport. Vuelo inaugural del pequeño vehículo de lanzamiento Zéphyr. El vuelo inaugural, también conocido como primer vuelo, de una aeronave es la primera ocasión en la que esta despega por sus propios medios.",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi",
-    "https://es.wikipedia.org/wiki/Zephyr",
-    "https://en.wikipedia.org/wiki/Maiden_flight"
    ]
   },
   {
