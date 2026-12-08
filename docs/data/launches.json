@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796732725951,
+ "updatedAt": 1796773384811,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -533,52 +533,6 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Miura_5",
     "https://en.wikipedia.org/wiki/Maiden_flight"
-   ]
-  },
-  {
-   "id": "846775f9-6a84-4a63-9077-660feffa4dab",
-   "name": "Vega-C | CSG-4",
-   "date": "2027-06-30T00:00:00Z",
-   "status": "TBD",
-   "vehicle": "Vega-C",
-   "provider": "Avio S.p.A",
-   "providerCountry": "ITA",
-   "payload": "CSG-4",
-   "missionType": "Earth Science",
-   "orbit": "Sun-Synchronous Orbit",
-   "description": "El CSG-4 es un satélite de observación de la Tierra de la Agencia Espacial Italiana, que forma parte de una constelación de reconocimiento que utiliza radares de apertura sintética que operan en la banda X.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2027-06-30T00:00:00Z",
-   "timeline": [],
-   "rocket": {
-    "family": "Vega",
-    "length": 34.8,
-    "diameter": 3,
-    "reusable": false,
-    "leo": 3300,
-    "stages": "4",
-    "total": 8,
-    "ok": 7,
-    "fail": 1
-   },
-   "lat": 5.236,
-   "lon": -52.775,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-   "vehEU": true,
-   "payEU": false,
-   "euReason": [
-    "lanzador: operador Avio S.p.A"
-   ],
-   "resumen": "Vega-C, de Avio S.p.A, lleva CSG-4 a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana. El CSG-4 es un satélite de observación de la Tierra de la Agencia Espacial Italiana, que forma parte de una constelación de reconocimiento que utiliza radares de apertura sintética que operan en la banda X.",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi",
-    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega"
    ]
   }
  ]

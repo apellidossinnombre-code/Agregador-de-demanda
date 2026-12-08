@@ -1,6 +1,76 @@
 {
- "updatedAt": 1796694498401,
+ "updatedAt": 1796773386224,
  "news": [
+  {
+   "id": 41105,
+   "title": "La NASA y la Agencia Espacial Italiana se alían para construir y poner en órbita un hábitat para una base lunar",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+   "site": "NASA",
+   "summary": "En lo que supone el primer acuerdo de colaboración importante desde el anuncio de la Base Lunar a principios de este año, la NASA firmó el martes un acuerdo con la Agencia Espacial Italiana (ASI) para el diseño y desarrollo de un módulo habitable lunar. El administrador de la NASA, Jared Isaacman, y el comisionado especial y embajador de la ASI, Mario Cospito, firmaron el acuerdo durante el Día del Espacio Italiano […]",
+   "publishedAt": "2026-12-08T22:09:10Z",
+   "eu": false
+  },
+  {
+   "id": 41104,
+   "title": "La NASA selecciona a los primeros proveedores para la constelación de meteorología espacial",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+   "site": "NASA",
+   "summary": "Los primeros proveedores que colaborarán con la misión «Geospace Dynamics Constellation» de la NASA, ahora reformulada, son Rocket Lab e Impulse Space, según anunció la agencia el martes. Dos proyectos complementarios, denominados «Sword» y «Shield», realizarán mediciones del clima espacial tal y como se manifiesta en la órbita terrestre muy baja, lo que ayudará a los científicos y a los operadores de la misión a proteger mejor a nuestra sociedad de sus efectos nocivos […]",
+   "publishedAt": "2026-12-08T21:00:31Z",
+   "eu": false
+  },
+  {
+   "id": 41103,
+   "title": "Avance de los lanzamientos: lanzamientos programados del Falcon 9, el CZ-4B y el Electron",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Hay seis lanzamientos orbitales programados para la semana del 7 de diciembre, entre los que destacan tres…\nLa entrada «Avance de lanzamientos: lanzamientos programados del Falcon 9, el CZ-4B y el Electron» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-08T19:55:38Z",
+   "eu": false
+  },
+  {
+   "id": 41098,
+   "title": "Los técnicos preparan la radio Electra-Lite para el «Perseverance» de la NASA",
+   "url": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg",
+   "site": "NASA",
+   "summary": "Descripción: Los técnicos de la sala limpia limpian e inspeccionan un transceptor de radio UHF Electra-Lite el 6 de diciembre de 2018, durante los preparativos previos al lanzamiento del rover «Perseverance» de la NASA. Con unas dimensiones aproximadas de 8 por 5,2 por 4,3 pulgadas (20,3 por 13,1 por 10,8 centímetros) y un peso de unas 6,6 libras (3 kilogramos), esta compacta unidad de color dorado es una de las dos radios Electra-Lite […]",
+   "publishedAt": "2026-12-08T17:48:26Z",
+   "eu": false
+  },
+  {
+   "id": 41100,
+   "title": "Primer plano del agujero de perforación «Nazca» tomado por el Curiosity",
+   "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg",
+   "site": "NASA",
+   "summary": "Descripción: El rover Curiosity de la NASA captó este primer plano del 49.º agujero que perforó con éxito en el Planeta Rojo. La imagen del agujero y de la roca objetivo, apodada «Nazca», se tomó el 7 de noviembre de 2026, el día marciano número 5.065, o sol, de la misión. La superficie de la roca presenta formaciones cristalinas del tamaño aproximado de copos de avena […]",
+   "publishedAt": "2026-12-08T17:46:49Z",
+   "eu": true
+  },
+  {
+   "id": 41092,
+   "title": "La imagen en infrarrojo cercano del Webb destaca las estrellas más masivas",
+   "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+   "site": "NASA",
+   "summary": "La imagen panorámica en infrarrojo cercano del Webb, publicada el 3 de diciembre de 2026, muestra una región de la Nebulosa de Carina que se extiende a lo largo de más de 40 años luz. En su interior, una enorme columna de gas denso y polvo (que se muestra en naranja en el extremo derecho) se está disipando por la fuerza combinada de la radiación ultravioleta y los intensos vientos estelares procedentes de la gran […]",
+   "publishedAt": "2026-12-08T17:39:48Z",
+   "eu": true
+  },
+  {
+   "id": 41088,
+   "title": "ArianeGroup se reúne con un diputado francés que aboga por su nacionalización",
+   "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
+   "site": "European Spaceflight",
+   "summary": "ArianeGroup ha confirmado que solicitó una reunión con el diputado francés Arnaud Saint-Martin, cuyo partido político, La France Insoumise (LFI), ha propuesto que la empresa pase a estar bajo control estatal. El medio de comunicación francés BFM Business fue el primero en informar sobre la reunión prevista para el 1 de diciembre, señalando que Saint-Martin, responsable del desarrollo de la política espacial de LFI, tenía previsto […]\nLa entrada «ArianeGroup se reúne con el diputado francés que aboga por su nacionalización» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-08T15:31:30Z",
+   "eu": true
+  },
   {
    "id": 41070,
    "title": "Cobertura en directo: el lanzamiento del Falcon 9 de SpaceX marca el inicio de la renovación de la constelación de Eutelsat, su competidor en el sector de Internet por satélite",
@@ -40,76 +110,6 @@
    "summary": "Blue Origin ha completado la primera prueba de encendido de la segunda etapa del New Glenn (GS2) en…\nLa entrada «Blue Origin realiza la primera prueba de encendido de la GS2 del New Glenn en la histórica plataforma B-2» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-05T04:50:41Z",
    "eu": false
-  },
-  {
-   "id": 41056,
-   "title": "SpaceX lanza desde Cabo Cañaveral unos satélites canadienses de imágenes por radar",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "El Falcon 9 despegó con un rugido sobre el Complejo de Lanzamiento Espacial 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral a la hora prevista, a las 7:55 a. m. EST (12:55 UTC), antes de virar hacia una trayectoria noreste y acelerar hasta más de 20 veces la velocidad del sonido, impulsando sus cargas útiles hasta sus órbitas de destino. Además de las dos naves espaciales de imágenes por radar, el cohete transportaba tres satélites más pequeños en un vuelo compartido y desplegó las cinco naves a lo largo de la misión, que duró aproximadamente dos horas. ",
-   "publishedAt": "2026-12-04T21:48:47Z",
-   "eu": false
-  },
-  {
-   "id": 41055,
-   "title": "La nave 43 se prepara para una prueba de encendido estático, mientras que el propulsor 24 se prepara para su traslado al KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Menos de un mes después del vuelo 15, SpaceX tiene previsto realizar una prueba de encendido estático de la nave 43 para…\nLa entrada «La nave 43 lista para una prueba de encendido estático mientras el propulsor 24 se prepara para el KSC» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-04T21:08:03Z",
-   "eu": false
-  },
-  {
-   "id": 41053,
-   "title": "La NASA e Italia ofrecerán información actualizada sobre los planes para la base lunar",
-   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-   "site": "NASA",
-   "summary": "La NASA participará en el Día del Espacio Italiano, organizado por la Embajada de Italia en Washington el martes 8 de diciembre, para compartir con socios internacionales y comerciales los avances hacia una presencia sostenida en la superficie lunar. La delegación de la agencia, encabezada por el administrador de la NASA, Jared Isaacman, participará en las siguientes actividades a lo largo del día (todas […]",
-   "publishedAt": "2026-12-04T15:22:27Z",
-   "eu": true
-  },
-  {
-   "id": 41048,
-   "title": "El cohete Falcon 9 de SpaceX lanzará satélites canadienses de imágenes por radar desde Cabo Cañaveral",
-   "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
-   "site": "Spaceflight Now",
-   "summary": "El despegue del Falcon 9 en la misión MDA Chorus desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto para las 7:55 a. m. EST (12:55 UTC), al inicio de una ventana de lanzamiento de 29 minutos. ",
-   "publishedAt": "2026-12-04T01:38:38Z",
-   "eu": false
-  },
-  {
-   "id": 41045,
-   "title": "La Europa Clipper completa su sobrevuelo de la Tierra de camino al sistema de Júpiter",
-   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "La misión planetaria «Europa Clipper» de la NASA, lanzada en octubre de 2024 desde Florida, realizó un sobrevuelo de la Tierra el…\nLa entrada «Europa Clipper completa un sobrevuelo de la Tierra de camino al sistema de Júpiter» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-03T21:01:59Z",
-   "eu": false
-  },
-  {
-   "id": 41042,
-   "title": "La primera fase del proyecto de la NASA sobre motores a reacción híbridos arroja resultados positivos",
-   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg",
-   "site": "NASA",
-   "summary": "Durante años, la NASA ha colaborado con socios del sector para desarrollar un motor híbrido de avión que funcione de forma más eficiente que los mejores motores actuales de su clase. Ahora, cuando el proyecto se encuentra en su ecuador, la NASA entra en una nueva fase de su iniciativa para llevar esta tecnología al mercado lo antes posible. Cuando se puso en marcha hace aproximadamente cinco años […]",
-   "publishedAt": "2026-12-03T18:00:00Z",
-   "eu": false
-  },
-  {
-   "id": 41038,
-   "title": "La capacidad europea para el lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6",
-   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
-   "site": "European Spaceflight",
-   "summary": "El desarrollo de una capacidad europea de transporte de tripulación podría requerir la construcción de una segunda plataforma de lanzamiento del Ariane 6 si en 2031 se selecciona este cohete para llevar a los astronautas del continente a órbita. La Agencia Espacial Europea (ESA) ha estimado provisionalmente que el desarrollo de dicha capacidad podría costar 9.000 millones de euros. La capacidad de transporte de tripulación propuesta […]\nLa entrada «La capacidad europea de lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-03T14:01:21Z",
-   "eu": true
   }
  ]
 }
