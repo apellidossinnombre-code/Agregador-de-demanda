@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796644869143,
+ "updatedAt": 1796694498401,
  "news": [
+  {
+   "id": 41070,
+   "title": "Cobertura en directo: el lanzamiento del Falcon 9 de SpaceX marca el inicio de la renovación de la constelación de Eutelsat, su competidor en el sector de Internet por satélite",
+   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "La misión «OneWeb Launch 21» es la primera de la renovación que la empresa está llevando a cabo de su constelación en órbita terrestre baja. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 7:50 a. m. PST (10:50 a. m. EST / 15:50 UTC). ",
+   "publishedAt": "2026-12-07T15:08:07Z",
+   "eu": false
+  },
   {
    "id": 41064,
    "title": "El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se aplaza hasta mayo de 2027",
@@ -100,36 +110,6 @@
    "summary": "El desarrollo de una capacidad europea de transporte de tripulación podría requerir la construcción de una segunda plataforma de lanzamiento del Ariane 6 si en 2031 se selecciona este cohete para llevar a los astronautas del continente a órbita. La Agencia Espacial Europea (ESA) ha estimado provisionalmente que el desarrollo de dicha capacidad podría costar 9.000 millones de euros. La capacidad de transporte de tripulación propuesta […]\nLa entrada «La capacidad europea de lanzamiento de tripulaciones podría requerir una segunda plataforma de lanzamiento para el Ariane 6» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-03T14:01:21Z",
    "eu": true
-  },
-  {
-   "id": 41031,
-   "title": "Latitude traslada la segunda etapa del Zephyr desde la fábrica hasta el banco de pruebas",
-   "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
-   "site": "NASASpaceflight",
-   "summary": "La pequeña empresa francesa de lanzamientos Latitude ha trasladado la segunda etapa de su cohete Zephyr desde…\nLa entrada «Latitude traslada la segunda etapa del Zephyr de la fábrica al banco de pruebas» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-02T21:48:23Z",
-   "eu": false
-  },
-  {
-   "id": 41025,
-   "title": "Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María",
-   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
-   "site": "European Spaceflight",
-   "summary": "Portugal sigue adelante con sus planes de construir una base de lanzamiento de 15 millones de euros para la Fuerza Aérea Portuguesa en la isla de Santa María, en las Azores. Los planes han suscitado la oposición de la empresa que está desarrollando un puerto espacial comercial en la isla, la cual ha advertido de que podría verse obligada a abandonar el proyecto si […]\nLa entrada «Portugal sigue adelante con los planes para una segunda base de lanzamiento en Santa María» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-02T15:39:52Z",
-   "eu": true
-  },
-  {
-   "id": 41019,
-   "title": "La NASA pone en marcha un modelo básico para apoyar la investigación médica",
-   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
-   "site": "NASA",
-   "summary": "Científicos de la NASA han creado BridgeRNA, un modelo de aprendizaje automático de código abierto entrenado con datos biológicos, lo que abre la puerta a estudios que podrían mejorar los resultados sanitarios tanto en el espacio como en la Tierra.",
-   "publishedAt": "2026-12-01T20:00:48Z",
-   "eu": false
   }
  ]
 }
