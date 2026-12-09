@@ -1,6 +1,46 @@
 {
- "updatedAt": 1796803122913,
+ "updatedAt": 1796858065612,
  "news": [
+  {
+   "id": 41129,
+   "title": "El catastrófico fracaso de New Glenn parece haber transformado a Blue Origin",
+   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
+   "site": "Arstechnica",
+   "summary": "¿Se ha despertado por fin el gigante dormido de la industria espacial estadounidense?",
+   "publishedAt": "2026-12-09T19:50:20Z",
+   "eu": false
+  },
+  {
+   "id": 41128,
+   "title": "La NASA invita a los medios de comunicación a la prueba de llenado de combustible de la configuración «Short Stack» de Artemis III",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
+   "site": "NASA",
+   "summary": "Ya está abierta la acreditación de prensa para las actividades relacionadas con la prueba de repostaje del «short stack» de la misión Artemis III de la NASA, que tendrá lugar en el Centro Espacial Kennedy de la agencia, en Florida. Se trata del segundo cohete SLS (Sistema de Lanzamiento Espacial) que la NASA enviará a la plataforma de lanzamiento este año, tras el éxito de la misión Artemis II en abril. El «short stack» está formado por el núcleo […]",
+   "publishedAt": "2026-12-09T19:47:42Z",
+   "eu": false
+  },
+  {
+   "id": 41121,
+   "title": "La sonda «Europa Clipper» de la NASA capta imágenes de la Tierra en infrarrojos durante su sobrevuelo",
+   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png",
+   "site": "NASA",
+   "summary": "Descripción: La sonda Europa Clipper de la NASA captó esta imagen infrarroja de la Tierra con su Sistema de Imágenes Térmicas de Europa (E-THEMIS) el 3 de diciembre de 2026, cuando la nave espacial utilizó la gravedad de nuestro planeta para modificar su trayectoria y aumentar su velocidad en su camino hacia el sistema de Júpiter.  Esta imagen está compuesta por docenas de fotogramas individuales registrados por el E-THEMIS […]",
+   "publishedAt": "2026-12-09T17:28:00Z",
+   "eu": false
+  },
+  {
+   "id": 41115,
+   "title": "AnySignal lanza el AstroModem S1, la primera radio compatible con SDN disponible a escala comercial",
+   "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/AnySignal-Logo-Square-SpaceNews_1.png?fit=1024%2C1024&ssl=1",
+   "site": "SpaceNews",
+   "summary": "\nLa radio AstroModem S1 de AnySignal permite tanto comunicaciones comerciales como formas de onda militares seguras en un dispositivo compacto y reconfigurable para misiones en todos los ámbitos. AnySignal, una empresa aeroespacial con sede en EE. UU., amplía su […]\nLa entrada «AnySignal lanza el AstroModem S1, la primera radio compatible con SDN disponible a escala comercial» apareció primero en SpaceNews.",
+   "publishedAt": "2026-12-09T14:00:00Z",
+   "eu": false
+  },
   {
    "id": 41114,
    "title": "ICEYE sigue adelante con la oferta pública de adquisición de Avio y presenta la documentación reglamentaria necesaria",
@@ -79,26 +119,6 @@
    "site": "European Spaceflight",
    "summary": "ArianeGroup ha confirmado que solicitó una reunión con el diputado francés Arnaud Saint-Martin, cuyo partido político, La France Insoumise (LFI), ha propuesto que la empresa pase a estar bajo control estatal. El medio de comunicación francés BFM Business fue el primero en informar sobre la reunión prevista para el 1 de diciembre, señalando que Saint-Martin, responsable del desarrollo de la política espacial de LFI, tenía previsto […]\nLa entrada «ArianeGroup se reúne con el diputado francés que aboga por su nacionalización» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-08T15:31:30Z",
-   "eu": true
-  },
-  {
-   "id": 41070,
-   "title": "Cobertura en directo: el lanzamiento del Falcon 9 de SpaceX marca el inicio de la renovación de la constelación de Eutelsat, su competidor en el sector de Internet por satélite",
-   "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb-21.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La misión «OneWeb Launch 21» es la primera de la renovación que la empresa está llevando a cabo de su constelación en órbita terrestre baja. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 7:50 a. m. PST (10:50 a. m. EST / 15:50 UTC). ",
-   "publishedAt": "2026-12-07T15:08:07Z",
-   "eu": false
-  },
-  {
-   "id": 41064,
-   "title": "El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se aplaza hasta mayo de 2027",
-   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
-   "site": "European Spaceflight",
-   "summary": "Mientras la agencia aeroespacial alemana DLR lleva a cabo una última ronda de pruebas de su «Reusability Flight Experiment» (ReFEx), ha anunciado que tiene previsto lanzar el demostrador en mayo de 2027. Anteriormente se esperaba que el vuelo tuviera lugar antes de finales de 2026. En una actualización del 3 de diciembre, el DLR reveló que el ReFEx es […]\nLa entrada «El lanzamiento del demostrador de etapa de cohete reutilizable del DLR se retrasa hasta mayo de 2027» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-06T06:00:31Z",
    "eu": true
   }
  ]
