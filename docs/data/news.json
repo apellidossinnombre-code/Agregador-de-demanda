@@ -1,6 +1,16 @@
 {
- "updatedAt": 1796858065612,
+ "updatedAt": 1796901637218,
  "news": [
+  {
+   "id": 41134,
+   "title": "Cobertura en directo: SpaceX lanzará una carga útil clasificada para la Oficina Nacional de Reconocimiento",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+   "site": "Spaceflight Now",
+   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que se abre a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC). ",
+   "publishedAt": "2026-12-10T02:03:43Z",
+   "eu": false
+  },
   {
    "id": 41129,
    "title": "El catastrófico fracaso de New Glenn parece haber transformado a Blue Origin",
