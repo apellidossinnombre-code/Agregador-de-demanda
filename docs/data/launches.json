@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796901635045,
+ "updatedAt": 1796963464155,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -18,7 +18,44 @@
    "webcastLive": false,
    "boosters": [],
    "windowEnd": "2026-12-18T00:36:00Z",
-   "timeline": [],
+   "timeline": [
+    {
+     "t": "-PT7S",
+     "d": "Inicio de la secuencia de encendido del motor"
+    },
+    {
+     "t": "P0D",
+     "d": "Primer movimiento ascendente del cohete"
+    },
+    {
+     "t": "PT2M15S",
+     "d": "Los propulsores de cohete de combustible sólido se separan del lanzador."
+    },
+    {
+     "t": "PT3M28S",
+     "d": "Separación de la carena de carga útil"
+    },
+    {
+     "t": "PT7M45S",
+     "d": "Separación de la segunda etapa de la primera"
+    },
+    {
+     "t": "PT7M53S",
+     "d": "Primer arranque del segundo motor"
+    },
+    {
+     "t": "PT54M30S",
+     "d": "Segundo arranque del segundo motor"
+    },
+    {
+     "t": "PT1H5M",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H59M",
+     "d": "Tercer arranque del segundo motor"
+    }
+   ],
    "rocket": {
     "family": "Ariane",
     "length": 63,
@@ -32,8 +69,26 @@
    },
    "lat": 5.256319,
    "lon": -52.786838,
-   "webcasts": [],
-   "links": [],
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+     "title": "Flight VA272 - Metop-SGB1"
+    },
+    {
+     "url": "https://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
+     "title": "and EUMETSAT announce the signature of a launch contract for the first Metop-SG satellites"
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
    "vehEU": true,
    "payEU": true,
