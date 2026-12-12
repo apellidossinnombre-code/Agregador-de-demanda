@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797023899923,
+ "updatedAt": 1797074097311,
  "news": [
+  {
+   "id": 41418,
+   "title": "La ESA confirma que la primera prueba de vuelo de Themis no se llevará a cabo en 2026",
+   "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Europea ha confirmado que el primer vuelo de su prototipo de cohete reutilizable «Themis» no tendrá lugar en 2026. El 22 de octubre, la directora de Transporte Espacial de la ESA, Géraldine Naja, explicó que ArianeGroup y SSC Space tomarían una decisión definitiva antes de finales de noviembre, antes del parón invernal en el […]\nLa entrada «La ESA confirma que la primera prueba de vuelo de Themis no tendrá lugar en 2026» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-12T06:00:24Z",
+   "eu": true
+  },
   {
    "id": 41395,
    "title": "¿Qué es el empuje?",
@@ -50,16 +60,6 @@
    "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA: Efecto del tamaño en la sustentación. La sustentación: La cantidad de sustentación generada por un objeto depende del tamaño de este. La sustentación es una fuerza aerodinámica y, por lo tanto, depende de la variación de presión del aire que rodea al cuerpo a medida que este se desplaza por el aire. La fuerza aerodinámica total es igual a la presión multiplicada por la superficie […]",
    "publishedAt": "2026-12-11T16:38:07Z",
    "eu": true
-  },
-  {
-   "id": 41365,
-   "title": "Ecuación general de empuje",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA Ecuación general del empuje ¿Cómo se genera el empuje? El empuje es una fuerza mecánica que se genera mediante la reacción que produce la aceleración de una masa de gas, tal y como explica la tercera ley del movimiento de Newton. Un gas o fluido de trabajo se acelera hacia atrás y el motor y el cohete se aceleran en la dirección opuesta. Para acelerar el gas, necesitamos […]",
-   "publishedAt": "2026-12-11T16:24:02Z",
-   "eu": false
   }
  ]
 }
