@@ -1,6 +1,26 @@
 {
- "updatedAt": 1797130923266,
+ "updatedAt": 1797182652581,
  "news": [
+  {
+   "id": 41421,
+   "title": "El vuelo 16 de la nave espacial completa las pruebas previas al vuelo mientras el propulsor 24 llega al KSC",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
+   "site": "NASASpaceflight",
+   "summary": "SpaceX está presionando para que el vuelo 16 se lance antes de que termine el año, con…\nLa entrada «El vuelo 16 de Starship completa las pruebas previas al vuelo mientras el Booster 24 llega al KSC» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-13T13:23:52Z",
+   "eu": false
+  },
+  {
+   "id": 41420,
+   "title": "Míralo en directo: el primer propulsor del Starship destinado a un lanzamiento en Florida sale del centro espacial Kennedy",
+   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
+   "site": "Spaceflight Now",
+   "summary": "El domingo por la mañana, los equipos de SpaceX estaban preparando el primer propulsor «Super Heavy», destinado a un lanzamiento desde Florida, para sacarlo de su barcaza de transporte en el Centro Espacial Kennedy y trasladarlo al nuevo edificio de procesamiento «Gigabay» de la empresa. ",
+   "publishedAt": "2026-12-13T12:59:40Z",
+   "eu": false
+  },
   {
    "id": 41418,
    "title": "La ESA confirma que la primera prueba de vuelo de Themis no se llevará a cabo en 2026",
@@ -9,36 +29,6 @@
    "site": "European Spaceflight",
    "summary": "La Agencia Espacial Europea ha confirmado que el primer vuelo de su prototipo de cohete reutilizable «Themis» no tendrá lugar en 2026. El 22 de octubre, la directora de Transporte Espacial de la ESA, Géraldine Naja, explicó que ArianeGroup y SSC Space tomarían una decisión definitiva antes de finales de noviembre, antes del parón invernal en el […]\nLa entrada «La ESA confirma que la primera prueba de vuelo de Themis no tendrá lugar en 2026» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-12T06:00:24Z",
-   "eu": true
-  },
-  {
-   "id": 41395,
-   "title": "¿Qué es el empuje?",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-thrust.jpg",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES SOBRE AERONÁUTICA: Empuje. El empuje es la fuerza que impulsa a una aeronave a través del aire. El empuje se utiliza para superar la resistencia aerodinámica de un avión y para contrarrestar el peso de un cohete. El empuje lo generan los motores de la aeronave a través de algún tipo de sistema de propulsión. El empuje es una fuerza mecánica, por lo que […]",
-   "publishedAt": "2026-12-11T16:58:36Z",
-   "eu": false
-  },
-  {
-   "id": 41399,
-   "title": "Ecuación de empuje",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-equation/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/thrsteq.jpg",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES SOBRE AERONÁUTICA: Ecuación del empuje. Empuje. El empuje es la fuerza que impulsa a una aeronave a través del aire. El empuje se utiliza para superar la resistencia aerodinámica de un avión y para contrarrestar el peso de un cohete. El empuje lo generan los motores de la aeronave mediante algún tipo de sistema de propulsión. ¿Cómo se genera el empuje? El empuje es una fuerza mecánica que se genera mediante […]",
-   "publishedAt": "2026-12-11T16:56:12Z",
-   "eu": false
-  },
-  {
-   "id": 41401,
-   "title": "Centro de gravedad de la aeronave",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-center-of-gravity/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/02/aircraft-center-of-gravity.png",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA: Centro de gravedad de la aeronave. Superficies de control aerodinámico. El piloto puede maniobrar un avión en vuelo utilizando las superficies de control aerodinámico: el elevador, el timón de dirección o los alerones. A medida que las superficies de control modifican la fuerza que genera cada una de ellas, la aeronave gira en torno a un punto denominado centro de gravedad. El centro de gravedad es la ubicación media del peso de […]",
-   "publishedAt": "2026-12-11T16:55:29Z",
    "eu": true
   },
   {
@@ -60,6 +50,16 @@
    "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA: Efecto del tamaño en la sustentación. La sustentación: La cantidad de sustentación generada por un objeto depende del tamaño de este. La sustentación es una fuerza aerodinámica y, por lo tanto, depende de la variación de presión del aire que rodea al cuerpo a medida que este se desplaza por el aire. La fuerza aerodinámica total es igual a la presión multiplicada por la superficie […]",
    "publishedAt": "2026-12-11T16:38:07Z",
    "eu": true
+  },
+  {
+   "id": 41365,
+   "title": "Ecuación general de empuje",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif",
+   "site": "NASA",
+   "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA Ecuación general del empuje ¿Cómo se genera el empuje? El empuje es una fuerza mecánica que se genera mediante la reacción que produce la aceleración de una masa de gas, tal y como explica la tercera ley del movimiento de Newton. Un gas o fluido de trabajo se acelera hacia atrás y el motor y el cohete se aceleran en la dirección opuesta. Para acelerar el gas, necesitamos […]",
+   "publishedAt": "2026-12-11T16:24:02Z",
+   "eu": false
   }
  ]
 }
