@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797074094608,
+ "updatedAt": 1797130923026,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -150,68 +150,6 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
     "https://en.wikipedia.org/wiki/IRIDE"
-   ]
-  },
-  {
-   "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-   "name": "Themis Demonstrator | T1H-1",
-   "date": "2026-12-31T00:00:00Z",
-   "status": "TBD",
-   "vehicle": "Themis Demonstrator",
-   "provider": "European Space Agency",
-   "providerCountry": "FRA,ITA,DEU,ESP,CHE,GBR,AUT,SWE,BEL,PRT,NLD,HUN,POL,DNK,CZE,ROU,NOR,FIN,GRC,EST,IRL,LUX,SVN",
-   "payload": "T1H-1",
-   "missionType": "Test Flight",
-   "orbit": "Suborbital",
-   "description": "Primera prueba de vuelo de corta distancia de un prototipo de Themis, con una altitud prevista de hasta 100 m.",
-   "pad": "Launch Complex 3B",
-   "location": "Esrange Space Center",
-   "webcastLive": false,
-   "boosters": [
-    {
-     "serial": "T1H",
-     "type": "Core",
-     "reused": false,
-     "flight": 1,
-     "flights": 0,
-     "landOk": 0,
-     "landTry": 0,
-     "first": null,
-     "last": null,
-     "status": "active",
-     "turn": null,
-     "target": "Launch Complex 3 Landing Pad",
-     "targetType": "RTLS"
-    }
-   ],
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "timeline": [],
-   "rocket": {
-    "family": "",
-    "length": 28,
-    "diameter": 3.5,
-    "reusable": true,
-    "leo": null,
-    "stages": "1",
-    "total": 0,
-    "ok": 0,
-    "fail": 0
-   },
-   "lat": 67.877368,
-   "lon": 21.165001,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_20250919095336.jpg",
-   "vehEU": true,
-   "payEU": true,
-   "euReason": [
-    "lanzador: operador European Space Agency",
-    "carga: European Space Agency"
-   ],
-   "resumen": "Themis Demonstrator, de European Space Agency, lleva T1H-1 a Suborbital desde Esrange Space Center. Primera prueba de vuelo de corta distancia de un prototipo de Themis, con una altitud prevista de hasta 100 m.",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi"
    ]
   },
   {
