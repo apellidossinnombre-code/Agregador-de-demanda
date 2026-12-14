@@ -1,6 +1,46 @@
 {
- "updatedAt": 1797182652581,
+ "updatedAt": 1797232012235,
  "news": [
+  {
+   "id": 41428,
+   "title": "La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para el IRIS2",
+   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/EU-Preparing-to-Award-Arianespace-22-Launch-Contract-for-IRIS2.webp",
+   "site": "European Spaceflight",
+   "summary": "La Comisión Europea ha firmado un acuerdo inicial con Arianespace para 22 lanzamientos a bordo de cohetes Ariane 6 con el fin de desplegar la constelación de comunicaciones por satélite seguras IRIS2 de la Unión Europea. En un seminario web celebrado el 10 de diciembre, Helmut Spitzl, responsable de interfaces críticas de IRIS2 en la Comisión Europea, explicó que la Comisión tenía la intención de confiar exclusivamente en Arianespace para desplegar la constelación. […]\nLa entrada «La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para IRIS2» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-14T06:00:26Z",
+   "eu": true
+  },
+  {
+   "id": 41427,
+   "title": "Calor récord en las aguas costeras de California",
+   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg",
+   "site": "NASA",
+   "summary": "La llegada de El Niño, tras una prolongada ola de calor marino, contribuyó a que las temperaturas de la superficie del mar alcanzaran máximos históricos.",
+   "publishedAt": "2026-12-14T05:01:00Z",
+   "eu": true
+  },
+  {
+   "id": 41425,
+   "title": "El propulsor «Super Heavy» de la nave «Starship» de SpaceX llega a Florida para las pruebas previas al lanzamiento",
+   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
+   "site": "Spaceflight Now",
+   "summary": "El domingo por la mañana, los equipos de SpaceX trasladaron el propulsor «Super Heavy» de la nave «Starship» —cuyo lanzamiento está previsto en Florida a principios de 2027— a las nuevas instalaciones «Gigabay» de la empresa en el Centro Espacial Kennedy, tras descargar de su barcaza de transporte el cohete, de más de 200 pies de altura y parcialmente montado. ",
+   "publishedAt": "2026-12-14T03:15:41Z",
+   "eu": false
+  },
+  {
+   "id": 41424,
+   "title": "Cobertura en directo: SpaceX lanzará satélites para la Fuerza Espacial con el fin de facilitar el seguimiento de objetivos aéreos",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
+   "site": "Spaceflight Now",
+   "summary": "Esta misión es la cuarta en el marco del programa «Space-Based Airborne Moving Target Indicator» (SB-AMTI) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 18:10 h PST (21:10 h EST / 02:10 UTC). ",
+   "publishedAt": "2026-12-14T01:15:02Z",
+   "eu": false
+  },
   {
    "id": 41421,
    "title": "El vuelo 16 de la nave espacial completa las pruebas previas al vuelo mientras el propulsor 24 llega al KSC",
