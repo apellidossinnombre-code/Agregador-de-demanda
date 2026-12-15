@@ -1,6 +1,26 @@
 {
- "updatedAt": 1797305551269,
+ "updatedAt": 1797378228424,
  "news": [
+  {
+   "id": 41443,
+   "title": "Tantos satélites y tan pocos cohetes: seis ideas para solucionar la crisis de los lanzamientos",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
+   "site": "Arstechnica",
+   "summary": "A pesar del exceso de satélites, nadie está dispuesto a sustituir a SpaceX.",
+   "publishedAt": "2026-12-15T14:55:42Z",
+   "eu": false
+  },
+  {
+   "id": 41441,
+   "title": "El vuelo inaugural del prototipo de cohete reutilizable «Callisto» se aplaza hasta 2028",
+   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Japonesa de Exploración Aeroespacial (JAXA) ha revelado que está colaborando con sus homólogos franceses y alemanes para aplazar la prueba de vuelo inaugural del demostrador de cohete reutilizable «Callisto» hasta el segundo trimestre de 2028. En una presentación realizada el 26 de noviembre ante la Subcomisión de Desarrollo y Aprovechamiento Espacial de Japón, la JAXA reveló que los trabajos de desarrollo adicionales […]\nLa entrada «El vuelo inaugural del prototipo de cohete reutilizable Callisto se aplaza hasta 2028» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-15T06:00:49Z",
+   "eu": true
+  },
   {
    "id": 41437,
    "title": "Avance de los lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos",
@@ -149,36 +169,6 @@
    "site": "Arstechnica",
    "summary": "«La capacidad de lanzamiento sigue siendo el principal obstáculo para impulsar la economía espacial mundial».",
    "publishedAt": "2026-12-10T15:00:00Z",
-   "eu": false
-  },
-  {
-   "id": 41134,
-   "title": "Cobertura en directo: SpaceX lanzará una carga útil clasificada para la Oficina Nacional de Reconocimiento",
-   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-   "site": "Spaceflight Now",
-   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que comienza a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC).",
-   "publishedAt": "2026-12-10T02:03:43Z",
-   "eu": false
-  },
-  {
-   "id": 41129,
-   "title": "El catastrófico fracaso de New Glenn parece haber transformado a Blue Origin",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
-   "site": "Arstechnica",
-   "summary": "¿Se ha despertado por fin el gigante dormido de la industria espacial estadounidense?",
-   "publishedAt": "2026-12-09T19:50:20Z",
-   "eu": false
-  },
-  {
-   "id": 41128,
-   "title": "La NASA invita a los medios de comunicación a la prueba de llenado de combustible de la configuración «Short Stack» de Artemis III",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
-   "site": "NASA",
-   "summary": "Ya está abierta la acreditación de prensa para las actividades relacionadas con la prueba de repostaje del «short stack» de la misión Artemis III de la NASA, que tendrá lugar en el Centro Espacial Kennedy de la agencia, en Florida. Se trata del segundo cohete SLS (Sistema de Lanzamiento Espacial) que la NASA enviará a la plataforma de lanzamiento este año, tras el éxito de la misión Artemis II en abril. El «short stack» está formado por el núcleo […]",
-   "publishedAt": "2026-12-09T19:47:42Z",
    "eu": false
   }
  ]
