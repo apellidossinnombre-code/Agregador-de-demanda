@@ -1,6 +1,46 @@
 {
- "updatedAt": 1797232012235,
+ "updatedAt": 1797305551269,
  "news": [
+  {
+   "id": 41437,
+   "title": "Avance de los lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Hay programados diez lanzamientos orbitales y un lanzamiento suborbital para la semana del 14 de diciembre,…\nLa entrada «Avance de lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-14T22:58:33Z",
+   "eu": false
+  },
+  {
+   "id": 41436,
+   "title": "La NASA invita a los medios de comunicación al lanzamiento del Starliner de Boeing",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
+   "site": "NASA",
+   "summary": "Ya está abierta la acreditación de prensa para el lanzamiento de la misión «Boeing Starliner-1» de la NASA con destino a la Estación Espacial Internacional. La NASA y Boeing se están preparando para lanzar una nave espacial CST-100 Starliner no tripulada ya en enero de 2027, en el marco de una misión de ingeniería denominada Starliner-1. La misión evaluará el rendimiento técnico del sistema y servirá de base para los rediseños previstos de la nave espacial que sean necesarios […]",
+   "publishedAt": "2026-12-14T21:57:22Z",
+   "eu": false
+  },
+  {
+   "id": 41435,
+   "title": "SpaceX fija el próximo vuelo de la Starship para el domingo, con algunos ajustes para recuperar el propulsor",
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954.jpg",
+   "site": "Arstechnica",
+   "summary": "«El propulsor está diseñado para aterrizar con residuos mínimos».",
+   "publishedAt": "2026-12-14T21:28:02Z",
+   "eu": false
+  },
+  {
+   "id": 41429,
+   "title": "Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar",
+   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-Habitat.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Italiana (ASI) y la NASA han formalizado un acuerdo por el que Italia desarrollará un hábitat lunar para la base que la agencia espacial estadounidense tiene previsto construir en la superficie de la Luna. Firmado el 8 de diciembre en la Embajada de Italia en Washington, el acuerdo formaliza una declaración de intenciones firmada en marzo, apenas unos días después de […]\nLa entrada «Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-14T11:57:58Z",
+   "eu": true
+  },
   {
    "id": 41428,
    "title": "La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para el IRIS2",
@@ -27,7 +67,7 @@
    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
    "site": "Spaceflight Now",
-   "summary": "El domingo por la mañana, los equipos de SpaceX trasladaron el propulsor «Super Heavy» de la nave «Starship» —cuyo lanzamiento está previsto en Florida a principios de 2027— a las nuevas instalaciones «Gigabay» de la empresa en el Centro Espacial Kennedy, tras descargar de su barcaza de transporte el cohete, de más de 200 pies de altura y parcialmente montado. ",
+   "summary": "El domingo por la mañana, los equipos de SpaceX trasladaron el propulsor «Super Heavy» de la nave «Starship» —cuyo lanzamiento está previsto en Florida a principios de 2027— a las nuevas instalaciones «Gigabay» de la empresa en el Centro Espacial Kennedy, tras descargar de su barcaza de transporte el cohete, de más de 200 pies de altura y parcialmente montado.",
    "publishedAt": "2026-12-14T03:15:41Z",
    "eu": false
   },
@@ -37,7 +77,7 @@
    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
    "site": "Spaceflight Now",
-   "summary": "Esta misión es la cuarta en el marco del programa «Space-Based Airborne Moving Target Indicator» (SB-AMTI) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 18:10 h PST (21:10 h EST / 02:10 UTC). ",
+   "summary": "Esta misión es la cuarta en el marco del programa «Space-Based Airborne Moving Target Indicator» (SB-AMTI) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 18:10 h PST (21:10 h EST / 02:10 UTC).",
    "publishedAt": "2026-12-14T01:15:02Z",
    "eu": false
   },
@@ -57,7 +97,7 @@
    "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
    "site": "Spaceflight Now",
-   "summary": "El domingo por la mañana, los equipos de SpaceX estaban preparando el primer propulsor «Super Heavy», destinado a un lanzamiento desde Florida, para sacarlo de su barcaza de transporte en el Centro Espacial Kennedy y trasladarlo al nuevo edificio de procesamiento «Gigabay» de la empresa. ",
+   "summary": "El domingo por la mañana, los equipos de SpaceX estaban preparando el primer propulsor Super Heavy, destinado a un lanzamiento desde Florida, para sacarlo de su barcaza de transporte en el Centro Espacial Kennedy y trasladarlo al nuevo edificio de procesamiento Gigabay de la empresa.",
    "publishedAt": "2026-12-13T12:59:40Z",
    "eu": false
   },
@@ -67,38 +107,78 @@
    "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
    "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
    "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea ha confirmado que el primer vuelo de su prototipo de cohete reutilizable «Themis» no tendrá lugar en 2026. El 22 de octubre, la directora de Transporte Espacial de la ESA, Géraldine Naja, explicó que ArianeGroup y SSC Space tomarían una decisión definitiva antes de finales de noviembre, antes del parón invernal en el […]\nLa entrada «La ESA confirma que la primera prueba de vuelo de Themis no tendrá lugar en 2026» apareció primero en European Spaceflight.",
+   "summary": "La Agencia Espacial Europea ha confirmado que el primer vuelo de su prototipo de cohete reutilizable «Themis» no tendrá lugar en 2026. El 22 de octubre, la directora de Transporte Espacial de la ESA, Géraldine Naja, explicó que ArianeGroup y SSC Space tomarían una decisión sobre la viabilidad del proyecto antes de finales de noviembre, antes del parón invernal en el […]\r\nLa entrada «La ESA confirma que la primera prueba de vuelo de Themis no tendrá lugar en 2026» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-12T06:00:24Z",
    "eu": true
   },
   {
-   "id": 41385,
-   "title": "Efectos del tamaño en la resistencia aerodinámica",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/01/sized.jpg",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES SOBRE AERONÁUTICA: Efectos del tamaño en la resistencia aerodinámica. La resistencia aerodinámica: La cantidad de resistencia generada por un objeto depende del tamaño de este. La resistencia aerodinámica es una fuerza aerodinámica y, por lo tanto, depende de la variación de presión del aire alrededor del cuerpo a medida que este se desplaza por el aire. La fuerza aerodinámica total es igual a la presión multiplicada por el área de la superficie que rodea al […]",
-   "publishedAt": "2026-12-11T16:47:19Z",
+   "id": 41165,
+   "title": "Leonardo aumentará su participación en el fabricante italiano de cohetes Avio del 18 % a casi el 30 %",
+   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
+   "site": "European Spaceflight",
+   "summary": "El gigante italiano del sector aeroespacial y de defensa, Leonardo, ha anunciado sus planes de aumentar su participación en Avio del 18,04 % hasta un máximo del 29,9 %. A pesar de esta medida, la empresa ha expresado su apoyo al interés del operador de satélites finlandés ICEYE por adquirir Avio y ha descartado presentar una oferta rival. En un comunicado del 10 de diciembre, Leonardo confirmó que su […]\nLa entrada «Leonardo aumentará su participación en el fabricante italiano de cohetes Avio del 18 % a casi el 30 %» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-11T06:00:47Z",
    "eu": true
   },
   {
-   "id": 41375,
-   "title": "Efecto del tamaño sobre la sustentación",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effect-of-size-on-lift/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/03/effect-size-lift.jpg",
-   "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA: Efecto del tamaño en la sustentación. La sustentación: La cantidad de sustentación generada por un objeto depende del tamaño de este. La sustentación es una fuerza aerodinámica y, por lo tanto, depende de la variación de presión del aire que rodea al cuerpo a medida que este se desplaza por el aire. La fuerza aerodinámica total es igual a la presión multiplicada por la superficie […]",
-   "publishedAt": "2026-12-11T16:38:07Z",
+   "id": 41162,
+   "title": "Amazon se asegura al menos 70 lanzamientos con el cohete Terran R de Relativity, que aún no ha volado",
+   "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
+   "site": "Spaceflight Now",
+   "summary": "Amazon ha solicitado 28 vuelos de los al menos 70 reservados para el gigante tecnológico. Relativity Space comenzará a lanzar los satélites Amazon Leo en sus cohetes Terran R en 2028. ",
+   "publishedAt": "2026-12-11T02:11:23Z",
+   "eu": false
+  },
+  {
+   "id": 41141,
+   "title": "La ESA adjudica el contrato del «MaiaSpace Launcher Challenge» meses después que otros",
+   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Europea (ESA) ha firmado un contrato de 173 millones de euros en el marco del «European Launcher Challenge» con MaiaSpace, filial de ArianeGroup. La adjudicación se produce más de tres meses después de que la agencia anunciara los contratos con los tres competidores de la empresa. En una actualización del 10 de diciembre de su anuncio original del 27 de agosto, la ESA confirmó que había firmado el contrato con […]\nLa entrada «La ESA adjudica a MaiaSpace el contrato del Launcher Challenge meses después que a los demás» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-10T15:25:45Z",
    "eu": true
   },
   {
-   "id": 41365,
-   "title": "Ecuación general de empuje",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif",
+   "id": 41139,
+   "title": "Dos años después de una experiencia que estuvo a punto de acabar con ella, Relativity Space vuelve con fuerza",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
+   "site": "Arstechnica",
+   "summary": "«La capacidad de lanzamiento sigue siendo el principal obstáculo para impulsar la economía espacial mundial».",
+   "publishedAt": "2026-12-10T15:00:00Z",
+   "eu": false
+  },
+  {
+   "id": 41134,
+   "title": "Cobertura en directo: SpaceX lanzará una carga útil clasificada para la Oficina Nacional de Reconocimiento",
+   "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+   "site": "Spaceflight Now",
+   "summary": "En la misión NROL-53, un cohete Falcon 9 de SpaceX pondrá en órbita la carga útil en una órbita retrógrada poco habitual. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de lanzamiento que comienza a las 6:00 a. m. PST (9:00 a. m. EST / 14:00 UTC).",
+   "publishedAt": "2026-12-10T02:03:43Z",
+   "eu": false
+  },
+  {
+   "id": 41129,
+   "title": "El catastrófico fracaso de New Glenn parece haber transformado a Blue Origin",
+   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
+   "site": "Arstechnica",
+   "summary": "¿Se ha despertado por fin el gigante dormido de la industria espacial estadounidense?",
+   "publishedAt": "2026-12-09T19:50:20Z",
+   "eu": false
+  },
+  {
+   "id": 41128,
+   "title": "La NASA invita a los medios de comunicación a la prueba de llenado de combustible de la configuración «Short Stack» de Artemis III",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
    "site": "NASA",
-   "summary": "GUÍA PARA PRINCIPIANTES EN AERONÁUTICA Ecuación general del empuje ¿Cómo se genera el empuje? El empuje es una fuerza mecánica que se genera mediante la reacción que produce la aceleración de una masa de gas, tal y como explica la tercera ley del movimiento de Newton. Un gas o fluido de trabajo se acelera hacia atrás y el motor y el cohete se aceleran en la dirección opuesta. Para acelerar el gas, necesitamos […]",
-   "publishedAt": "2026-12-11T16:24:02Z",
+   "summary": "Ya está abierta la acreditación de prensa para las actividades relacionadas con la prueba de repostaje del «short stack» de la misión Artemis III de la NASA, que tendrá lugar en el Centro Espacial Kennedy de la agencia, en Florida. Se trata del segundo cohete SLS (Sistema de Lanzamiento Espacial) que la NASA enviará a la plataforma de lanzamiento este año, tras el éxito de la misión Artemis II en abril. El «short stack» está formado por el núcleo […]",
+   "publishedAt": "2026-12-09T19:47:42Z",
    "eu": false
   }
  ]
