@@ -1,6 +1,26 @@
 {
- "updatedAt": 1797378228424,
+ "updatedAt": 1797416324778,
  "news": [
+  {
+   "id": 41454,
+   "title": "¿Es la instalación de pruebas y lanzamiento de Alcaraz, en España, valorada en 220 millones de euros, más una ambición que una realidad?",
+   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
+   "site": "European Spaceflight",
+   "summary": "A principios de diciembre, el Gobierno regional de Castilla-La Mancha anunció su apoyo a un proyecto de centro de pruebas y lanzamiento, con un coste de 220 millones de euros, en el interior de España. Sin embargo, la Agencia Espacial Europea ha negado su participación directa a pesar de que el Gobierno regional haya afirmado contar con su respaldo, la empresa española de fabricación de cohetes PLD Space ha puesto en duda la viabilidad técnica de las operaciones de lanzamiento y no […]\nLa entrada «¿Es la instalación de pruebas y lanzamiento de Alcaraz, de 220 millones de euros, más una ambición que una realidad?» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-16T06:00:24Z",
+   "eu": true
+  },
+  {
+   "id": 41450,
+   "title": "Retransmisión en directo: el Falcon de SpaceX lanzará satélites de datos para la Fuerza Espacial de EE. UU.",
+   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "La misión USSF-491 es la octava misión destinada a dar soporte a la constelación troncal de la Red de Datos Espaciales (SDN) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de cuatro horas que comienza a las 18:21 h PST (21:21 h EST / 02:21 UTC).",
+   "publishedAt": "2026-12-16T00:39:49Z",
+   "eu": false
+  },
   {
    "id": 41443,
    "title": "Tantos satélites y tan pocos cohetes: seis ideas para solucionar la crisis de los lanzamientos",
@@ -149,26 +169,6 @@
    "site": "Spaceflight Now",
    "summary": "Amazon ha solicitado 28 vuelos de los al menos 70 reservados para el gigante tecnológico. Relativity Space comenzará a lanzar los satélites Amazon Leo en sus cohetes Terran R en 2028. ",
    "publishedAt": "2026-12-11T02:11:23Z",
-   "eu": false
-  },
-  {
-   "id": 41141,
-   "title": "La ESA adjudica el contrato del «MaiaSpace Launcher Challenge» meses después que otros",
-   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea (ESA) ha firmado un contrato de 173 millones de euros en el marco del «European Launcher Challenge» con MaiaSpace, filial de ArianeGroup. La adjudicación se produce más de tres meses después de que la agencia anunciara los contratos con los tres competidores de la empresa. En una actualización del 10 de diciembre de su anuncio original del 27 de agosto, la ESA confirmó que había firmado el contrato con […]\nLa entrada «La ESA adjudica a MaiaSpace el contrato del Launcher Challenge meses después que a los demás» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-10T15:25:45Z",
-   "eu": true
-  },
-  {
-   "id": 41139,
-   "title": "Dos años después de una experiencia que estuvo a punto de acabar con ella, Relativity Space vuelve con fuerza",
-   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00.png",
-   "site": "Arstechnica",
-   "summary": "«La capacidad de lanzamiento sigue siendo el principal obstáculo para impulsar la economía espacial mundial».",
-   "publishedAt": "2026-12-10T15:00:00Z",
    "eu": false
   }
  ]
