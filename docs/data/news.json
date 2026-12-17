@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797517975149,
+ "updatedAt": 1797534908664,
  "news": [
+  {
+   "id": 41472,
+   "title": "La NASA actualiza su arquitectura de exploración para adaptarla a la política espacial",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png",
+   "site": "NASA",
+   "summary": "La NASA publicó el jueves una serie de documentos clave que alinean la arquitectura de exploración tripulada de la agencia con las prioridades de la Política Espacial Nacional. Los documentos señalan a la industria, a los socios internacionales y al mundo académico la necesidad de realizar inversiones en investigación, tecnología y capacidades, a medida que la NASA establece una presencia humana duradera en la superficie lunar y sienta las bases para la primera misión tripulada a Marte. […]",
+   "publishedAt": "2026-12-17T16:52:46Z",
+   "eu": true
+  },
   {
    "id": 41469,
    "title": "El regulador italiano suspende la revisión de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros",
@@ -179,36 +189,6 @@
    "site": "Spaceflight Now",
    "summary": "El domingo por la mañana, los equipos de SpaceX trasladaron el propulsor «Super Heavy» de la nave «Starship» —cuyo lanzamiento está previsto en Florida a principios de 2027— a las nuevas instalaciones «Gigabay» de la empresa en el Centro Espacial Kennedy, tras descargar de su barcaza de transporte el cohete, de más de 200 pies de altura y parcialmente montado.",
    "publishedAt": "2026-12-14T03:15:41Z",
-   "eu": false
-  },
-  {
-   "id": 41424,
-   "title": "Cobertura en directo: SpaceX lanzará satélites para la Fuerza Espacial con el fin de facilitar el seguimiento de objetivos aéreos",
-   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
-   "site": "Spaceflight Now",
-   "summary": "Esta misión es la cuarta en el marco del programa «Space-Based Airborne Moving Target Indicator» (SB-AMTI) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto para las 18:10 h PST (21:10 h EST / 02:10 UTC).",
-   "publishedAt": "2026-12-14T01:15:02Z",
-   "eu": false
-  },
-  {
-   "id": 41421,
-   "title": "El vuelo 16 de la nave espacial completa las pruebas previas al vuelo mientras el propulsor 24 llega al KSC",
-   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
-   "site": "NASASpaceflight",
-   "summary": "SpaceX está presionando para que el vuelo 16 se lance antes de que termine el año, con…\nLa entrada «El vuelo 16 de Starship completa las pruebas previas al vuelo mientras el Booster 24 llega al KSC» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-13T13:23:52Z",
-   "eu": false
-  },
-  {
-   "id": 41420,
-   "title": "Míralo en directo: el primer propulsor del Starship destinado a un lanzamiento en Florida sale del centro espacial Kennedy",
-   "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
-   "site": "Spaceflight Now",
-   "summary": "El domingo por la mañana, los equipos de SpaceX estaban preparando el primer propulsor Super Heavy, destinado a un lanzamiento desde Florida, para sacarlo de su barcaza de transporte en el Centro Espacial Kennedy y trasladarlo al nuevo edificio de procesamiento Gigabay de la empresa.",
-   "publishedAt": "2026-12-13T12:59:40Z",
    "eu": false
   }
  ]
