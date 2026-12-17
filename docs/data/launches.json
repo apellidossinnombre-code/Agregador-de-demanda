@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797451057476,
+ "updatedAt": 1797470445424,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -576,6 +576,69 @@
    "resumenFuentes": [
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega"
+   ]
+  },
+  {
+   "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
+   "name": "Falcon 9 Block 5 | Vast-PAM-1 (Vast ISS Mission 1)",
+   "date": "2027-07-13T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "providerCountry": "USA",
+   "payload": "Vast-PAM-1 (Vast ISS Mission 1)",
+   "missionType": "Tourism",
+   "orbit": "Low Earth Orbit",
+   "description": "La primera rotación de tripulación privada de Vast a la Estación Espacial Internacional a bordo de una nave Crew Dragon de SpaceX, y la sexta misión de astronautas privados de la NASA a la ISS.\r\n\r\nLa tripulación está formada por el astronauta de la ESA/CNES Thomas Pesquet, que ejercerá de comandante de la misión, el astronauta checo Aleš Svoboda y el astronauta griego Adrianos Golemis. La misión transportará a cuatro astronautas hasta la Estación Espacial Internacional y de vuelta a la Tierra durante un máximo de dos semanas.",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcastLive": false,
+   "boosters": [
+    {
+     "serial": "Unknown F9",
+     "type": "Core",
+     "reused": null,
+     "flight": null,
+     "flights": null,
+     "landOk": null,
+     "landTry": null,
+     "first": null,
+     "last": null,
+     "status": "N/A",
+     "turn": null,
+     "target": "Landing Zone 40",
+     "targetType": "RTLS"
+    }
+   ],
+   "windowEnd": "2027-07-13T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Falcon",
+    "length": 70,
+    "diameter": 3.65,
+    "reusable": true,
+    "leo": 22800,
+    "stages": "2",
+    "total": 656,
+    "ok": 655,
+    "fail": 1
+   },
+   "lat": 28.56194122,
+   "lon": -80.57735736,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "vehEU": false,
+   "payEU": true,
+   "euReason": [
+    "carga: coincidencia de texto (heurística)"
+   ],
+   "resumen": "Falcon 9 Block 5, de SpaceX, lleva Vast-PAM-1 (Vast ISS Mission 1) a Low Earth Orbit desde Cape Canaveral SFS, FL, USA. La primera rotación de tripulación privada de Vast a la Estación Espacial Internacional a bordo de una nave Crew Dragon de SpaceX, y la sexta misión de astronautas privados de la NASA a la ISS.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Falcon_9_Block_5",
+    "https://en.wikipedia.org/wiki/Vast-PAM-1"
    ]
   }
  ]
