@@ -1,6 +1,46 @@
 {
- "updatedAt": 1797534908664,
+ "updatedAt": 1797548027393,
  "news": [
+  {
+   "id": 41478,
+   "title": "El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1",
+   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
+   "site": "NASASpaceflight",
+   "summary": "En medio de una semana muy ajetreada para los vuelos espaciales europeos, el cohete Ariane 6 de Arianespace lanzará el MetOp-SGB1 de EUMETSAT…\nLa entrada «El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-17T22:29:45Z",
+   "eu": true
+  },
+  {
+   "id": 41477,
+   "title": "El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida de cara a su estreno en 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Relativity Space cierra el año 2026 con su primer propulsor Terran R montado en Long…\nLa entrada «El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida antes de su debut en 2027» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-17T19:47:35Z",
+   "eu": false
+  },
+  {
+   "id": 41476,
+   "title": "El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida de cara a su estreno en 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "Relativity Space cierra el año 2026 con su primer propulsor Terran R montado en Long…\nLa entrada «El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida antes de su debut en 2027» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-17T19:47:35Z",
+   "eu": false
+  },
+  {
+   "id": 41475,
+   "title": "ArianeGroup sustituye de forma repentina al director general de MaiaSpace por el director de Arianespace",
+   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Arianespace.webp",
+   "site": "European Spaceflight",
+   "summary": "ArianeGroup ha sustituido de forma repentina a Yohann Leroy, director general de MaiaSpace desde hacía mucho tiempo, por David Cavaillolès, director general de Arianespace. Leroy había dirigido la empresa francesa fabricante de cohetes desde su fundación en 2022. En un comunicado del 15 de diciembre, ArianeGroup confirmó que el nombramiento entraría en vigor de forma inmediata y que Caroline Arnoux, directora de la unidad de negocio Ariane de Arianespace, ocuparía el cargo de […]\nLa entrada «ArianeGroup sustituye de forma repentina al director general de MaiaSpace por el responsable de Arianespace» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-17T19:31:18Z",
+   "eu": true
+  },
   {
    "id": 41472,
    "title": "La NASA actualiza su arquitectura de exploración para adaptarla a la política espacial",
@@ -149,46 +189,6 @@
    "site": "Arstechnica",
    "summary": "«El propulsor está diseñado para aterrizar con residuos mínimos».",
    "publishedAt": "2026-12-14T21:28:02Z",
-   "eu": false
-  },
-  {
-   "id": 41429,
-   "title": "Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar",
-   "url": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-Habitat.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Italiana (ASI) y la NASA han formalizado un acuerdo por el que Italia desarrollará un hábitat lunar para la base que la agencia espacial estadounidense tiene previsto construir en la superficie de la Luna. Firmado el 8 de diciembre en la Embajada de Italia en Washington, el acuerdo formaliza una declaración de intenciones firmada en marzo, apenas unos días después de […]\nLa entrada «Italia y la NASA formalizan un acuerdo para construir y lanzar un hábitat lunar» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-14T11:57:58Z",
-   "eu": true
-  },
-  {
-   "id": 41428,
-   "title": "La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para el IRIS2",
-   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/EU-Preparing-to-Award-Arianespace-22-Launch-Contract-for-IRIS2.webp",
-   "site": "European Spaceflight",
-   "summary": "La Comisión Europea ha firmado un acuerdo inicial con Arianespace para 22 lanzamientos a bordo de cohetes Ariane 6 con el fin de desplegar la constelación de comunicaciones por satélite seguras IRIS2 de la Unión Europea. En un seminario web celebrado el 10 de diciembre, Helmut Spitzl, responsable de interfaces críticas de IRIS2 en la Comisión Europea, explicó que la Comisión tenía la intención de confiar exclusivamente en Arianespace para desplegar la constelación. […]\nLa entrada «La UE se prepara para adjudicar a Arianespace un contrato de 22 lanzamientos para IRIS2» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-14T06:00:26Z",
-   "eu": true
-  },
-  {
-   "id": 41427,
-   "title": "Calor récord en las aguas costeras de California",
-   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg",
-   "site": "NASA",
-   "summary": "La llegada de El Niño, tras una prolongada ola de calor marino, contribuyó a que las temperaturas de la superficie del mar alcanzaran máximos históricos.",
-   "publishedAt": "2026-12-14T05:01:00Z",
-   "eu": true
-  },
-  {
-   "id": 41425,
-   "title": "El propulsor «Super Heavy» de la nave «Starship» de SpaceX llega a Florida para las pruebas previas al lanzamiento",
-   "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
-   "site": "Spaceflight Now",
-   "summary": "El domingo por la mañana, los equipos de SpaceX trasladaron el propulsor «Super Heavy» de la nave «Starship» —cuyo lanzamiento está previsto en Florida a principios de 2027— a las nuevas instalaciones «Gigabay» de la empresa en el Centro Espacial Kennedy, tras descargar de su barcaza de transporte el cohete, de más de 200 pies de altura y parcialmente montado.",
-   "publishedAt": "2026-12-14T03:15:41Z",
    "eu": false
   }
  ]
