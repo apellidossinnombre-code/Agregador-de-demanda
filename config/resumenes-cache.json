@@ -314,5 +314,15 @@
    "https://en.wikipedia.org/wiki/Vast-PAM-1"
   ],
   "at": 1797470445424
+ },
+ "99875c7b-400c-40e2-b16c-bb9b2a02a0d8": {
+  "key": "26dc0dad2cf5",
+  "text": "Falcon 9 Block 5, de SpaceX, lleva Haven-1 Crew-1 a Low Earth Orbit desde Cape Canaveral SFS, FL, USA. Primera misión tripulada de la futura estación espacial comercial Haven-1 de VAST Space. Haven-1 es una estación espacial prevista para la órbita terrestre baja que está desarrollando la empresa aeroespacial estadounidense Vast.",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://es.wikipedia.org/wiki/Falcon_9_Block_5",
+   "https://en.wikipedia.org/wiki/Haven-1"
+  ],
+  "at": 1797492294273
  }
 }

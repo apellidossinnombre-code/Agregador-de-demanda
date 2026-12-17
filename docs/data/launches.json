@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797470445424,
+ "updatedAt": 1797492294274,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -619,7 +619,7 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 656,
+    "total": 657,
     "ok": 655,
     "fail": 1
    },
@@ -639,6 +639,53 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Falcon_9_Block_5",
     "https://en.wikipedia.org/wiki/Vast-PAM-1"
+   ]
+  },
+  {
+   "id": "99875c7b-400c-40e2-b16c-bb9b2a02a0d8",
+   "name": "Falcon 9 Block 5 | Haven-1 Crew-1",
+   "date": "2027-07-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "providerCountry": "USA",
+   "payload": "Haven-1 Crew-1",
+   "missionType": "Human Exploration",
+   "orbit": "Low Earth Orbit",
+   "description": "Primera misión tripulada de la futura estación espacial comercial Haven-1 de VAST Space. La tripulación, formada por cuatro personas, permanecerá en órbita durante 10 días.\n\nLa tripulación estará compuesta por el astronauta de la ESA/CNES Arnaud Prost, así como, posiblemente, por el astronauta de la ESA/UKSA John McFall.",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-07-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Falcon",
+    "length": 70,
+    "diameter": 3.65,
+    "reusable": true,
+    "leo": 22800,
+    "stages": "2",
+    "total": 657,
+    "ok": 655,
+    "fail": 1
+   },
+   "lat": 28.56194122,
+   "lon": -80.57735736,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "vehEU": false,
+   "payEU": true,
+   "euReason": [
+    "carga: coincidencia de texto (heurística)"
+   ],
+   "resumen": "Falcon 9 Block 5, de SpaceX, lleva Haven-1 Crew-1 a Low Earth Orbit desde Cape Canaveral SFS, FL, USA. Primera misión tripulada de la futura estación espacial comercial Haven-1 de VAST Space. Haven-1 es una estación espacial prevista para la órbita terrestre baja que está desarrollando la empresa aeroespacial estadounidense Vast.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Falcon_9_Block_5",
+    "https://en.wikipedia.org/wiki/Haven-1"
    ]
   }
  ]

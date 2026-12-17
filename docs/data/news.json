@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797470446025,
+ "updatedAt": 1797492295767,
  "news": [
+  {
+   "id": 41469,
+   "title": "El regulador italiano suspende la revisión de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros",
+   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp",
+   "site": "European Spaceflight",
+   "summary": "La CONSOB, el organismo regulador de los mercados financieros italianos, ha suspendido temporalmente su examen de la oferta de 2.05 mil millones de euros presentada por el operador de satélites finlandés ICEYE para adquirir el fabricante italiano de cohetes Avio, y ha solicitado información adicional antes de reanudar el proceso. En un comunicado del 16 de diciembre, ICEYE explicó que la CONSOB había suspendido su examen por un plazo de hasta 15 días naturales. La empresa no […]\nLa entrada «El regulador italiano suspende el examen de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-17T05:50:01Z",
+   "eu": true
+  },
   {
    "id": 41461,
    "title": "MVPCU: la unidad centralizada de acondicionamiento de energía que cambia las reglas del juego",
@@ -200,16 +210,6 @@
    "summary": "El domingo por la mañana, los equipos de SpaceX estaban preparando el primer propulsor Super Heavy, destinado a un lanzamiento desde Florida, para sacarlo de su barcaza de transporte en el Centro Espacial Kennedy y trasladarlo al nuevo edificio de procesamiento Gigabay de la empresa.",
    "publishedAt": "2026-12-13T12:59:40Z",
    "eu": false
-  },
-  {
-   "id": 41418,
-   "title": "La ESA confirma que la primera prueba de vuelo de Themis no se llevará a cabo en 2026",
-   "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea ha confirmado que el primer vuelo de su prototipo de cohete reutilizable «Themis» no tendrá lugar en 2026. El 22 de octubre, la directora de Transporte Espacial de la ESA, Géraldine Naja, explicó que ArianeGroup y SSC Space tomarían una decisión sobre la viabilidad del proyecto antes de finales de noviembre, antes del parón invernal en el […]\r\nLa entrada «La ESA confirma que la primera prueba de vuelo de Themis no tendrá lugar en 2026» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-12T06:00:24Z",
-   "eu": true
   }
  ]
 }
