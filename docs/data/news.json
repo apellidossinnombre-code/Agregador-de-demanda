@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797578620743,
+ "updatedAt": 1797603015476,
  "news": [
+  {
+   "id": 41487,
+   "title": "Informe sobre cohetes: Los planes de reutilización en Europa siguen sin cuajar. ¿Podemos solucionar la crisis de los lanzamientos?",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
+   "site": "Arstechnica",
+   "summary": "«¿Podría haber algún lugar donde se pudiera hacer eso sin poner en peligro a la población?»",
+   "publishedAt": "2026-12-18T12:00:01Z",
+   "eu": true
+  },
   {
    "id": 41486,
    "title": "Novedades sobre el Perseverance: El grafitero marciano",
@@ -200,16 +210,6 @@
    "summary": "La Agencia Japonesa de Exploración Aeroespacial (JAXA) ha revelado que está colaborando con sus homólogos franceses y alemanes para aplazar la prueba de vuelo inaugural del demostrador de cohete reutilizable «Callisto» hasta el segundo trimestre de 2028. En una presentación realizada el 26 de noviembre ante la Subcomisión de Desarrollo y Aprovechamiento Espacial de Japón, la JAXA reveló que los trabajos de desarrollo adicionales […]\nLa entrada «El vuelo inaugural del prototipo de cohete reutilizable Callisto se aplaza hasta 2028» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-15T06:00:49Z",
    "eu": true
-  },
-  {
-   "id": 41437,
-   "title": "Avance de los lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "Hay programados diez lanzamientos orbitales y un lanzamiento suborbital para la semana del 14 de diciembre,…\nLa entrada «Avance de lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-14T22:58:33Z",
-   "eu": false
   }
  ]
 }
