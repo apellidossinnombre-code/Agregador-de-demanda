@@ -1,6 +1,36 @@
 {
- "updatedAt": 1797558707212,
+ "updatedAt": 1797578620743,
  "news": [
+  {
+   "id": 41486,
+   "title": "Novedades sobre el Perseverance: El grafitero marciano",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
+   "site": "NASA",
+   "summary": "Escrito por Alex Jones, estudiante de doctorado del Imperial College de Londres, 18 de diciembre de 2026. Desde su aterrizaje en 2021, el Perseverance ha utilizado su fiable herramienta de abrasión para dejar al descubierto superficies rocosas frescas que los científicos puedan analizar, y su broca para recoger muestras de núcleo rocoso con vistas a un posible retorno a la Tierra en el futuro.  Las rocas del interior del cráter […]",
+   "publishedAt": "2026-12-18T06:12:30Z",
+   "eu": true
+  },
+  {
+   "id": 41485,
+   "title": "La ESA cancela un módulo «Gateway» y estudia la posibilidad de que otro desempeñe una función en la superficie lunar",
+   "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Europea ha formalizado el contrato para el desarrollo de su módulo de reabastecimiento de combustible para la Lunar Gateway, un proyecto liderado por la NASA, y está estudiando la posibilidad de reasignar su módulo habitable para su uso en la superficie lunar. En declaraciones realizadas durante una rueda de prensa tras una reunión del Consejo de la ESA celebrada el 17 de diciembre, el director de Misiones Tripuladas de la ESA […]\nLa entrada «La ESA cancela un módulo del Gateway y estudia el uso de otro en la superficie lunar» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-18T06:00:27Z",
+   "eu": true
+  },
+  {
+   "id": 41482,
+   "title": "SpaceX coloca el primer propulsor del Starship en la plataforma de lanzamiento de Florida antes de las pruebas",
+   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+   "site": "Spaceflight Now",
+   "summary": "SpaceX trasladó el jueves por la mañana el primer propulsor de la Starship construido para un lanzamiento en Florida al Complejo de Lanzamiento 39A del Centro Espacial Kennedy, lo que supone la primera vez que un propulsor de la Starship llega a una plataforma de lanzamiento fuera de Texas. ",
+   "publishedAt": "2026-12-18T02:17:01Z",
+   "eu": false
+  },
   {
    "id": 41480,
    "title": "Retransmisión en directo: el cohete europeo Ariane 6 lanzará un satélite meteorológico de órbita polar",
@@ -179,26 +209,6 @@
    "site": "NASASpaceflight",
    "summary": "Hay programados diez lanzamientos orbitales y un lanzamiento suborbital para la semana del 14 de diciembre,…\nLa entrada «Avance de lanzamientos: misiones de SatNet, Starlink y Amazon Leo programadas durante una ajetreada semana de lanzamientos» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-14T22:58:33Z",
-   "eu": false
-  },
-  {
-   "id": 41436,
-   "title": "La NASA invita a los medios de comunicación al lanzamiento del Starliner de Boeing",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
-   "site": "NASA",
-   "summary": "Ya está abierta la acreditación de prensa para el lanzamiento de la misión «Boeing Starliner-1» de la NASA con destino a la Estación Espacial Internacional. La NASA y Boeing se están preparando para lanzar una nave espacial CST-100 Starliner no tripulada ya en enero de 2027, en el marco de una misión de ingeniería denominada Starliner-1. La misión evaluará el rendimiento técnico del sistema y servirá de base para los rediseños previstos de la nave espacial que sean necesarios […]",
-   "publishedAt": "2026-12-14T21:57:22Z",
-   "eu": false
-  },
-  {
-   "id": 41435,
-   "title": "SpaceX fija el próximo vuelo de la Starship para el domingo, con algunos ajustes para recuperar el propulsor",
-   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954.jpg",
-   "site": "Arstechnica",
-   "summary": "«El propulsor está diseñado para aterrizar con residuos mínimos».",
-   "publishedAt": "2026-12-14T21:28:02Z",
    "eu": false
   }
  ]
