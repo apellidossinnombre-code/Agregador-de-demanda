@@ -1,6 +1,46 @@
 {
- "updatedAt": 1797603015476,
+ "updatedAt": 1797619896902,
  "news": [
+  {
+   "id": 41504,
+   "title": "El «Dragonfly» de la NASA se prepara para explorar Titán, elemento por elemento",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg",
+   "site": "NASA",
+   "summary": "Los instrumentos científicos para la misión «Dragonfly» de la NASA siguen llegando al Laboratorio de Física Aplicada de la Universidad Johns Hopkins (APL), donde se está montando el helicóptero espacial para su viaje a Titán, la luna de Saturno cubierta de neblina. El último instrumento, el espectrómetro de rayos gamma y neutrones de Dragonfly (DraGNS), se integró en la nave espacial a finales de noviembre. El lanzamiento de Dragonfly está previsto para julio […]",
+   "publishedAt": "2026-12-18T16:56:28Z",
+   "eu": false
+  },
+  {
+   "id": 41495,
+   "title": "LEAP: Exploración con patas a través de la pluma",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png",
+   "site": "NASA",
+   "summary": "Justin Yim, Universidad de Illinois, Urbana-Champaign. Este proyecto tiene como objetivo perfeccionar el concepto de pequeños robots que saltan y ruedan para explorar la superficie de cuerpos celestes pequeños, como Encélado, la luna helada de Saturno. En la fase I de este trabajo, identificamos los objetivos científicos para el estudio de los chorros de Encélado y los instrumentos candidatos para llevarlo a cabo; estudiamos la viabilidad de diseñar […]",
+   "publishedAt": "2026-12-18T15:22:51Z",
+   "eu": true
+  },
+  {
+   "id": 41496,
+   "title": "Un enfoque revolucionario para los viajes espaciales interplanetarios: un conjunto de pruebas fisiológicas multiuso para el estudio del letargo en animales con vistas a la salud espacial de los seres humanos [STASH]",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png",
+   "site": "NASA",
+   "summary": "Ryan Sprenger, Fauna Bio Inc. El objetivo general de este programa es aplicar la hibernación en los viajes espaciales y, al mismo tiempo, mejorar las capacidades de registro fisiológico en tiempo real en el espacio. La necesidad de realizar registros fisiológicos de organismos completos para el desarrollo de contramedidas sigue siendo necesaria a pesar de los avances en las técnicas celulares y tisulares, ya que estas no reproducen la verdadera fisiología del sistema, en la que se produce una comunicación compleja entre múltiples órganos. […]",
+   "publishedAt": "2026-12-18T15:22:33Z",
+   "eu": true
+  },
+  {
+   "id": 41499,
+   "title": "ThinkPlatform: una arquitectura de megaestructura orbital autónoma para la construcción, la reutilización y la logística más allá de las limitaciones de los vehículos de lanzamiento",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png",
+   "site": "NASA",
+   "summary": "Dakota Labine, ThinkOrbital Incorporated. ThinkOrbital propone continuar con el desarrollo de la viabilidad de ThinkPlatform, un concepto de «dique seco espacial» (Space DryDock) destinado a la construcción de naves espaciales de gran tamaño e infraestructura orbital en el espacio. El estudio de la Fase I reveló que la construcción mediante soldadura en el espacio no siempre es superior a la fabricación terrestre, pero resulta muy atractiva cuando el volumen de la misión supera las limitaciones prácticas de los vehículos de lanzamiento. En el caso de misiones de gran volumen, la soldadura […]",
+   "publishedAt": "2026-12-18T15:20:37Z",
+   "eu": false
+  },
   {
    "id": 41487,
    "title": "Informe sobre cohetes: Los planes de reutilización en Europa siguen sin cuajar. ¿Podemos solucionar la crisis de los lanzamientos?",
@@ -179,36 +219,6 @@
    "site": "European Spaceflight",
    "summary": "A principios de diciembre, el Gobierno regional de Castilla-La Mancha anunció su apoyo a un proyecto de centro de pruebas y lanzamiento, con un coste de 220 millones de euros, en el interior de España. Sin embargo, la Agencia Espacial Europea ha negado su participación directa a pesar de que el Gobierno regional haya afirmado contar con su respaldo, la empresa española de fabricación de cohetes PLD Space ha puesto en duda la viabilidad técnica de las operaciones de lanzamiento y no […]\nLa entrada «¿Es la instalación de pruebas y lanzamiento de Alcaraz, de 220 millones de euros, más una ambición que una realidad?» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-16T06:00:24Z",
-   "eu": true
-  },
-  {
-   "id": 41450,
-   "title": "Retransmisión en directo: el Falcon de SpaceX lanzará satélites de datos para la Fuerza Espacial de EE. UU.",
-   "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La misión USSF-491 es la octava misión destinada a dar soporte a la constelación troncal de la Red de Datos Espaciales (SDN) de la Fuerza Espacial de EE. UU. El despegue desde la plataforma 4E de la Base de la Fuerza Espacial de Vandenberg está previsto durante una ventana de cuatro horas que comienza a las 18:21 h PST (21:21 h EST / 02:21 UTC).",
-   "publishedAt": "2026-12-16T00:39:49Z",
-   "eu": false
-  },
-  {
-   "id": 41443,
-   "title": "Tantos satélites y tan pocos cohetes: seis ideas para solucionar la crisis de los lanzamientos",
-   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
-   "site": "Arstechnica",
-   "summary": "A pesar del exceso de satélites, nadie está dispuesto a sustituir a SpaceX.",
-   "publishedAt": "2026-12-15T14:55:42Z",
-   "eu": false
-  },
-  {
-   "id": 41441,
-   "title": "El vuelo inaugural del prototipo de cohete reutilizable «Callisto» se aplaza hasta 2028",
-   "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Japonesa de Exploración Aeroespacial (JAXA) ha revelado que está colaborando con sus homólogos franceses y alemanes para aplazar la prueba de vuelo inaugural del demostrador de cohete reutilizable «Callisto» hasta el segundo trimestre de 2028. En una presentación realizada el 26 de noviembre ante la Subcomisión de Desarrollo y Aprovechamiento Espacial de Japón, la JAXA reveló que los trabajos de desarrollo adicionales […]\nLa entrada «El vuelo inaugural del prototipo de cohete reutilizable Callisto se aplaza hasta 2028» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-15T06:00:49Z",
    "eu": true
   }
  ]
