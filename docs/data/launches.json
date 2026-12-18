@@ -1,11 +1,11 @@
 {
- "updatedAt": 1797548026188,
+ "updatedAt": 1797558706411,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
-   "date": "2026-12-18T00:36:00Z",
-   "status": "Go",
+   "date": "2026-12-19T00:37:05Z",
+   "status": "TBC",
    "vehicle": "Ariane 62",
    "provider": "Arianespace",
    "providerCountry": "FRA",
@@ -17,7 +17,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-18T00:36:00Z",
+   "windowEnd": "2026-12-19T00:37:05Z",
    "timeline": [
     {
      "t": "-PT7S",
@@ -36,6 +36,10 @@
      "d": "Separación de la carena de carga útil"
     },
     {
+     "t": "PT7M39S",
+     "d": "Apagado del motor principal"
+    },
+    {
      "t": "PT7M45S",
      "d": "Separación de la segunda etapa de la primera"
     },
@@ -44,16 +48,28 @@
      "d": "Primer arranque del segundo motor"
     },
     {
+     "t": "PT19M31S",
+     "d": "Primera parada del segundo motor"
+    },
+    {
      "t": "PT54M30S",
      "d": "Segundo arranque del segundo motor"
     },
     {
-     "t": "PT1H5M",
+     "t": "PT55M18S",
+     "d": "Segunda desconexión del segundo motor"
+    },
+    {
+     "t": "PT1H4M54S",
      "d": "Lanzamiento final de la carga útil desde el cohete"
     },
     {
      "t": "PT1H59M",
      "d": "Tercer arranque del segundo motor"
+    },
+    {
+     "t": "PT1H59M18S",
+     "d": "Tercera desconexión del segundo motor"
     }
    ],
    "rocket": {

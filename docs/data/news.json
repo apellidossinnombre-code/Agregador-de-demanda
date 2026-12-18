@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797548027393,
+ "updatedAt": 1797558707212,
  "news": [
+  {
+   "id": 41480,
+   "title": "Retransmisión en directo: el cohete europeo Ariane 6 lanzará un satélite meteorológico de órbita polar",
+   "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "Esta misión es la segunda de la primera pareja de satélites Metop de segunda generación. El despegue desde Kourou, en la Guayana Francesa, está previsto para las 21:36 hora de Kourou (19:36 EST / 00:36 UTC). ",
+   "publishedAt": "2026-12-17T22:42:01Z",
+   "eu": true
+  },
   {
    "id": 41478,
    "title": "El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1",
