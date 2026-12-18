@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797619896902,
+ "updatedAt": 1797633011537,
  "news": [
+  {
+   "id": 41506,
+   "title": "Misión respaldada por la NASA para probar tecnologías de propulsantes criogénicos",
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+   "site": "NASA",
+   "summary": "Un próximo lanzamiento desde Nueva Zelanda transportará una carga útil respaldada por la NASA, diseñada para impulsar las tecnologías de propulsión necesarias para la exploración del espacio profundo.  Conocida como «Liquid Oxygen Flight Demonstration» (LOXSAT), la carga útil pondrá a prueba múltiples tecnologías de gestión de fluidos criogénicos —o a temperaturas extremadamente bajas— en órbita terrestre baja durante nueve meses. Desarrollada por Eta Space en colaboración con la NASA, […]",
+   "publishedAt": "2026-12-18T20:21:49Z",
+   "eu": false
+  },
   {
    "id": 41504,
    "title": "El «Dragonfly» de la NASA se prepara para explorar Titán, elemento por elemento",
@@ -210,16 +220,6 @@
    "summary": "¿Cómo es un fontanero altamente especializado en cohetes? Te presentamos a Micah Jones. Él te dirá con humildad que «ensambla tubos y componentes para que todo funcione» en el Centro Espacial Stennis de la NASA, cerca de Bay St. Louis, en Misisipi. Durante casi tres décadas, ha ayudado a construir y mantener sistemas complejos, tuberías de componentes y conductos metálicos […]",
    "publishedAt": "2026-12-16T13:16:11Z",
    "eu": false
-  },
-  {
-   "id": 41454,
-   "title": "¿Es la instalación de pruebas y lanzamiento de Alcaraz, en España, valorada en 220 millones de euros, más una ambición que una realidad?",
-   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
-   "site": "European Spaceflight",
-   "summary": "A principios de diciembre, el Gobierno regional de Castilla-La Mancha anunció su apoyo a un proyecto de centro de pruebas y lanzamiento, con un coste de 220 millones de euros, en el interior de España. Sin embargo, la Agencia Espacial Europea ha negado su participación directa a pesar de que el Gobierno regional haya afirmado contar con su respaldo, la empresa española de fabricación de cohetes PLD Space ha puesto en duda la viabilidad técnica de las operaciones de lanzamiento y no […]\nLa entrada «¿Es la instalación de pruebas y lanzamiento de Alcaraz, de 220 millones de euros, más una ambición que una realidad?» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-16T06:00:24Z",
-   "eu": true
   }
  ]
 }
