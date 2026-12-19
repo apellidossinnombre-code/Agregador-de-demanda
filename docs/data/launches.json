@@ -1,10 +1,10 @@
 {
- "updatedAt": 1797711748847,
+ "updatedAt": 1797721995428,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
-   "date": "2026-12-20T00:36:00Z",
+   "date": "2026-12-22T00:36:00Z",
    "status": "Go",
    "vehicle": "Ariane 62",
    "provider": "Arianespace",
@@ -17,7 +17,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-20T00:36:00Z",
+   "windowEnd": "2026-12-22T00:36:00Z",
    "timeline": [
     {
      "t": "-PT7S",
@@ -88,7 +88,7 @@
    "webcasts": [
     {
      "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
-     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
+     "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
     },
     {
      "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
@@ -96,7 +96,7 @@
     },
     {
      "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
-     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
+     "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
     }
    ],
    "links": [
