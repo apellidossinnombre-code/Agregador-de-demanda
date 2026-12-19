@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797644027361,
+ "updatedAt": 1797663231170,
  "news": [
+  {
+   "id": 41513,
+   "title": "El vuelo 16 de la nave espacial se traslada a la plataforma 2, mientras que el propulsor 24 completa su primera prueba de llenado de combustible en la 39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
+   "site": "NASASpaceflight",
+   "summary": "SpaceX cuenta con dos propulsores Super Heavy colocados en sus soportes de lanzamiento en dos costas, como el propulsor…\nLa entrada «El vuelo 16 de Starship se traslada a la plataforma 2 mientras el propulsor 24 completa su primera prueba de repostaje en la 39A» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-19T06:01:22Z",
+   "eu": false
+  },
   {
    "id": 41507,
    "title": "Cobertura en directo: SpaceX lanzará los satélites Amazon Leo desde Florida",
@@ -170,56 +180,6 @@
    "summary": "La CONSOB, el organismo regulador de los mercados financieros italianos, ha suspendido temporalmente su examen de la oferta de 2.05 mil millones de euros presentada por el operador de satélites finlandés ICEYE para adquirir el fabricante italiano de cohetes Avio, y ha solicitado información adicional antes de reanudar el proceso. En un comunicado del 16 de diciembre, ICEYE explicó que la CONSOB había suspendido su examen por un plazo de hasta 15 días naturales. La empresa no […]\nLa entrada «El regulador italiano suspende el examen de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-17T05:50:01Z",
    "eu": true
-  },
-  {
-   "id": 41461,
-   "title": "MVPCU: la unidad centralizada de acondicionamiento de energía que cambia las reglas del juego",
-   "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1",
-   "site": "SpaceNews",
-   "summary": "\nDiseñada para dar soporte a toda la gama de plataformas satelitales, desde los satélites SmallGEO —de bajo coste y gran adaptabilidad— hasta las plataformas de telecomunicaciones BigGEO a gran escala, pasando por constelaciones de órbitas múltiples y observatorios científicos complejos, la MVPCU establece un […]\nLa entrada «MVPCU: la unidad centralizada de acondicionamiento de energía que cambia las reglas del juego» apareció primero en SpaceNews.",
-   "publishedAt": "2026-12-16T19:02:39Z",
-   "eu": false
-  },
-  {
-   "id": 41462,
-   "title": "EIC: BioSCape – Seguimiento de la biodiversidad mediante satélites de la NASA",
-   "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg",
-   "site": "NASA",
-   "summary": "Adaptado de «The Spectrum of Life», de Fishwater Films, para el Centro de Información sobre la Tierra de la NASA, este breve documental presenta la campaña BioSCape de la NASA. BioSCape es la primera campaña aérea de la NASA sobre biodiversidad en Sudáfrica, centrada en la biodiversidad local, el papel que desempeña la NASA en la conservación y el potencial del uso de la teledetección para medir y supervisar los ecosistemas. Para obtener más información sobre […]",
-   "publishedAt": "2026-12-16T18:53:01Z",
-   "eu": false
-  },
-  {
-   "id": 41460,
-   "title": "OSIRIS-APEX observa la Tierra desde la distancia",
-   "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
-   "site": "NASA",
-   "summary": "La sonda OSIRIS-APEX de la NASA captó una imagen de la Tierra el 23 de septiembre de 2025, al pasar a unas 2.100 millas por encima de la superficie del planeta. A modo de comparación, los satélites en órbita terrestre baja suelen encontrarse a altitudes de hasta unas 1.200 millas (2.000 kilómetros). Esta imagen, captada por la cámara StowCam de la nave espacial, muestra la cubierta de instrumentos de la OSIRIS-APEX en primer plano, al tiempo que ofrece una vista […]",
-   "publishedAt": "2026-12-16T16:45:01Z",
-   "eu": true
-  },
-  {
-   "id": 41459,
-   "title": "Una vista lejana de los brillantes océanos de la Tierra ayuda a la NASA en su búsqueda de mundos habitables",
-   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png",
-   "site": "NASA",
-   "summary": "Los científicos que buscan indicios de habitabilidad en planetas lejanos podrían encontrar océanos extraterrestres al detectar la luz reflejada en sus superficies líquidas. Los investigadores probaron esta técnica dirigiendo la mirada robótica de la sonda OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) de la NASA, destinada a un asteroide, hacia la Tierra. Los resultados se publicaron el 12 de […]",
-   "publishedAt": "2026-12-16T16:00:54Z",
-   "eu": true
-  },
-  {
-   "id": 41458,
-   "title": "Seagate Space y LEAP se asocian para ampliar las capacidades de lanzamiento en alta mar",
-   "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/04/seagate-1.png?fit=414%2C414&ssl=1",
-   "site": "SpaceNews",
-   "summary": "\nPETERSBURG, FL – 16 de diciembre de 2026 – Seagate Space Corporation y LEAP han firmado un memorando de entendimiento (MoU) para impulsar las capacidades de lanzamiento en alta mar, ampliando el alcance geográfico y las capacidades operativas […]\nLa noticia «Seagate Space y LEAP se asocian para ampliar las capacidades de lanzamiento en alta mar» apareció primero en SpaceNews.",
-   "publishedAt": "2026-12-16T15:00:00Z",
-   "eu": false
   }
  ]
 }
