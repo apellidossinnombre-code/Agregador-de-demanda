@@ -1,59 +1,11 @@
 {
- "updatedAt": 1797633010013,
+ "updatedAt": 1797644025821,
  "launches": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
-   "date": "2026-12-23T09:44:25Z",
-   "status": "Go",
-   "vehicle": "Vega-C",
-   "provider": "Avio S.p.A",
-   "providerCountry": "ITA",
-   "payload": "IRIDE 1",
-   "missionType": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "description": "Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2026-12-23T09:44:25Z",
-   "timeline": [],
-   "rocket": {
-    "family": "Vega",
-    "length": 34.8,
-    "diameter": 3,
-    "reusable": false,
-    "leo": 3300,
-    "stages": "4",
-    "total": 8,
-    "ok": 7,
-    "fail": 1
-   },
-   "lat": 5.236,
-   "lon": -52.775,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-   "vehEU": true,
-   "payEU": true,
-   "euReason": [
-    "lanzador: operador Avio S.p.A",
-    "carga: European Space Agency, Italian Space Agency"
-   ],
-   "resumen": "Vega-C, de Avio S.p.A, lleva IRIDE 1 a Low Earth Orbit desde Guiana Space Centre, French Guiana. Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo. IRIDE es un programa italiano de satélites de observación de la Tierra desarrollado en el marco del Plan Nacional de Recuperación y Resiliencia (PNRR) y del Plan Nacional Complementario (NCP).",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi",
-    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
-    "https://en.wikipedia.org/wiki/IRIDE"
-   ]
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
-   "date": "2026-12-31T00:00:00Z",
-   "status": "TBD",
+   "date": "2026-12-20T00:36:00Z",
+   "status": "Go",
    "vehicle": "Ariane 62",
    "provider": "Arianespace",
    "providerCountry": "FRA",
@@ -65,7 +17,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-31T00:00:00Z",
+   "windowEnd": "2026-12-20T00:36:00Z",
    "timeline": [
     {
      "t": "-PT7S",
@@ -135,15 +87,11 @@
    "lon": -52.786838,
    "webcasts": [
     {
-     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
      "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace"
     },
     {
-     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
      "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace"
     }
    ],
@@ -170,6 +118,54 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Ariane_6",
     "https://en.wikipedia.org/wiki/MetOp-SG"
+   ]
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "name": "Vega-C | IRIDE 1",
+   "date": "2026-12-23T09:44:25Z",
+   "status": "Go",
+   "vehicle": "Vega-C",
+   "provider": "Avio S.p.A",
+   "providerCountry": "ITA",
+   "payload": "IRIDE 1",
+   "missionType": "Earth Science",
+   "orbit": "Low Earth Orbit",
+   "description": "Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2026-12-23T09:44:25Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Vega",
+    "length": 34.8,
+    "diameter": 3,
+    "reusable": false,
+    "leo": 3300,
+    "stages": "4",
+    "total": 8,
+    "ok": 7,
+    "fail": 1
+   },
+   "lat": 5.236,
+   "lon": -52.775,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador Avio S.p.A",
+    "carga: European Space Agency, Italian Space Agency"
+   ],
+   "resumen": "Vega-C, de Avio S.p.A, lleva IRIDE 1 a Low Earth Orbit desde Guiana Space Centre, French Guiana. Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo. IRIDE es un programa italiano de satélites de observación de la Tierra desarrollado en el marco del Plan Nacional de Recuperación y Resiliencia (PNRR) y del Plan Nacional Complementario (NCP).",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+    "https://en.wikipedia.org/wiki/IRIDE"
    ]
   },
   {

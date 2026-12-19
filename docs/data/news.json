@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797633011537,
+ "updatedAt": 1797644027361,
  "news": [
+  {
+   "id": 41507,
+   "title": "Cobertura en directo: SpaceX lanzará los satélites Amazon Leo desde Florida",
+   "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "La misión Leo Falcon 4 es el cuarto de los 13 lanzamientos programados por Amazon a bordo de los cohetes Falcon 9 de SpaceX. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto durante una ventana de lanzamiento que comienza a las 3:53 a. m. EST (08:53 UTC). ",
+   "publishedAt": "2026-12-18T22:46:37Z",
+   "eu": false
+  },
   {
    "id": 41506,
    "title": "Misión respaldada por la NASA para probar tecnologías de propulsantes criogénicos",
@@ -209,16 +219,6 @@
    "site": "SpaceNews",
    "summary": "\nPETERSBURG, FL – 16 de diciembre de 2026 – Seagate Space Corporation y LEAP han firmado un memorando de entendimiento (MoU) para impulsar las capacidades de lanzamiento en alta mar, ampliando el alcance geográfico y las capacidades operativas […]\nLa noticia «Seagate Space y LEAP se asocian para ampliar las capacidades de lanzamiento en alta mar» apareció primero en SpaceNews.",
    "publishedAt": "2026-12-16T15:00:00Z",
-   "eu": false
-  },
-  {
-   "id": 41455,
-   "title": "De contratista a funcionario: la NASA da la bienvenida a Micah Jones",
-   "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg",
-   "site": "NASA",
-   "summary": "¿Cómo es un fontanero altamente especializado en cohetes? Te presentamos a Micah Jones. Él te dirá con humildad que «ensambla tubos y componentes para que todo funcione» en el Centro Espacial Stennis de la NASA, cerca de Bay St. Louis, en Misisipi. Durante casi tres décadas, ha ayudado a construir y mantener sistemas complejos, tuberías de componentes y conductos metálicos […]",
-   "publishedAt": "2026-12-16T13:16:11Z",
    "eu": false
   }
  ]
