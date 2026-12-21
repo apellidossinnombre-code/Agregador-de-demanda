@@ -1,6 +1,26 @@
 {
- "updatedAt": 1797801466372,
+ "updatedAt": 1797833294948,
  "news": [
+  {
+   "id": 41520,
+   "title": "La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027",
+   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+   "site": "European Spaceflight",
+   "summary": "La Agencia Espacial Europea se está preparando para publicar una convocatoria, previsiblemente en febrero de 2027, con el fin de adjudicar tres contratos para la realización de estudios de diseño preliminares de una cápsula tripulada europea. Durante la Reunión Ministerial Intermedia de la ESA celebrada en Roma el 15 de diciembre, los Estados miembros acordaron reasignar 100 millones de euros de fondos previamente comprometidos para financiar estudios preparatorios y tecnología […]\nLa entrada «La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-21T06:00:03Z",
+   "eu": true
+  },
+  {
+   "id": 41518,
+   "title": "Cobertura en directo: Arianespace lanzará el Metop-SGB1 tras un problema en los sistemas de tierra",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+   "site": "Spaceflight Now",
+   "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC). ",
+   "publishedAt": "2026-12-20T23:40:59Z",
+   "eu": true
+  },
   {
    "id": 41516,
    "title": "Cobertura en directo: SpaceX intenta la recuperación completa del cohete con el vuelo 16 de Starship",
@@ -189,16 +209,6 @@
    "site": "NASA",
    "summary": "La NASA publicó el jueves una serie de documentos clave que alinean la arquitectura de exploración tripulada de la agencia con las prioridades de la Política Espacial Nacional. Los documentos señalan a la industria, a los socios internacionales y al mundo académico la necesidad de realizar inversiones en investigación, tecnología y capacidades, a medida que la NASA establece una presencia humana duradera en la superficie lunar y sienta las bases para la primera misión tripulada a Marte. […]",
    "publishedAt": "2026-12-17T16:52:46Z",
-   "eu": true
-  },
-  {
-   "id": 41469,
-   "title": "El regulador italiano suspende la revisión de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros",
-   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp",
-   "site": "European Spaceflight",
-   "summary": "La CONSOB, el organismo regulador de los mercados financieros italianos, ha suspendido temporalmente su examen de la oferta de 2.05 mil millones de euros presentada por el operador de satélites finlandés ICEYE para adquirir el fabricante italiano de cohetes Avio, y ha solicitado información adicional antes de reanudar el proceso. En un comunicado del 16 de diciembre, ICEYE explicó que la CONSOB había suspendido su examen por un plazo de hasta 15 días naturales. La empresa no […]\nLa entrada «El regulador italiano suspende el examen de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-17T05:50:01Z",
    "eu": true
   }
  ]
