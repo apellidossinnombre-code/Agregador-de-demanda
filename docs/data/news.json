@@ -1,6 +1,36 @@
 {
- "updatedAt": 1797865179559,
+ "updatedAt": 1797892017285,
  "news": [
+  {
+   "id": 41529,
+   "title": "La NASA adjudica contratos para ampliar el desarrollo de la base lunar",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+   "site": "NASA",
+   "summary": "La NASA ha adjudicado a Voyager Technologies un contrato para llevar la carga útil LID-1 (Lunar Infrastructure Demonstration-1) de la NASA, desarrollada por Northrop Grumman, a la región del Polo Sur lunar, como parte de la primera fase del desarrollo de la base lunar. El contrato, que incluye dos opciones, tiene un valor aproximado de 160 millones de dólares para la integración, las pruebas y el envío del LID-1 a la superficie lunar […]",
+   "publishedAt": "2026-12-21T22:06:50Z",
+   "eu": true
+  },
+  {
+   "id": 41524,
+   "title": "El propulsor «Super Heavy» de SpaceX se dirige a la plataforma de lanzamiento",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+   "site": "NASA",
+   "summary": "El propulsor Super Heavy n.º 24 de SpaceX durante su traslado al Complejo de Lanzamiento 39A, el jueves 17 de diciembre de 2026, en el Centro Espacial Kennedy de la NASA, en Florida. El primer propulsor «Super Heavy» que llega a Florida está siendo trasladado a la plataforma de lanzamiento para realizar las pruebas previas al lanzamiento, antes del primer lanzamiento de la «Starship» desde el Kennedy. La «Starship» de SpaceX apoyará el programa de la NASA […]",
+   "publishedAt": "2026-12-21T19:56:24Z",
+   "eu": false
+  },
+  {
+   "id": 41522,
+   "title": "Las últimas imágenes de Marte captadas por la Odyssey de la NASA muestran un paisaje lleno de cráteres",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+   "site": "NASA",
+   "summary": "Durante 25 años, el orbitador «Mars Odyssey» de la NASA, lanzado en 2001, cartografió el hielo, la composición química y los elementos de la superficie del Planeta Rojo, proporcionando datos que los científicos siguen utilizando hoy en día para buscar posibles lugares de aterrizaje. La misión del Odyssey en Marte llegó a su fin el 7 de diciembre, cuando los depósitos de combustible de la nave indicaron que se estaba quedando casi sin […]",
+   "publishedAt": "2026-12-21T16:36:57Z",
+   "eu": true
+  },
   {
    "id": 41520,
    "title": "La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027",
@@ -159,46 +189,6 @@
    "site": "Spaceflight Now",
    "summary": "Esta misión es la segunda de la primera pareja de satélites Metop de segunda generación. El despegue desde Kourou, en la Guayana Francesa, está previsto para las 21:36 hora de Kourou (19:36 EST / 00:36 UTC).",
    "publishedAt": "2026-12-17T22:42:01Z",
-   "eu": true
-  },
-  {
-   "id": 41478,
-   "title": "El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1",
-   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
-   "site": "NASASpaceflight",
-   "summary": "En medio de una semana muy ajetreada para los vuelos espaciales europeos, el cohete Ariane 6 de Arianespace lanzará el MetOp-SGB1 de EUMETSAT…\nLa entrada «El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-17T22:29:45Z",
-   "eu": true
-  },
-  {
-   "id": 41476,
-   "title": "El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida de cara a su estreno en 2027",
-   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "Relativity Space cierra el año 2026 con su primer propulsor Terran R montado en Long…\nLa entrada «El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida antes de su debut en 2027» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-17T19:47:35Z",
-   "eu": false
-  },
-  {
-   "id": 41475,
-   "title": "ArianeGroup sustituye de forma repentina al director general de MaiaSpace por el director de Arianespace",
-   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Abruptly-Replaces-MaiaSpace-CEO-with-Head-of-Arianespace.webp",
-   "site": "European Spaceflight",
-   "summary": "ArianeGroup ha sustituido de forma repentina a Yohann Leroy, director general de MaiaSpace desde hacía mucho tiempo, por David Cavaillolès, director general de Arianespace. Leroy había dirigido la empresa francesa fabricante de cohetes desde su fundación en 2022. En un comunicado del 15 de diciembre, ArianeGroup confirmó que el nombramiento entraría en vigor de forma inmediata y que Caroline Arnoux, directora de la unidad de negocio Ariane de Arianespace, ocuparía el cargo de […]\nLa entrada «ArianeGroup sustituye de forma repentina al director general de MaiaSpace por el responsable de Arianespace» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-17T19:31:18Z",
-   "eu": true
-  },
-  {
-   "id": 41472,
-   "title": "La NASA actualiza su arquitectura de exploración para adaptarla a la política espacial",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png",
-   "site": "NASA",
-   "summary": "La NASA publicó el jueves una serie de documentos clave que alinean la arquitectura de exploración tripulada de la agencia con las prioridades de la Política Espacial Nacional. Los documentos señalan a la industria, a los socios internacionales y al mundo académico la necesidad de realizar inversiones en investigación, tecnología y capacidades, a medida que la NASA establece una presencia humana duradera en la superficie lunar y sienta las bases para la primera misión tripulada a Marte. […]",
-   "publishedAt": "2026-12-17T16:52:46Z",
    "eu": true
   }
  ]
