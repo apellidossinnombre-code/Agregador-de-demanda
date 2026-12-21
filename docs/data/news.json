@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797833294948,
+ "updatedAt": 1797865179559,
  "news": [
   {
    "id": 41520,
@@ -17,7 +17,7 @@
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
    "site": "Spaceflight Now",
-   "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC). ",
+   "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC).",
    "publishedAt": "2026-12-20T23:40:59Z",
    "eu": true
   },
@@ -27,7 +27,7 @@
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
    "site": "Spaceflight Now",
-   "summary": "La misión seguirá un plan similar al del vuelo 15 de Starship, realizado en noviembre, y está previsto que la recuperación de la etapa superior de la nave tenga lugar 22,5 horas después del despegue. El lanzamiento está programado para el 20 de diciembre, durante una ventana de lanzamiento que comenzará a las 15:00 h CST (16:00 h EST / 21:00 UTC). ",
+   "summary": "La misión seguirá un plan similar al del vuelo 15 de Starship, realizado en noviembre, y está previsto que la recuperación de la etapa superior de la nave tenga lugar 22,5 horas después del despegue. El lanzamiento está programado para el 20 de diciembre, durante una ventana de lanzamiento que comenzará a las 15:00 h CST (16:00 h EST / 21:00 UTC).",
    "publishedAt": "2026-12-20T14:24:25Z",
    "eu": false
   },
@@ -47,7 +47,7 @@
    "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
    "site": "NASASpaceflight",
-   "summary": "SpaceX cuenta con dos propulsores Super Heavy colocados en sus soportes de lanzamiento en dos costas, como el propulsor…\nLa entrada «El vuelo 16 de Starship se traslada a la plataforma 2 mientras el propulsor 24 completa su primera prueba de repostaje en la 39A» apareció primero en NASASpaceFlight.com.",
+   "summary": "SpaceX cuenta con dos propulsores Super Heavy colocados en sus soportes de lanzamiento en dos costas, como el propulsor…\nLa entrada «El vuelo 16 de Starship se traslada a la plataforma 2 mientras el propulsor 24 completa su primera prueba de repostaje en la 39A» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-19T06:01:22Z",
    "eu": false
   },
@@ -57,7 +57,7 @@
    "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
    "site": "Spaceflight Now",
-   "summary": "La misión Leo Falcon 4 es el cuarto de los 13 lanzamientos programados por Amazon a bordo de los cohetes Falcon 9 de SpaceX. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto durante una ventana de lanzamiento que comienza a las 3:53 a. m. EST (08:53 UTC). ",
+   "summary": "La misión Leo Falcon 4 es el cuarto de los 13 lanzamientos programados por Amazon a bordo de los cohetes Falcon 9 de SpaceX. El despegue desde la plataforma 40 de la Estación de la Fuerza Espacial de Cabo Cañaveral está previsto durante una ventana de lanzamiento que comienza a las 3:53 a. m. EST (08:53 UTC).",
    "publishedAt": "2026-12-18T22:46:37Z",
    "eu": false
   },
@@ -137,7 +137,7 @@
    "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
    "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
    "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea ha formalizado el contrato para el desarrollo de su módulo de reabastecimiento de combustible para la Lunar Gateway, un proyecto liderado por la NASA, y está estudiando la posibilidad de reasignar su módulo habitable para su uso en la superficie lunar. En declaraciones realizadas durante una rueda de prensa tras una reunión del Consejo de la ESA celebrada el 17 de diciembre, el director de Misiones Tripuladas de la ESA […]\nLa entrada «La ESA cancela un módulo del Gateway y estudia el uso de otro en la superficie lunar» apareció primero en European Spaceflight.",
+   "summary": "La Agencia Espacial Europea ha formalizado el contrato para el desarrollo de su módulo de reabastecimiento de combustible para la Lunar Gateway, un proyecto liderado por la NASA, y está estudiando la posibilidad de reasignar su módulo habitable para su uso en la superficie lunar. En declaraciones realizadas durante una rueda de prensa tras una reunión del Consejo de la ESA celebrada el 17 de diciembre, el director de Misiones Tripuladas de la ESA […]\r\nLa entrada «La ESA cancela un módulo del Gateway y estudia el uso de otro en la superficie lunar» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-18T06:00:27Z",
    "eu": true
   },
@@ -147,7 +147,7 @@
    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
    "site": "Spaceflight Now",
-   "summary": "SpaceX trasladó el jueves por la mañana el primer propulsor de la Starship construido para un lanzamiento en Florida al Complejo de Lanzamiento 39A del Centro Espacial Kennedy, lo que supone la primera vez que un propulsor de la Starship llega a una plataforma de lanzamiento fuera de Texas. ",
+   "summary": "SpaceX trasladó el jueves por la mañana el primer propulsor de la Starship construido para un lanzamiento en Florida al Complejo de Lanzamiento 39A del Centro Espacial Kennedy, lo que supone la primera vez que un propulsor de la Starship llega a una plataforma de lanzamiento fuera de Texas.",
    "publishedAt": "2026-12-18T02:17:01Z",
    "eu": false
   },
@@ -157,7 +157,7 @@
    "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
    "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
    "site": "Spaceflight Now",
-   "summary": "Esta misión es la segunda de la primera pareja de satélites Metop de segunda generación. El despegue desde Kourou, en la Guayana Francesa, está previsto para las 21:36 hora de Kourou (19:36 EST / 00:36 UTC). ",
+   "summary": "Esta misión es la segunda de la primera pareja de satélites Metop de segunda generación. El despegue desde Kourou, en la Guayana Francesa, está previsto para las 21:36 hora de Kourou (19:36 EST / 00:36 UTC).",
    "publishedAt": "2026-12-17T22:42:01Z",
    "eu": true
   },
@@ -167,19 +167,9 @@
    "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
    "site": "NASASpaceflight",
-   "summary": "En medio de una semana muy ajetreada para los vuelos espaciales europeos, el cohete Ariane 6 de Arianespace lanzará el MetOp-SGB1 de EUMETSAT…\nLa entrada «El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1» se publicó por primera vez en NASASpaceFlight.com.",
+   "summary": "En medio de una semana muy ajetreada para los vuelos espaciales europeos, el cohete Ariane 6 de Arianespace lanzará el MetOp-SGB1 de EUMETSAT…\nLa entrada «El Ariane 6 lanzará el satélite meteorológico MetOp-SGB1» apareció primero en NASASpaceFlight.com.",
    "publishedAt": "2026-12-17T22:29:45Z",
    "eu": true
-  },
-  {
-   "id": 41477,
-   "title": "El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida de cara a su estreno en 2027",
-   "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "Relativity Space cierra el año 2026 con su primer propulsor Terran R montado en Long…\nLa entrada «El Terran R alcanza hitos importantes en las pruebas y en la plataforma de lanzamiento de Florida antes de su debut en 2027» apareció primero en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-17T19:47:35Z",
-   "eu": false
   },
   {
    "id": 41476,
