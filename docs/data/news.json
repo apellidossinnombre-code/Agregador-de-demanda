@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797910069160,
+ "updatedAt": 1797935981749,
  "news": [
   {
    "id": 41530,
@@ -180,16 +180,6 @@
    "summary": "La Agencia Espacial Europea ha formalizado el contrato para el desarrollo de su módulo de reabastecimiento de combustible para la Lunar Gateway, un proyecto liderado por la NASA, y está estudiando la posibilidad de reasignar su módulo habitable para su uso en la superficie lunar. En declaraciones realizadas durante una rueda de prensa tras una reunión del Consejo de la ESA celebrada el 17 de diciembre, el director de Misiones Tripuladas de la ESA […]\r\nLa entrada «La ESA cancela un módulo del Gateway y estudia el uso de otro en la superficie lunar» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-18T06:00:27Z",
    "eu": true
-  },
-  {
-   "id": 41482,
-   "title": "SpaceX coloca el primer propulsor del Starship en la plataforma de lanzamiento de Florida antes de las pruebas",
-   "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
-   "site": "Spaceflight Now",
-   "summary": "SpaceX trasladó el jueves por la mañana el primer propulsor de la Starship construido para un lanzamiento en Florida al Complejo de Lanzamiento 39A del Centro Espacial Kennedy, lo que supone la primera vez que un propulsor de la Starship llega a una plataforma de lanzamiento fuera de Texas.",
-   "publishedAt": "2026-12-18T02:17:01Z",
-   "eu": false
   }
  ]
 }
