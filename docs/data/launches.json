@@ -1,11 +1,11 @@
 {
- "updatedAt": 1797935981533,
+ "updatedAt": 1797961245430,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
-   "date": "2026-12-23T00:36:00Z",
-   "status": "Go",
+   "date": "2026-12-31T00:00:00Z",
+   "status": "TBD",
    "vehicle": "Ariane 62",
    "provider": "Arianespace",
    "providerCountry": "FRA",
@@ -17,7 +17,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-23T00:36:00Z",
+   "windowEnd": "2026-12-31T00:00:00Z",
    "timeline": [
     {
      "t": "-PT7S",
@@ -127,8 +127,8 @@
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
-   "date": "2026-12-26T09:44:25Z",
-   "status": "TBC",
+   "date": "2026-12-31T00:00:00Z",
+   "status": "TBD",
    "vehicle": "Vega-C",
    "provider": "Avio S.p.A",
    "providerCountry": "ITA",
@@ -140,7 +140,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-26T09:44:25Z",
+   "windowEnd": "2026-12-31T00:00:00Z",
    "timeline": [],
    "rocket": {
     "family": "Vega",

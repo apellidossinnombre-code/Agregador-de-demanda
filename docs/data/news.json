@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797935981749,
+ "updatedAt": 1797961246757,
  "news": [
+  {
+   "id": 41537,
+   "title": "El Congreso ya no respalda el Sistema de Lanzamiento Espacial",
+   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
+   "site": "Arstechnica",
+   "summary": "Porque soy lo suficientemente alto, soy lo suficientemente naranja, pero, maldita sea, a los senadores ya no les caigo bien.",
+   "publishedAt": "2026-12-22T15:22:25Z",
+   "eu": false
+  },
   {
    "id": 41530,
    "title": "Despega el vuelo 16 de Starship; el propulsor regresa y es recuperado",
@@ -150,36 +160,6 @@
    "summary": "Dakota Labine, ThinkOrbital Incorporated. ThinkOrbital propone continuar con el desarrollo de la viabilidad de ThinkPlatform, un concepto de «dique seco espacial» (Space DryDock) destinado a la construcción de naves espaciales de gran tamaño e infraestructura orbital en el espacio. El estudio de la Fase I reveló que la construcción mediante soldadura en el espacio no siempre es superior a la fabricación terrestre, pero resulta muy atractiva cuando el volumen de la misión supera las limitaciones prácticas de los vehículos de lanzamiento. En el caso de misiones de gran volumen, la soldadura […]",
    "publishedAt": "2026-12-18T15:20:37Z",
    "eu": false
-  },
-  {
-   "id": 41487,
-   "title": "Informe sobre cohetes: Los planes de reutilización en Europa siguen sin cuajar. ¿Podemos solucionar la crisis de los lanzamientos?",
-   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
-   "site": "Arstechnica",
-   "summary": "«¿Podría haber algún lugar donde se pudiera hacer eso sin poner en peligro a la población?»",
-   "publishedAt": "2026-12-18T12:00:01Z",
-   "eu": true
-  },
-  {
-   "id": 41486,
-   "title": "Novedades sobre el Perseverance: El grafitero marciano",
-   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
-   "site": "NASA",
-   "summary": "Escrito por Alex Jones, estudiante de doctorado del Imperial College de Londres, 18 de diciembre de 2026. Desde su aterrizaje en 2021, el Perseverance ha utilizado su fiable herramienta de abrasión para dejar al descubierto superficies rocosas frescas que los científicos puedan analizar, y su broca para recoger muestras de núcleo rocoso con vistas a un posible retorno a la Tierra en el futuro.  Las rocas del interior del cráter […]",
-   "publishedAt": "2026-12-18T06:12:30Z",
-   "eu": true
-  },
-  {
-   "id": 41485,
-   "title": "La ESA cancela un módulo «Gateway» y estudia la posibilidad de que otro desempeñe una función en la superficie lunar",
-   "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea ha formalizado el contrato para el desarrollo de su módulo de reabastecimiento de combustible para la Lunar Gateway, un proyecto liderado por la NASA, y está estudiando la posibilidad de reasignar su módulo habitable para su uso en la superficie lunar. En declaraciones realizadas durante una rueda de prensa tras una reunión del Consejo de la ESA celebrada el 17 de diciembre, el director de Misiones Tripuladas de la ESA […]\r\nLa entrada «La ESA cancela un módulo del Gateway y estudia el uso de otro en la superficie lunar» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-18T06:00:27Z",
-   "eu": true
   }
  ]
 }
