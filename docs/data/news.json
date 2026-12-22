@@ -1,6 +1,16 @@
 {
- "updatedAt": 1797892017285,
+ "updatedAt": 1797910069160,
  "news": [
+  {
+   "id": 41530,
+   "title": "Despega el vuelo 16 de Starship; el propulsor regresa y es recuperado",
+   "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+   "image": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
+   "site": "SpacePolicyOnline.com",
+   "summary": "El decimosexto vuelo de la Starship de SpaceX despegó hoy casi a la hora prevista desde Starbase, Texas, para una misión prevista de 22 horas en órbita alrededor de la Tierra. El vuelo 16 es la tercera Starship en […]",
+   "publishedAt": "2026-12-21T22:43:02Z",
+   "eu": false
+  },
   {
    "id": 41529,
    "title": "La NASA adjudica contratos para ampliar el desarrollo de la base lunar",
@@ -180,16 +190,6 @@
    "summary": "SpaceX trasladó el jueves por la mañana el primer propulsor de la Starship construido para un lanzamiento en Florida al Complejo de Lanzamiento 39A del Centro Espacial Kennedy, lo que supone la primera vez que un propulsor de la Starship llega a una plataforma de lanzamiento fuera de Texas.",
    "publishedAt": "2026-12-18T02:17:01Z",
    "eu": false
-  },
-  {
-   "id": 41480,
-   "title": "Retransmisión en directo: el cohete europeo Ariane 6 lanzará un satélite meteorológico de órbita polar",
-   "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "Esta misión es la segunda de la primera pareja de satélites Metop de segunda generación. El despegue desde Kourou, en la Guayana Francesa, está previsto para las 21:36 hora de Kourou (19:36 EST / 00:36 UTC).",
-   "publishedAt": "2026-12-17T22:42:01Z",
-   "eu": true
   }
  ]
 }
