@@ -1,6 +1,36 @@
 {
- "updatedAt": 1797978447600,
+ "updatedAt": 1797994010217,
  "news": [
+  {
+   "id": 41547,
+   "title": "«Doble captura»: un hito histórico para el revolucionario lanzador Starship de SpaceX",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
+   "site": "Spaceflight Now",
+   "summary": "SpaceX recuperó la etapa superior de su Starship el martes por la tarde, al término de un vuelo orbital que duró todo el día y poco más de 22 horas después de haber recuperado el propulsor Super Heavy que le ayudó a elevarse unas 171 millas (275 kilómetros) por encima de la superficie terrestre, lo que supone la primera vez que la empresa ha recuperado ambas partes del enorme cohete durante una misma misión. ",
+   "publishedAt": "2026-12-22T23:26:38Z",
+   "eu": true
+  },
+  {
+   "id": 41544,
+   "title": "Avance de lanzamientos: el Falcon 9, el Soyuz y el Electron se lanzarán durante la penúltima semana de 2026, con el Starship como protagonista",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X.jpeg",
+   "site": "NASASpaceflight",
+   "summary": "En la penúltima semana de 2026, las empresas de lanzamiento tienen previsto realizar lanzamientos desde diversas bases en…\nLa entrada «Avance de lanzamientos: Falcon 9, Soyuz y Electron se lanzarán durante la penúltima semana de 2026, con Starship como protagonista» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-22T22:59:33Z",
+   "eu": false
+  },
+  {
+   "id": 41543,
+   "title": "La NASA fija la fecha para la presentación del «Short Stack» de Artemis III y la cobertura de las pruebas de llenado de combustible",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+   "site": "NASA",
+   "summary": "La NASA se prepara para dar un nuevo paso hacia la misión Artemis III, mientras su cohete SLS (Sistema de Lanzamiento Espacial) se traslada a la plataforma de lanzamiento 39B para someterse a una prueba de llenado de combustible en el Centro Espacial Kennedy de la agencia, en Florida. La agencia tiene previsto comenzar, no antes de las 6:00 h EST del lunes 28 de diciembre, la prueba de varias horas de duración, de aproximadamente 4 millas […]",
+   "publishedAt": "2026-12-22T22:28:49Z",
+   "eu": false
+  },
   {
    "id": 41541,
    "title": "La nave espacial demuestra su total reutilización en el vuelo 16",
@@ -149,36 +179,6 @@
    "site": "NASA",
    "summary": "Los instrumentos científicos para la misión «Dragonfly» de la NASA siguen llegando al Laboratorio de Física Aplicada de la Universidad Johns Hopkins (APL), donde se está montando el helicóptero espacial para su viaje a Titán, la luna de Saturno cubierta de neblina. El último instrumento, el espectrómetro de rayos gamma y neutrones de Dragonfly (DraGNS), se integró en la nave espacial a finales de noviembre. El lanzamiento de Dragonfly está previsto para julio […]",
    "publishedAt": "2026-12-18T16:56:28Z",
-   "eu": false
-  },
-  {
-   "id": 41495,
-   "title": "LEAP: Exploración con patas a través de la pluma",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png",
-   "site": "NASA",
-   "summary": "Justin Yim, Universidad de Illinois, Urbana-Champaign. Este proyecto tiene como objetivo perfeccionar el concepto de pequeños robots que saltan y ruedan para explorar la superficie de cuerpos celestes pequeños, como Encélado, la luna helada de Saturno. En la fase I de este trabajo, identificamos los objetivos científicos para el estudio de los chorros de Encélado y los instrumentos candidatos para llevarlo a cabo; estudiamos la viabilidad de diseñar […]",
-   "publishedAt": "2026-12-18T15:22:51Z",
-   "eu": true
-  },
-  {
-   "id": 41496,
-   "title": "Un enfoque revolucionario para los viajes espaciales interplanetarios: un conjunto de pruebas fisiológicas multiuso para el estudio del letargo en animales con vistas a la salud espacial de los seres humanos [STASH]",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png",
-   "site": "NASA",
-   "summary": "Ryan Sprenger, Fauna Bio Inc. El objetivo general de este programa es aplicar la hibernación en los viajes espaciales y, al mismo tiempo, mejorar las capacidades de registro fisiológico en tiempo real en el espacio. La necesidad de realizar registros fisiológicos de organismos completos para el desarrollo de contramedidas sigue siendo necesaria a pesar de los avances en las técnicas celulares y tisulares, ya que estas no reproducen la verdadera fisiología del sistema, en la que se produce una comunicación compleja entre múltiples órganos. […]",
-   "publishedAt": "2026-12-18T15:22:33Z",
-   "eu": true
-  },
-  {
-   "id": 41499,
-   "title": "ThinkPlatform: una arquitectura de megaestructura orbital autónoma para la construcción, la reutilización y la logística más allá de las limitaciones de los vehículos de lanzamiento",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png",
-   "site": "NASA",
-   "summary": "Dakota Labine, ThinkOrbital Incorporated. ThinkOrbital propone continuar con el desarrollo de la viabilidad de ThinkPlatform, un concepto de «dique seco espacial» (Space DryDock) destinado a la construcción de naves espaciales de gran tamaño e infraestructura orbital en el espacio. El estudio de la Fase I reveló que la construcción mediante soldadura en el espacio no siempre es superior a la fabricación terrestre, pero resulta muy atractiva cuando el volumen de la misión supera las limitaciones prácticas de los vehículos de lanzamiento. En el caso de misiones de gran volumen, la soldadura […]",
-   "publishedAt": "2026-12-18T15:20:37Z",
    "eu": false
   }
  ]
