@@ -1,11 +1,11 @@
 {
- "updatedAt": 1798017192862,
+ "updatedAt": 1798043904566,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "name": "Vega-C | IRIDE 1",
-   "date": "2026-12-31T00:00:00Z",
-   "status": "TBD",
+   "date": "2026-12-28T09:44:25Z",
+   "status": "Go",
    "vehicle": "Vega-C",
    "provider": "Avio S.p.A",
    "providerCountry": "ITA",
@@ -17,7 +17,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcastLive": false,
    "boosters": [],
-   "windowEnd": "2026-12-31T00:00:00Z",
+   "windowEnd": "2026-12-28T09:44:25Z",
    "timeline": [],
    "rocket": {
     "family": "Vega",
@@ -32,7 +32,12 @@
    },
    "lat": 5.236,
    "lon": -52.775,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+     "title": "IRIDE satellite launch on Vega-C (Official broadcast)"
+    }
+   ],
    "links": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
    "vehEU": true,

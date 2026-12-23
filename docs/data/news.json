@@ -1,6 +1,26 @@
 {
- "updatedAt": 1798017194845,
+ "updatedAt": 1798043905794,
  "news": [
+  {
+   "id": 41552,
+   "title": "El rover «Curiosity» de la NASA se convierte en la misión en la superficie marciana más longeva",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
+   "site": "NASA",
+   "summary": "El miércoles, el rover Curiosity de la NASA batió el récord de la misión más longeva en la superficie marciana y se hizo un selfi para celebrar este hito. Desde que aterrizó en el cráter Gale en 2012, el rover ha estado en funcionamiento durante 5.112 días marcianos, o «sols» (un día marciano dura 24 horas y 39 minutos), lo que supone uno más […]",
+   "publishedAt": "2026-12-23T16:02:41Z",
+   "eu": true
+  },
+  {
+   "id": 41550,
+   "title": "El éxito de Starship en Texas esta semana supone también una victoria para la NASA",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg",
+   "site": "Arstechnica",
+   "summary": "Puede que el «Starship» sea un módulo de aterrizaje lunar absurdo, pero la NASA necesita que tenga éxito.",
+   "publishedAt": "2026-12-23T15:34:47Z",
+   "eu": false
+  },
   {
    "id": 41549,
    "title": "PLD Space completa las pruebas clave del motor y de la etapa integrada del MIURA 5",
