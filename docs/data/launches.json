@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798098966203,
+ "updatedAt": 1798126369505,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -707,6 +707,54 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Falcon_9_Block_5",
     "https://en.wikipedia.org/wiki/Haven-1"
+   ]
+  },
+  {
+   "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
+   "name": "Vega-C | PLATiNO 2",
+   "date": "2027-11-30T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Vega-C",
+   "provider": "Avio S.p.A",
+   "providerCountry": "ITA",
+   "payload": "PLATiNO-2",
+   "missionType": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "PLATiNO-2 es un satélite de observación de la Tierra desarrollado para la Agencia Espacial Italiana (ASI), que utiliza la plataforma de minisatélites PLATiNO —un sistema de satélites pequeños versátil y modular— para dar soporte a diversas misiones espaciales de observación de la Tierra, telecomunicaciones e investigación científica. La plataforma ofrece una solución escalable y rentable para la integración de cargas útiles que se adapta a diversos requisitos de misión y configuraciones orbitales, centrándose en el alto rendimiento, la flexibilidad y la fiabilidad, tanto para aplicaciones gubernamentales como comerciales.\r\n\r\nLa misión PLATiNO-2 lleva una carga útil de infrarrojo térmico (TIR), lo que pone de manifiesto la polivalencia de PLATiNO. Desarrollado por Leonardo y SITAEL, el PLATiNO-2 TIR captará imágenes que se utilizarán para prestar valiosos servicios de control y protección del territorio, como la vigilancia de las aguas, los glaciares, los contaminantes, el estado de los cultivos y la vegetación, y el consumo energético en zonas urbanas. El PLATiNO-2 también está equipado con el HT 100, con blindaje magnético, una versión mejorada del propulsor eléctrico de SITAEL, lo que convierte a PLATiNO-2 en una de las primeras misiones del mundo en observar la Tierra en el infrarrojo térmico desde una órbita muy baja —menos de 400 km— y, por lo tanto, mejora significativamente la resolución de las imágenes captadas.\r\n\r\nEl satélite también lleva a bordo el instrumento «Multi-Angle Imager for Aerosols» (MAIA) de la NASA, que estudiará cómo los diferentes tipos de contaminación atmosférica por partículas afectan a nuestra salud.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-11-30T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Vega",
+    "length": 34.8,
+    "diameter": 3,
+    "reusable": false,
+    "leo": 3300,
+    "stages": "4",
+    "total": 8,
+    "ok": 7,
+    "fail": 1
+   },
+   "lat": 5.236,
+   "lon": -52.775,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador Avio S.p.A",
+    "carga: Italian Space Agency"
+   ],
+   "resumen": "Vega-C, de Avio S.p.A, lleva PLATiNO-2 a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana. PLATiNO-2 es un satélite de observación de la Tierra desarrollado para la Agencia Espacial Italiana (ASI), que utiliza la plataforma de minisatélites PLATiNO —un sistema de satélites pequeños versátil y modular— para dar soporte a diversas misiones espaciales de observación de la Tierra, telecomunicaciones e investigación científica.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+    "https://es.wikipedia.org/wiki/Plat%C3%AC"
    ]
   }
  ]
