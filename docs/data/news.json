@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798126369649,
+ "updatedAt": 1798145338289,
  "news": [
   {
    "id": 41560,
@@ -199,16 +199,6 @@
    "site": "NASASpaceflight",
    "summary": "Tras la histórica captura de la nave 42 en el vuelo 15, SpaceX se prepara para lanzar…\nLa entrada «El vuelo 16 de Starship, listo para su lanzamiento con un doble intento de captura en Starbase» apareció primero en NASASpaceFlight.com.",
    "publishedAt": "2026-12-20T04:17:49Z",
-   "eu": false
-  },
-  {
-   "id": 41513,
-   "title": "El vuelo 16 de la nave espacial se traslada a la plataforma 2, mientras que el propulsor 24 completa su primera prueba de llenado de combustible en la 39A",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
-   "site": "NASASpaceflight",
-   "summary": "SpaceX cuenta con dos propulsores Super Heavy colocados en sus soportes de lanzamiento en dos costas, como el propulsor…\nLa entrada «El vuelo 16 de Starship se traslada a la plataforma 2 mientras el propulsor 24 completa su primera prueba de repostaje en la 39A» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-19T06:01:22Z",
    "eu": false
   }
  ]
