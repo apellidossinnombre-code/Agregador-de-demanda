@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798076885493,
+ "updatedAt": 1798098967835,
  "news": [
+  {
+   "id": 41560,
+   "title": "El ministro francés de Espacio, sorprendido por la destitución repentina del director general de MaiaSpace",
+   "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
+   "site": "European Spaceflight",
+   "summary": "El ministro francés de Espacio, Philippe Baptiste, ha expresado su sorpresa ante la repentina destitución de Yohann Leroy, director general de MaiaSpace, por parte de ArianeGroup, y ha advertido del riesgo de sobrecargar al fabricante de cohetes con procesos corporativos excesivamente complejos. En una intervención en francés el 18 de diciembre en BFM Business, Baptiste subrayó que la capacidad de la filial de ArianeGroup para operar con la agilidad de una startup era fundamental […]\nLa entrada «El ministro francés de Espacio, sorprendido por la destitución repentina del director general de MaiaSpace» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-24T06:00:24Z",
+   "eu": true
+  },
   {
    "id": 41556,
    "title": "La humanidad cuenta ya con su primer cohete totalmente recuperable",
