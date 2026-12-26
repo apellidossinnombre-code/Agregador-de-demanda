@@ -344,5 +344,25 @@
    "https://en.wikipedia.org/wiki/CO2M-C_(Sentinel-7C)"
   ],
   "at": 1798291642816
+ },
+ "64730687-6dc3-412e-b3e3-1c7d2729c2c6": {
+  "key": "6f8da6bdef36",
+  "text": "Vega-C, de Avio S.p.A, lleva CRISTAL-A a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana.",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+   "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
+  ],
+  "at": 1798308997188
+ },
+ "86d2e053-fb3d-4884-8f47-62527e104d4c": {
+  "key": "89e9d2cfca5b",
+  "text": "Ariane 6, de Arianespace, lleva NEXUS-1 a Geostationary Orbit desde Guiana Space Centre, French Guiana. El vehículo espacial robótico NEXUS-1 de Katalyst Space Technologies se acoplará a otros satélites para instalar equipos, reposicionar naves espaciales y prolongar la vida útil de las misiones, ofreciendo así una alternativa más rápida y económica a la sustitución de satélites.",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://es.wikipedia.org/wiki/Ariane_6",
+   "https://es.wikipedia.org/wiki/Nexus_6P"
+  ],
+  "at": 1798308997997
  }
 }

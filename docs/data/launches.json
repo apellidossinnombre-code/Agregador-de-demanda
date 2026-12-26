@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798291642817,
+ "updatedAt": 1798308997997,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -803,6 +803,101 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
     "https://en.wikipedia.org/wiki/CO2M-C_(Sentinel-7C)"
+   ]
+  },
+  {
+   "id": "64730687-6dc3-412e-b3e3-1c7d2729c2c6",
+   "name": "Vega-C | CRISTAL-A",
+   "date": "2027-12-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Vega-C",
+   "provider": "Avio S.p.A",
+   "providerCountry": "ITA",
+   "payload": "CRISTAL-A",
+   "missionType": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "El primero de los dos satélites del programa Copernicus «CRISTAL» (Copernicus Polar Ice and Snow Topography Altimeter), equipados con un altímetro de radar de doble frecuencia y un radiómetro de microondas para medir y supervisar los cambios en el espesor del hielo marino, la profundidad de la capa de nieve que lo recubre y la elevación de la capa de hielo.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Vega",
+    "length": 34.8,
+    "diameter": 3,
+    "reusable": false,
+    "leo": 3300,
+    "stages": "4",
+    "total": 8,
+    "ok": 7,
+    "fail": 1
+   },
+   "lat": 5.236,
+   "lon": -52.775,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador Avio S.p.A",
+    "carga: European Space Agency"
+   ],
+   "resumen": "Vega-C, de Avio S.p.A, lleva CRISTAL-A a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+    "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
+   ]
+  },
+  {
+   "id": "86d2e053-fb3d-4884-8f47-62527e104d4c",
+   "name": "Ariane 6 | NEXUS-1",
+   "date": "2027-12-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Ariane 6",
+   "provider": "Arianespace",
+   "providerCountry": "FRA",
+   "payload": "NEXUS-1",
+   "missionType": "Mission Extension",
+   "orbit": "Geostationary Orbit",
+   "description": "El vehículo espacial robótico NEXUS-1 de Katalyst Space Technologies se acoplará a otros satélites para instalar equipos, reposicionar naves espaciales y prolongar la vida útil de las misiones, ofreciendo así una alternativa más rápida y económica a la sustitución de satélites.\n\nEl NEXUS-1 comenzará a prestar estos servicios en el marco de misiones gubernamentales iniciales antes de dar soporte a operadores comerciales. Las operaciones iniciales incluyen la instalación de un sensor en un satélite de la Fuerza Espacial para detectar e identificar naves espaciales cercanas, así como la realización de operaciones adicionales de encuentro y proximidad para contribuir al conocimiento del dominio espacial.\n\nTras estas misiones, el NEXUS-1 pasará a realizar operaciones de mantenimiento comercial para operadores de satélites de comunicaciones que deseen mantener y actualizar las naves espaciales que ya se encuentran en órbita.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Ariane",
+    "length": 63,
+    "diameter": 5.4,
+    "reusable": false,
+    "leo": 21650,
+    "stages": "2",
+    "total": 0,
+    "ok": 0,
+    "fail": 0
+   },
+   "lat": 5.256319,
+   "lon": -52.786838,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+   "vehEU": true,
+   "payEU": false,
+   "euReason": [
+    "lanzador: operador Arianespace"
+   ],
+   "resumen": "Ariane 6, de Arianespace, lleva NEXUS-1 a Geostationary Orbit desde Guiana Space Centre, French Guiana. El vehículo espacial robótico NEXUS-1 de Katalyst Space Technologies se acoplará a otros satélites para instalar equipos, reposicionar naves espaciales y prolongar la vida útil de las misiones, ofreciendo así una alternativa más rápida y económica a la sustitución de satélites.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Ariane_6",
+    "https://es.wikipedia.org/wiki/Nexus_6P"
    ]
   }
  ]

@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798291643062,
+ "updatedAt": 1798308998975,
  "news": [
+  {
+   "id": 41566,
+   "title": "Retransmisión en directo: el Falcon 9 lanzará 27 satélites Starlink desde la costa oeste tras varios retrasos",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+   "site": "Spaceflight Now",
+   "summary": "Tras una cancelación provocada por una aeronave que volaba fuera de ruta y una pausa por las fiestas, SpaceX espera lanzar este sábado un cohete Falcon 9 desde la Base de la Fuerza Espacial de Vandenberg para añadir otros 27 satélites a la constelación Starlink de la empresa. El despegue está previsto para las 12:07 p. m. PST (3:07 p. m. EST / 20:07 UTC).\n\n ",
+   "publishedAt": "2026-12-26T16:07:23Z",
+   "eu": false
+  },
   {
    "id": 41560,
    "title": "El ministro francés de Espacio, sorprendido por la destitución repentina del director general de MaiaSpace",
@@ -180,16 +190,6 @@
    "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC).",
    "publishedAt": "2026-12-20T23:40:59Z",
    "eu": true
-  },
-  {
-   "id": 41516,
-   "title": "Cobertura en directo: SpaceX intenta la recuperación completa del cohete con el vuelo 16 de Starship",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "La misión seguirá un plan similar al del vuelo 15 de Starship, realizado en noviembre, y está previsto que la recuperación de la etapa superior de la nave tenga lugar 22,5 horas después del despegue. El lanzamiento está programado para el 20 de diciembre, durante una ventana de lanzamiento que comenzará a las 15:00 h CST (16:00 h EST / 21:00 UTC).",
-   "publishedAt": "2026-12-20T14:24:25Z",
-   "eu": false
   }
  ]
 }
