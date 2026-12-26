@@ -334,5 +334,15 @@
    "https://es.wikipedia.org/wiki/Plat%C3%AC"
   ],
   "at": 1798126369504
+ },
+ "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee": {
+  "key": "44deeee9dee3",
+  "text": "Vega-C, de Avio S.p.A, lleva Sentinel CO2M-A a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana.",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+   "https://en.wikipedia.org/wiki/CO2M-C_(Sentinel-7C)"
+  ],
+  "at": 1798291642816
  }
 }

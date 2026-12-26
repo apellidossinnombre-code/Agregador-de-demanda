@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798265682189,
+ "updatedAt": 1798291642817,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -755,6 +755,54 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
     "https://es.wikipedia.org/wiki/Plat%C3%AC"
+   ]
+  },
+  {
+   "id": "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee",
+   "name": "Vega-C | Sentinel CO2M-A",
+   "date": "2027-11-30T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Vega-C",
+   "provider": "Avio S.p.A",
+   "providerCountry": "ITA",
+   "payload": "Sentinel CO2M-A",
+   "missionType": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "El Sentinel CO2M-A cuenta con un espectrómetro de infrarrojo cercano y de infrarrojo de onda corta para medir el dióxido de carbono atmosférico generado por la actividad humana, lo que proporciona a la UE una fuente de información única e independiente para evaluar la eficacia de las medidas políticas y hacer un seguimiento de su impacto de cara a la descarbonización de Europa y al cumplimiento de los objetivos nacionales de reducción de emisiones.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-11-30T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Vega",
+    "length": 34.8,
+    "diameter": 3,
+    "reusable": false,
+    "leo": 3300,
+    "stages": "4",
+    "total": 8,
+    "ok": 7,
+    "fail": 1
+   },
+   "lat": 5.236,
+   "lon": -52.775,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador Avio S.p.A",
+    "carga: coincidencia de texto (heurística)"
+   ],
+   "resumen": "Vega-C, de Avio S.p.A, lleva Sentinel CO2M-A a Sun-Synchronous Orbit desde Guiana Space Centre, French Guiana.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
+    "https://en.wikipedia.org/wiki/CO2M-C_(Sentinel-7C)"
    ]
   }
  ]
