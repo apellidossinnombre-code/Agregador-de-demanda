@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798357184558,
+ "updatedAt": 1798382889750,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -902,6 +902,54 @@
     "https://thespacedevs.com/llapi",
     "https://es.wikipedia.org/wiki/Ariane_6",
     "https://es.wikipedia.org/wiki/Nexus_6P"
+   ]
+  },
+  {
+   "id": "b40ee62a-db10-4eb0-bb00-2cfbf6d2a3eb",
+   "name": "Maia | Demo Flight",
+   "date": "2027-12-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Maia",
+   "provider": "MaiaSpace",
+   "providerCountry": "FRA",
+   "payload": "Demo Flight",
+   "missionType": "Test Flight",
+   "orbit": "Low Earth Orbit",
+   "description": "Primer lanzamiento del vehículo de lanzamiento «Maia» de MaiaSpace",
+   "pad": "Soyuz Launch Complex",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "",
+    "length": 50,
+    "diameter": 3.5,
+    "reusable": true,
+    "leo": 1500,
+    "stages": "2 a 3",
+    "total": 0,
+    "ok": 0,
+    "fail": 0
+   },
+   "lat": 5.3019,
+   "lon": -52.8346,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/maia_rocket_in__image_20251205133047.jpeg",
+   "vehEU": true,
+   "payEU": true,
+   "euReason": [
+    "lanzador: operador MaiaSpace",
+    "carga: MaiaSpace"
+   ],
+   "resumen": "Maia, de MaiaSpace, lleva Demo Flight a Low Earth Orbit desde Guiana Space Centre, French Guiana. Primer lanzamiento del vehículo de lanzamiento «Maia» de MaiaSpace La misión Crew Dragon Demo-1, conocida oficialmente como SpaceX Demo-1, SpaceX DM-1 y Crew Demo-1, fue la primera prueba orbital de la nave espacial Dragon 2.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://en.wikipedia.org/wiki/Maia",
+    "https://es.wikipedia.org/wiki/Crew_Dragon_Demo-1"
    ]
   }
  ]
