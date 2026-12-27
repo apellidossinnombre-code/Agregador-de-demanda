@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798334854033,
+ "updatedAt": 1798357185739,
  "news": [
+  {
+   "id": 41567,
+   "title": "APOD: 27 de diciembre de 2026: Lluvia de meteoros de las Gemínidas sobre la cascada de Mangyu",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+   "site": "NASA",
+   "summary": "APOD Ciencia APOD APOD: 27 de diciembre de 2026:… APOD de hoy Archivo Envíos Buscar en APOD Calendario RSS Educación Acerca de Debatir   APOD: Imagen Astronómica del Día ¡Descubre el cosmos! Cada día se presenta una imagen o fotografía diferente de nuestro fascinante universo, acompañada de una breve explicación redactada por un astrónomo profesional. Original: Meteoros de las Gemínidas sobre […]",
+   "publishedAt": "2026-12-27T05:05:00Z",
+   "eu": true
+  },
   {
    "id": 41566,
    "title": "Retransmisión en directo: el Falcon 9 lanzará 27 satélites Starlink desde la costa oeste tras varios retrasos",
@@ -132,6 +142,16 @@
    "eu": false
   },
   {
+   "id": 41568,
+   "title": "ArianeGroup amplía sus instalaciones de Toulouse para satisfacer la creciente demanda europea de lanzamientos",
+   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Expands-Toulouse-Facility-to-Meet-Growing-European-Launch-Demand.webp",
+   "site": "European Spaceflight",
+   "summary": "ArianeGroup está ampliando en un 60 % su capacidad de producción de perclorato de amonio —un componente clave del propulsante sólido para cohetes— en sus instalaciones de Toulouse. Un portavoz de la empresa afirmó que el aumento previsto en la cadencia de lanzamientos de los cohetes europeos Ariane 6 y Vega C fue uno de los principales motivos que impulsaron esta ampliación. En […]\nLa entrada «ArianeGroup amplía sus instalaciones de Toulouse para satisfacer la creciente demanda de lanzamientos en Europa» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-22T06:00:46Z",
+   "eu": true
+  },
+  {
    "id": 41530,
    "title": "Despega el vuelo 16 de Starship; el propulsor regresa y es recuperado",
    "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
@@ -179,16 +199,6 @@
    "site": "European Spaceflight",
    "summary": "La Agencia Espacial Europea se está preparando para publicar una convocatoria, previsiblemente en febrero de 2027, con el fin de adjudicar tres contratos para la realización de estudios de diseño preliminares de una cápsula tripulada europea. Durante la Reunión Ministerial Intermedia de la ESA celebrada en Roma el 15 de diciembre, los Estados miembros acordaron reasignar 100 millones de euros de fondos previamente comprometidos para financiar estudios preparatorios y tecnología […]\nLa entrada «La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-21T06:00:03Z",
-   "eu": true
-  },
-  {
-   "id": 41518,
-   "title": "Cobertura en directo: Arianespace lanzará el Metop-SGB1 tras un problema en los sistemas de tierra",
-   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-   "site": "Spaceflight Now",
-   "summary": "El satélite es el segundo de un par de naves espaciales en órbita polar destinadas a supervisar los efectos meteorológicos y climáticos. El despegue desde el puerto espacial europeo de la Guayana Francesa está previsto para las 21:36 hora local (19:36 EST / 00:36 UTC).",
-   "publishedAt": "2026-12-20T23:40:59Z",
    "eu": true
   }
  ]
