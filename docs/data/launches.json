@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798382889750,
+ "updatedAt": 1798398789671,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -18,7 +18,64 @@
    "webcastLive": false,
    "boosters": [],
    "windowEnd": "2026-12-28T09:44:25Z",
-   "timeline": [],
+   "timeline": [
+    {
+     "t": "P0D",
+     "d": "Primer movimiento ascendente del cohete"
+    },
+    {
+     "t": "PT2M24S",
+     "d": "Separación de la segunda etapa de la primera"
+    },
+    {
+     "t": "PT4M29S",
+     "d": "Separación de la tercera etapa de la segunda"
+    },
+    {
+     "t": "PT4M41S",
+     "d": "Separación de la carena de carga útil"
+    },
+    {
+     "t": "PT7M12S",
+     "d": "Separación de la etapa de impulso de la etapa anterior"
+    },
+    {
+     "t": "PT35M6S",
+     "d": "Puesta en marcha del motor de la fase de impulso"
+    },
+    {
+     "t": "PT1H6M10S",
+     "d": "Puesta en marcha del motor de la fase de impulso"
+    },
+    {
+     "t": "PT1H9M27S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H12M54S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H14M3S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H41M10S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H42M57S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT1H47M25S",
+     "d": "Lanzamiento final de la carga útil desde el cohete"
+    },
+    {
+     "t": "PT2H43M46S",
+     "d": "Puesta en marcha del motor de la fase de impulso"
+    }
+   ],
    "rocket": {
     "family": "Vega",
     "length": 34.8,
@@ -42,7 +99,12 @@
      "title": "IRIDE satellite launch on Vega-C (Official broadcast)"
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "url": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
+     "title": ""
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
    "vehEU": true,
    "payEU": true,
