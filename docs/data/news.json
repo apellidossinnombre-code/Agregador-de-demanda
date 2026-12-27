@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798398789775,
+ "updatedAt": 1798411962024,
  "news": [
   {
    "id": 41567,
@@ -189,16 +189,6 @@
    "site": "NASA",
    "summary": "Durante 25 años, el orbitador «Mars Odyssey» de la NASA, lanzado en 2001, cartografió el hielo, la composición química y los elementos de la superficie del Planeta Rojo, proporcionando datos que los científicos siguen utilizando hoy en día para buscar posibles lugares de aterrizaje. La misión del Odyssey en Marte llegó a su fin el 7 de diciembre, cuando los depósitos de combustible de la nave indicaron que se estaba quedando casi sin […]",
    "publishedAt": "2026-12-21T16:36:57Z",
-   "eu": true
-  },
-  {
-   "id": 41520,
-   "title": "La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027",
-   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
-   "site": "European Spaceflight",
-   "summary": "La Agencia Espacial Europea se está preparando para publicar una convocatoria, previsiblemente en febrero de 2027, con el fin de adjudicar tres contratos para la realización de estudios de diseño preliminares de una cápsula tripulada europea. Durante la Reunión Ministerial Intermedia de la ESA celebrada en Roma el 15 de diciembre, los Estados miembros acordaron reasignar 100 millones de euros de fondos previamente comprometidos para financiar estudios preparatorios y tecnología […]\nLa entrada «La ESA lanzará una convocatoria para la cápsula tripulada europea ya en febrero de 2027» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-21T06:00:03Z",
    "eu": true
   }
  ]
