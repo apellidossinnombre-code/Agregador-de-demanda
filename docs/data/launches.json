@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798322656134,
+ "updatedAt": 1798334853898,
  "launches": [
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -33,6 +33,10 @@
    "lat": 5.236,
    "lon": -52.775,
    "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio"
+    },
     {
      "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
      "title": "IRIDE satellite launch on Vega-C (Official broadcast)"
@@ -640,8 +644,8 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 658,
-    "ok": 657,
+    "total": 659,
+    "ok": 658,
     "fail": 1
    },
    "lat": 28.56194122,
@@ -687,8 +691,8 @@
     "reusable": true,
     "leo": 22800,
     "stages": "2",
-    "total": 658,
-    "ok": 657,
+    "total": 659,
+    "ok": 658,
     "fail": 1
    },
    "lat": 28.56194122,
