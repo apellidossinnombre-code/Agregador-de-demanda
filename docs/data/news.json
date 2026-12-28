@@ -1,6 +1,26 @@
 {
- "updatedAt": 1798452703138,
+ "updatedAt": 1798490955584,
  "news": [
+  {
+   "id": 41579,
+   "title": "El Vega C de Avio pone en marcha una constelación de radares íntegramente italiana",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
+   "site": "NASASpaceflight",
+   "summary": "El fabricante italiano de cohetes Avio ha puesto en órbita seis satélites de fabricación italiana en su tercer lanzamiento del Vega…\nLa entrada «El Vega C de Avio lanza una constelación de radares íntegramente italiana» apareció primero en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-28T16:38:40Z",
+   "eu": true
+  },
+  {
+   "id": 41576,
+   "title": "Avio completa la tercera y última misión Vega C de 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Avio-Completes-Third-and-Final-Vega-C-Mission-of-2026.webp",
+   "site": "European Spaceflight",
+   "summary": "El fabricante italiano de cohetes Avio ha completado con éxito su tercera y última misión Vega C de 2026, con el lanzamiento de seis satélites de imágenes por radar para el programa de observación de la Tierra IRIDE del Gobierno italiano, dotado con 1.07 mil millones de euros. El lanzamiento tuvo lugar cinco días más tarde de lo previsto inicialmente, debido a retrasos en una misión del Ariane 6. El cohete Vega C despegó desde el […]\nLa entrada «Avio completa la tercera y última misión del Vega C de 2026» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-28T15:02:43Z",
+   "eu": true
+  },
   {
    "id": 41572,
    "title": "El «Short Stack» del SLS, listo para las pruebas del 39B de cara a la misión Artemis III",
@@ -170,16 +190,6 @@
    "summary": "El decimosexto vuelo de la Starship de SpaceX despegó hoy casi a la hora prevista desde Starbase, Texas, para una misión prevista de 22 horas en órbita alrededor de la Tierra. El vuelo 16 es la tercera Starship en […]",
    "publishedAt": "2026-12-21T22:43:02Z",
    "eu": false
-  },
-  {
-   "id": 41529,
-   "title": "La NASA adjudica contratos para ampliar el desarrollo de la base lunar",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-   "site": "NASA",
-   "summary": "La NASA ha adjudicado a Voyager Technologies un contrato para llevar la carga útil LID-1 (Lunar Infrastructure Demonstration-1) de la NASA, desarrollada por Northrop Grumman, a la región del Polo Sur lunar, como parte de la primera fase del desarrollo de la base lunar. El contrato, que incluye dos opciones, tiene un valor aproximado de 160 millones de dólares para la integración, las pruebas y el envío del LID-1 a la superficie lunar […]",
-   "publishedAt": "2026-12-21T22:06:50Z",
-   "eu": true
   }
  ]
 }
