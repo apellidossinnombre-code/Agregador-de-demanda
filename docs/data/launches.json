@@ -1,125 +1,6 @@
 {
- "updatedAt": 1798424898492,
+ "updatedAt": 1798452701900,
  "launches": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "name": "Vega-C | IRIDE 1",
-   "date": "2026-12-28T09:44:25Z",
-   "status": "Go",
-   "vehicle": "Vega-C",
-   "provider": "Avio S.p.A",
-   "providerCountry": "ITA",
-   "payload": "IRIDE 1",
-   "missionType": "Earth Science",
-   "orbit": "Low Earth Orbit",
-   "description": "Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2026-12-28T09:44:25Z",
-   "timeline": [
-    {
-     "t": "P0D",
-     "d": "Primer movimiento ascendente del cohete"
-    },
-    {
-     "t": "PT2M24S",
-     "d": "Separación de la segunda etapa de la primera"
-    },
-    {
-     "t": "PT4M29S",
-     "d": "Separación de la tercera etapa de la segunda"
-    },
-    {
-     "t": "PT4M41S",
-     "d": "Separación de la carena de carga útil"
-    },
-    {
-     "t": "PT7M12S",
-     "d": "Separación de la etapa de impulso de la etapa anterior"
-    },
-    {
-     "t": "PT35M6S",
-     "d": "Puesta en marcha del motor de la fase de impulso"
-    },
-    {
-     "t": "PT1H6M10S",
-     "d": "Puesta en marcha del motor de la fase de impulso"
-    },
-    {
-     "t": "PT1H9M27S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT1H12M54S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT1H14M3S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT1H41M10S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT1H42M57S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT1H47M25S",
-     "d": "Lanzamiento final de la carga útil desde el cohete"
-    },
-    {
-     "t": "PT2H43M46S",
-     "d": "Puesta en marcha del motor de la fase de impulso"
-    }
-   ],
-   "rocket": {
-    "family": "Vega",
-    "length": 34.8,
-    "diameter": 3,
-    "reusable": false,
-    "leo": 3300,
-    "stages": "4",
-    "total": 8,
-    "ok": 7,
-    "fail": 1
-   },
-   "lat": 5.236,
-   "lon": -52.775,
-   "webcasts": [
-    {
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
-     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio"
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-     "title": "IRIDE satellite launch on Vega-C (Official broadcast)"
-    }
-   ],
-   "links": [
-    {
-     "url": "https://api.avio.it/assets/54e645f3-aa14-4f3c-926f-3342f8627a93/LAUNCH-KIT-eng_web.pdf",
-     "title": ""
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
-   "vehEU": true,
-   "payEU": true,
-   "euReason": [
-    "lanzador: operador Avio S.p.A",
-    "carga: European Space Agency, Italian Space Agency"
-   ],
-   "resumen": "Vega-C, de Avio S.p.A, lleva IRIDE 1 a Low Earth Orbit desde Guiana Space Centre, French Guiana. Primer lanzamiento específico para la constelación de observación de la Tierra IRIDE de la Agencia Espacial Europea, con seis satélites Nimbus SAR a bordo. IRIDE es un programa italiano de satélites de observación de la Tierra desarrollado en el marco del Plan Nacional de Recuperación y Resiliencia (PNRR) y del Plan Nacional Complementario (NCP).",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi",
-    "https://es.wikipedia.org/wiki/Garci_Lasso_Ruiz_de_la_Vega",
-    "https://en.wikipedia.org/wiki/IRIDE"
-   ]
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "name": "Ariane 62 | Metop-SG B1",
@@ -455,7 +336,7 @@
     "reusable": false,
     "leo": 3300,
     "stages": "4",
-    "total": 8,
+    "total": 9,
     "ok": 7,
     "fail": 1
    },
@@ -644,7 +525,7 @@
     "reusable": false,
     "leo": 3300,
     "stages": "4",
-    "total": 8,
+    "total": 9,
     "ok": 7,
     "fail": 1
    },
@@ -800,7 +681,7 @@
     "reusable": false,
     "leo": 3300,
     "stages": "4",
-    "total": 8,
+    "total": 9,
     "ok": 7,
     "fail": 1
    },
@@ -848,7 +729,7 @@
     "reusable": false,
     "leo": 3300,
     "stages": "4",
-    "total": 8,
+    "total": 9,
     "ok": 7,
     "fail": 1
    },
@@ -896,7 +777,7 @@
     "reusable": false,
     "leo": 3300,
     "stages": "4",
-    "total": 8,
+    "total": 9,
     "ok": 7,
     "fail": 1
    },
@@ -1012,6 +893,53 @@
     "https://thespacedevs.com/llapi",
     "https://en.wikipedia.org/wiki/Maia",
     "https://es.wikipedia.org/wiki/Crew_Dragon_Demo-1"
+   ]
+  },
+  {
+   "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
+   "name": "Ariane 64 | Hellas Sat 5",
+   "date": "2027-12-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "Ariane 64",
+   "provider": "Arianespace",
+   "providerCountry": "FRA",
+   "payload": "Hellas Sat 5",
+   "missionType": "Communications",
+   "orbit": "Geostationary Transfer Orbit",
+   "description": "Satélite griego de comunicaciones geoestacionario",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "Ariane",
+    "length": 63,
+    "diameter": 5.4,
+    "reusable": false,
+    "leo": 21650,
+    "stages": "2",
+    "total": 2,
+    "ok": 2,
+    "fail": 0
+   },
+   "lat": 5.256319,
+   "lon": -52.786838,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
+   "vehEU": true,
+   "payEU": false,
+   "euReason": [
+    "lanzador: operador Arianespace"
+   ],
+   "resumen": "Ariane 64, de Arianespace, lleva Hellas Sat 5 a Geostationary Transfer Orbit desde Guiana Space Centre, French Guiana. Satélite griego de comunicaciones geoestacionario El Inmarsat S/Hellas Sat 3 es un satélite propiedad de Hellas Sat.",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://es.wikipedia.org/wiki/Ariane",
+    "https://en.wikipedia.org/wiki/Hellas_Sat_3"
    ]
   }
  ]

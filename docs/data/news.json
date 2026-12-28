@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798424899044,
+ "updatedAt": 1798452703138,
  "news": [
+  {
+   "id": 41572,
+   "title": "El «Short Stack» del SLS, listo para las pruebas del 39B de cara a la misión Artemis III",
+   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
+   "site": "NASASpaceflight",
+   "summary": "La NASA tiene previsto trasladar el cohete del Sistema de Lanzamiento Espacial (SLS) de la misión Artemis III hasta la plataforma de lanzamiento…\nLa entrada «El SLS Short Stack, listo para las pruebas en el 39B de cara a la misión Artemis III» se publicó por primera vez en NASASpaceFlight.com.",
+   "publishedAt": "2026-12-28T04:44:00Z",
+   "eu": false
+  },
   {
    "id": 41567,
    "title": "APOD: 27 de diciembre de 2026: Lluvia de meteoros de las Gemínidas sobre la cascada de Mangyu",
@@ -169,26 +179,6 @@
    "site": "NASA",
    "summary": "La NASA ha adjudicado a Voyager Technologies un contrato para llevar la carga útil LID-1 (Lunar Infrastructure Demonstration-1) de la NASA, desarrollada por Northrop Grumman, a la región del Polo Sur lunar, como parte de la primera fase del desarrollo de la base lunar. El contrato, que incluye dos opciones, tiene un valor aproximado de 160 millones de dólares para la integración, las pruebas y el envío del LID-1 a la superficie lunar […]",
    "publishedAt": "2026-12-21T22:06:50Z",
-   "eu": true
-  },
-  {
-   "id": 41524,
-   "title": "El propulsor «Super Heavy» de SpaceX se dirige a la plataforma de lanzamiento",
-   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
-   "site": "NASA",
-   "summary": "El propulsor Super Heavy n.º 24 de SpaceX durante su traslado al Complejo de Lanzamiento 39A, el jueves 17 de diciembre de 2026, en el Centro Espacial Kennedy de la NASA, en Florida. El primer propulsor «Super Heavy» que llega a Florida está siendo trasladado a la plataforma de lanzamiento para realizar las pruebas previas al lanzamiento, antes del primer lanzamiento de la «Starship» desde el Kennedy. La «Starship» de SpaceX apoyará el programa de la NASA […]",
-   "publishedAt": "2026-12-21T19:56:24Z",
-   "eu": false
-  },
-  {
-   "id": 41522,
-   "title": "Las últimas imágenes de Marte captadas por la Odyssey de la NASA muestran un paisaje lleno de cráteres",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
-   "site": "NASA",
-   "summary": "Durante 25 años, el orbitador «Mars Odyssey» de la NASA, lanzado en 2001, cartografió el hielo, la composición química y los elementos de la superficie del Planeta Rojo, proporcionando datos que los científicos siguen utilizando hoy en día para buscar posibles lugares de aterrizaje. La misión del Odyssey en Marte llegó a su fin el 7 de diciembre, cuando los depósitos de combustible de la nave indicaron que se estaba quedando casi sin […]",
-   "publishedAt": "2026-12-21T16:36:57Z",
    "eu": true
   }
  ]
