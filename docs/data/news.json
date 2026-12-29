@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798514208314,
+ "updatedAt": 1798543222086,
  "news": [
+  {
+   "id": 41615,
+   "title": "Escocia alcanza un hito en el desarrollo de la instalación de lanzamiento «Spaceport 1»",
+   "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Launch-Facility.webp",
+   "site": "European Spaceflight",
+   "summary": "El ayuntamiento responsable de las Islas Occidentales de Escocia ha seleccionado a un licitador preferente para gestionar su instalación de lanzamiento suborbital «Spaceport 1». Asimismo, ha convocado una licitación para la fase final de la construcción del puerto espacial. El Spaceport 1 es el tercer proyecto de base de lanzamiento vertical comercial de Escocia, tras el Sutherland Spaceport en Melness y el SaxaVord Spaceport en el […]\nLa entrada «Escocia alcanza un hito en el desarrollo de la base de lanzamiento Spaceport 1» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-29T07:57:26Z",
+   "eu": true
+  },
   {
    "id": 41579,
    "title": "El Vega C de Avio pone en marcha una constelación de radares íntegramente italiana",
