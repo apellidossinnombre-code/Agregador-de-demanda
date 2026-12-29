@@ -384,5 +384,14 @@
    "https://en.wikipedia.org/wiki/Hellas_Sat_3"
   ],
   "at": 1798452701900
+ },
+ "9c377972-9088-401f-bd63-c324c6941981": {
+  "key": "11c3ea66fcea",
+  "text": "PSLV, de Indian Space Research Organization, lleva TRISHNA a Sun-Synchronous Orbit desde Satish Dhawan Space Centre, India. TRISHNA (Satélite de Imágenes Térmicas por Infrarrojos para la Evaluación de Recursos Naturales en Alta Resolución) es una misión conjunta de observación de la Tierra llevada a cabo por la Agencia Espacial Francesa (CNES) y la Organización de Investigación Espacial de la India (ISRO).",
+  "fuentes": [
+   "https://thespacedevs.com/llapi",
+   "https://en.wikipedia.org/wiki/Trishna_(2011_film)"
+  ],
+  "at": 1798514208211
  }
 }

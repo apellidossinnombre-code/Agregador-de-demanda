@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798490954157,
+ "updatedAt": 1798514208212,
  "launches": [
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -753,6 +753,52 @@
    ]
   },
   {
+   "id": "9c377972-9088-401f-bd63-c324c6941981",
+   "name": "PSLV | TRISHNA",
+   "date": "2027-12-31T00:00:00Z",
+   "status": "TBD",
+   "vehicle": "PSLV",
+   "provider": "Indian Space Research Organization",
+   "providerCountry": "IND",
+   "payload": "TRISHNA",
+   "missionType": "Earth Science",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "TRISHNA (Satélite de Imágenes Térmicas por Infrarrojos para la Evaluación de Recursos Naturales en Alta Resolución) es una misión conjunta de observación de la Tierra llevada a cabo por la Agencia Espacial Francesa (CNES) y la Organización de Investigación Espacial de la India (ISRO). Las observaciones de TRISHNA ampliarán nuestro conocimiento sobre el ciclo del agua y mejorarán la gestión de los valiosos recursos hídricos del planeta, lo que permitirá definir con mayor precisión los efectos del cambio climático, especialmente a nivel local.\r\n\r\nLa misión es una colaboración internacional en la que la ISRO aportará la plataforma y el instrumento de luz visible e infrarrojo de onda corta, y será el contratista principal del satélite. El CNES será corresponsable de la misión y aportará el instrumento de infrarrojo térmico, que desarrollará Airbus. El segmento terrestre es compartido por ambos países.\r\n\r\nTRISHNA cuenta con dos sensores: un instrumento de infrarrojo térmico (TIR) y un sensor de infrarrojo visible y cercano (VNIR)/infrarrojo de onda corta (SWIR) (VSWIR). El TIR cuenta con cuatro bandas térmicas para medir la radiancia en la parte superior de la atmósfera, las temperaturas de brillo, la radiancia superficial, la temperatura y la emisividad. El VSWIR complementará al TIR para proporcionar observaciones en seis bandas VNIR/SWIR.",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "location": "Satish Dhawan Space Centre, India",
+   "webcastLive": false,
+   "boosters": [],
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "timeline": [],
+   "rocket": {
+    "family": "PSLV",
+    "length": 44,
+    "diameter": 2.8,
+    "reusable": false,
+    "leo": 3800,
+    "stages": "4",
+    "total": 12,
+    "ok": 10,
+    "fail": 2
+   },
+   "lat": 13.733,
+   "lon": 80.235,
+   "webcasts": [],
+   "links": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/pslv_image_20190508083736.jpeg",
+   "vehEU": false,
+   "payEU": true,
+   "euReason": [
+    "carga: coincidencia de texto (heurística)"
+   ],
+   "resumen": "PSLV, de Indian Space Research Organization, lleva TRISHNA a Sun-Synchronous Orbit desde Satish Dhawan Space Centre, India. TRISHNA (Satélite de Imágenes Térmicas por Infrarrojos para la Evaluación de Recursos Naturales en Alta Resolución) es una misión conjunta de observación de la Tierra llevada a cabo por la Agencia Espacial Francesa (CNES) y la Organización de Investigación Espacial de la India (ISRO).",
+   "resumenAuto": true,
+   "resumenFuentes": [
+    "https://thespacedevs.com/llapi",
+    "https://en.wikipedia.org/wiki/Trishna_(2011_film)"
+   ]
+  },
+  {
    "id": "64730687-6dc3-412e-b3e3-1c7d2729c2c6",
    "name": "Vega-C | CRISTAL-A",
    "date": "2027-12-31T00:00:00Z",
@@ -893,53 +939,6 @@
     "https://thespacedevs.com/llapi",
     "https://en.wikipedia.org/wiki/Maia",
     "https://es.wikipedia.org/wiki/Crew_Dragon_Demo-1"
-   ]
-  },
-  {
-   "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
-   "name": "Ariane 64 | Hellas Sat 5",
-   "date": "2027-12-31T00:00:00Z",
-   "status": "TBD",
-   "vehicle": "Ariane 64",
-   "provider": "Arianespace",
-   "providerCountry": "FRA",
-   "payload": "Hellas Sat 5",
-   "missionType": "Communications",
-   "orbit": "Geostationary Transfer Orbit",
-   "description": "Satélite griego de comunicaciones geoestacionario",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcastLive": false,
-   "boosters": [],
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "timeline": [],
-   "rocket": {
-    "family": "Ariane",
-    "length": 63,
-    "diameter": 5.4,
-    "reusable": false,
-    "leo": 21650,
-    "stages": "2",
-    "total": 2,
-    "ok": 2,
-    "fail": 0
-   },
-   "lat": 5.256319,
-   "lon": -52.786838,
-   "webcasts": [],
-   "links": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_64_lifto_image_20260213070745.jpg",
-   "vehEU": true,
-   "payEU": false,
-   "euReason": [
-    "lanzador: operador Arianespace"
-   ],
-   "resumen": "Ariane 64, de Arianespace, lleva Hellas Sat 5 a Geostationary Transfer Orbit desde Guiana Space Centre, French Guiana. Satélite griego de comunicaciones geoestacionario El Inmarsat S/Hellas Sat 3 es un satélite propiedad de Hellas Sat.",
-   "resumenAuto": true,
-   "resumenFuentes": [
-    "https://thespacedevs.com/llapi",
-    "https://es.wikipedia.org/wiki/Ariane",
-    "https://en.wikipedia.org/wiki/Hellas_Sat_3"
    ]
   }
  ]
