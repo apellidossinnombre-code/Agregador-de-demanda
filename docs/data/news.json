@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798613441093,
+ "updatedAt": 1798641893039,
  "news": [
   {
    "id": 41621,
@@ -170,16 +170,6 @@
    "summary": "SpaceX recuperó la etapa superior de su Starship el martes por la tarde, al término de un vuelo orbital que duró todo el día y poco más de 22 horas después de haber recuperado el propulsor Super Heavy que le ayudó a elevarse unas 171 millas (275 kilómetros) por encima de la superficie terrestre, lo que supone la primera vez que la empresa ha recuperado ambas partes del enorme cohete durante una misma misión. ",
    "publishedAt": "2026-12-22T23:26:38Z",
    "eu": true
-  },
-  {
-   "id": 41544,
-   "title": "Avance de lanzamientos: el Falcon 9, el Soyuz y el Electron se lanzarán durante la penúltima semana de 2026, con el Starship como protagonista",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "En la penúltima semana de 2026, las empresas de lanzamiento tienen previsto realizar lanzamientos desde diversas bases en…\nLa entrada «Avance de lanzamientos: Falcon 9, Soyuz y Electron se lanzarán durante la penúltima semana de 2026, con Starship como protagonista» se publicó por primera vez en NASASpaceFlight.com.",
-   "publishedAt": "2026-12-22T22:59:33Z",
-   "eu": false
   }
  ]
 }
