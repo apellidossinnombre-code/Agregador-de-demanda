@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798589752270,
+ "updatedAt": 1798613441093,
  "news": [
   {
    "id": 41621,
@@ -179,16 +179,6 @@
    "site": "NASASpaceflight",
    "summary": "En la penúltima semana de 2026, las empresas de lanzamiento tienen previsto realizar lanzamientos desde diversas bases en…\nLa entrada «Avance de lanzamientos: Falcon 9, Soyuz y Electron se lanzarán durante la penúltima semana de 2026, con Starship como protagonista» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-22T22:59:33Z",
-   "eu": false
-  },
-  {
-   "id": 41543,
-   "title": "La NASA fija la fecha para la presentación del «Short Stack» de Artemis III y la cobertura de las pruebas de llenado de combustible",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-   "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-   "site": "NASA",
-   "summary": "La NASA se prepara para dar un nuevo paso hacia la misión Artemis III, mientras su cohete SLS (Sistema de Lanzamiento Espacial) se traslada a la plataforma de lanzamiento 39B para someterse a una prueba de llenado de combustible en el Centro Espacial Kennedy de la agencia, en Florida. La agencia tiene previsto comenzar, no antes de las 6:00 h EST del lunes 28 de diciembre, la prueba de varias horas de duración, de aproximadamente 4 millas […]",
-   "publishedAt": "2026-12-22T22:28:49Z",
    "eu": false
   }
  ]
