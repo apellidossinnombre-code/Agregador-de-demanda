@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798641893039,
+ "updatedAt": 1798664174839,
  "news": [
+  {
+   "id": 41630,
+   "title": "Explicación de la cuenta atrás de la prueba de repostaje «Short Stack» de la misión Artemis III de la NASA",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
+   "site": "NASA",
+   "summary": "Antes de que la misión Artemis III envíe a los astronautas de la NASA Randy Bresnik, Andre Douglas y Frank Rubio, así como al astronauta de la ESA (Agencia Espacial Europea) Luca Parmitano, a poner a prueba una serie de objetivos de encuentro y acoplamiento en órbita terrestre baja con versiones de prueba de sistemas comerciales de aterrizaje tripulado, el equipo de lanzamiento del Centro Espacial Kennedy de la NASA, en Florida, y el personal de apoyo […]",
+   "publishedAt": "2026-12-30T19:21:39Z",
+   "eu": true
+  },
   {
    "id": 41621,
    "title": "Así sucedió: tercera salida al espacio para completar las reparaciones del sistema de refrigeración de la estación espacial",
@@ -159,16 +169,6 @@
    "site": "European Spaceflight",
    "summary": "La empresa española de fabricación de cohetes PLD Space ha completado una prueba de encendido de 120 segundos de su motor de cohete TEPREL-C y un ensayo general con combustible de la primera etapa integrada del MIURA 5. La empresa ha confirmado que sigue trabajando para llevar a cabo el vuelo inaugural en el primer semestre de 2027. En un comunicado del 22 de diciembre dirigido a European Spaceflight, PLD […]\nLa entrada «PLD Space completa pruebas clave del motor y de la etapa integrada del MIURA 5» apareció primero en European Spaceflight.",
    "publishedAt": "2026-12-23T06:00:13Z",
-   "eu": true
-  },
-  {
-   "id": 41547,
-   "title": "«Doble captura»: un hito histórico para el revolucionario lanzador Starship de SpaceX",
-   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
-   "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-   "site": "Spaceflight Now",
-   "summary": "SpaceX recuperó la etapa superior de su Starship el martes por la tarde, al término de un vuelo orbital que duró todo el día y poco más de 22 horas después de haber recuperado el propulsor Super Heavy que le ayudó a elevarse unas 171 millas (275 kilómetros) por encima de la superficie terrestre, lo que supone la primera vez que la empresa ha recuperado ambas partes del enorme cohete durante una misma misión. ",
-   "publishedAt": "2026-12-22T23:26:38Z",
    "eu": true
   }
  ]
