@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798735257841,
+ "updatedAt": 1798755266983,
  "news": [
   {
    "id": 41635,
@@ -159,16 +159,6 @@
    "site": "NASASpaceflight",
    "summary": "SpaceX ha logrado algo que nadie más ha conseguido: recuperar todas las etapas de un cohete de clase orbital…\nLa entrada «La humanidad cuenta ya con su primer cohete totalmente recuperable» se publicó por primera vez en NASASpaceFlight.com.",
    "publishedAt": "2026-12-23T22:36:15Z",
-   "eu": false
-  },
-  {
-   "id": 41554,
-   "title": "La nave espacial logra su objetivo principal con su primer vuelo en el que se ha recuperado íntegramente",
-   "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
-   "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/image-8.png",
-   "site": "Space Scout",
-   "summary": "Starship va por buen camino para funcionar de forma habitual como plataforma para las misiones de Starlink en 2027.",
-   "publishedAt": "2026-12-23T19:01:10Z",
    "eu": false
   }
  ]
