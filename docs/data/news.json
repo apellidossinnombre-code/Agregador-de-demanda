@@ -1,6 +1,26 @@
 {
- "updatedAt": 1798680774559,
+ "updatedAt": 1798705901589,
  "news": [
+  {
+   "id": 41634,
+   "title": "Un satélite checo recurre al cohete Vega C tras la cancelación del vuelo previsto con el Falcon 9",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp",
+   "site": "European Spaceflight",
+   "summary": "Un satélite checo, cuyo lanzamiento estaba previsto inicialmente a bordo de un cohete Falcon 9, volará finalmente a bordo del Vega C, según ha indicado el coordinador del proyecto, quien ha señalado una reducción significativa de las plazas disponibles para vuelos compartidos de SpaceX. En un artículo en checo publicado el 28 de diciembre para la Sociedad Astronómica Checa, el director del Observatorio y Planetario de Brno, Jiří Dušek, confirmó que el BRNOsat del observatorio […]\nLa entrada «Un satélite checo recurre al Vega C tras fracasar el vuelo previsto con el Falcon 9» apareció primero en European Spaceflight.",
+   "publishedAt": "2026-12-31T06:00:24Z",
+   "eu": true
+  },
+  {
+   "id": 41632,
+   "title": "APOD: 31 de diciembre de 2026 – Un año de lanzamientos",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+   "site": "NASA",
+   "summary": "APOD Ciencia APOD APOD: 31 de diciembre de 2026 – A… APOD de hoy Archivo Envíos Buscar en APOD Calendario RSS Educación Acerca de Debatir   APOD: Imagen Astronómica del Día ¡Descubre el cosmos! Cada día se presenta una imagen o fotografía diferente de nuestro fascinante universo, acompañada de una breve explicación redactada por un astrónomo profesional. Un año […]",
+   "publishedAt": "2026-12-31T05:05:00Z",
+   "eu": false
+  },
   {
    "id": 41630,
    "title": "Explicación de la cuenta atrás de la prueba de repostaje «Short Stack» de la misión Artemis III de la NASA",
@@ -149,26 +169,6 @@
    "site": "NASA",
    "summary": "El miércoles, el rover Curiosity de la NASA batió el récord de la misión más longeva en la superficie marciana y se hizo un selfi para celebrar este hito. Desde que aterrizó en el cráter Gale en 2012, el rover ha estado en funcionamiento durante 5.112 días marcianos, o «sols» (un día marciano dura 24 horas y 39 minutos), lo que supone uno más […]",
    "publishedAt": "2026-12-23T16:02:41Z",
-   "eu": true
-  },
-  {
-   "id": 41550,
-   "title": "El éxito de Starship en Texas esta semana supone también una victoria para la NASA",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg",
-   "site": "Arstechnica",
-   "summary": "Puede que el «Starship» sea un módulo de aterrizaje lunar absurdo, pero la NASA necesita que tenga éxito.",
-   "publishedAt": "2026-12-23T15:34:47Z",
-   "eu": false
-  },
-  {
-   "id": 41549,
-   "title": "PLD Space completa las pruebas clave del motor y de la etapa integrada del MIURA 5",
-   "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-Tests.webp",
-   "site": "European Spaceflight",
-   "summary": "La empresa española de fabricación de cohetes PLD Space ha completado una prueba de encendido de 120 segundos de su motor de cohete TEPREL-C y un ensayo general con combustible de la primera etapa integrada del MIURA 5. La empresa ha confirmado que sigue trabajando para llevar a cabo el vuelo inaugural en el primer semestre de 2027. En un comunicado del 22 de diciembre dirigido a European Spaceflight, PLD […]\nLa entrada «PLD Space completa pruebas clave del motor y de la etapa integrada del MIURA 5» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-23T06:00:13Z",
    "eu": true
   }
  ]
