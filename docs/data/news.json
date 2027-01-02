@@ -1,6 +1,16 @@
 {
- "updatedAt": 1798867845002,
+ "updatedAt": 1798893281457,
  "news": [
+  {
+   "id": 41644,
+   "title": "SpaceForest propone financiar la construcción de una base de lanzamiento suborbital en Polonia",
+   "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/SpaceForest-Proposes-Funding-the-Construction-of-a-Polish-Suborbital-Launch-Facility.webp",
+   "site": "European Spaceflight",
+   "summary": "La empresa polaca de fabricación de cohetes SpaceForest ha propuesto financiar la construcción de una instalación permanente de lanzamiento suborbital en la costa báltica del país. En una actualización del 11 de diciembre, la empresa expuso sus planes para crear el Centro Polaco de Vuelos Suborbitales en unos terrenos adyacentes al campo de entrenamiento central de la Fuerza Aérea en Ustka. Aunque SpaceForest ya ha llevado a cabo cuatro pruebas […]\nLa entrada «SpaceForest propone financiar la construcción de una instalación de lanzamiento suborbital polaca» apareció primero en European Spaceflight.",
+   "publishedAt": "2027-01-02T06:00:42Z",
+   "eu": true
+  },
   {
    "id": 41642,
    "title": "El regulador italiano reanuda el examen de la oferta de adquisición de Avio por parte de ICEYE, valorada en 2.000 millones de euros",
@@ -150,16 +160,6 @@
    "summary": "Tras una cancelación provocada por una aeronave que volaba fuera de ruta y una pausa por las fiestas, SpaceX espera lanzar este sábado un cohete Falcon 9 desde la Base de la Fuerza Espacial de Vandenberg para añadir otros 27 satélites a la constelación Starlink de la empresa. El despegue está previsto para las 12:07 p. m. PST (3:07 p. m. EST / 20:07 UTC).",
    "publishedAt": "2026-12-26T16:07:23Z",
    "eu": false
-  },
-  {
-   "id": 41560,
-   "title": "El ministro francés de Espacio, sorprendido por la destitución repentina del director general de MaiaSpace",
-   "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
-   "site": "European Spaceflight",
-   "summary": "El ministro francés de Espacio, Philippe Baptiste, ha expresado su sorpresa ante la repentina destitución de Yohann Leroy, director general de MaiaSpace, por parte de ArianeGroup, y ha advertido del riesgo de sobrecargar al fabricante de cohetes con procesos corporativos excesivamente complejos. En una intervención en francés el 18 de diciembre en BFM Business, Baptiste subrayó que la capacidad de la filial de ArianeGroup para operar con la agilidad de una startup era fundamental […]\nLa entrada «El ministro francés de Espacio, sorprendido por la destitución repentina del director general de MaiaSpace» apareció primero en European Spaceflight.",
-   "publishedAt": "2026-12-24T06:00:24Z",
-   "eu": true
   }
  ]
 }
